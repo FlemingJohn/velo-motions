@@ -1,0 +1,27 @@
+:root {
+  --color-announcement: #273b77;
+  --color-announcement-deep: #23295b;
+  --color-background: #181818;
+  --color-surface: #1b1b1b;
+  --color-surface-raised: #20221f;
+  --color-border: #2c2c2c;
+  --color-border-strong: #3a3a3a;
+  --color-text: #f5f5f5;
+  --color-text-muted: #9ca3af;
+  --color-text-dim: #6b7280;
+  --color-green-dark: #3e7e4a;
+  --color-green-mid: #56a065;
+  --color-green-bright: #9dcd8f;
+  --color-button-bg: #ffffff;
+  --color-button-text: #181818;
+  --color-accent-blue: #60a5fa;
+  --color-accent-amber: #fbbf24;
+  --color-accent-coral: #f87171;
+  --color-accent-purple: #a78bfa;
+  --color-accent-teal: #2dd4bf;
+  --font-sans: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system,
+    sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo,
+    Consolas, monospace;
+  --container-width: 1180px;
+}
