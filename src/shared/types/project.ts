@@ -18,12 +18,24 @@ export const heroShowcaseDataSchema = z.object({
   screenshotUrl: z.string().optional(),
 });
 
+export const aiChatReplyDataSchema = z.object({
+  userPrompt: z.string(),
+  replyTitle: z.string(),
+  bullets: z.array(z.string()).min(1),
+  closingLine: z.string(),
+  followUpMessage: z.string(),
+});
+
 export const callToActionDataSchema = z.object({
   buttonLabel: z.string(),
   bottomText: z.string().optional(),
 });
 
 export const heroShowcasePropsSchema = heroShowcaseDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const aiChatReplyPropsSchema = aiChatReplyDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -37,6 +49,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
     templateName: z.literal("hero-showcase"),
     durationInFrames: z.number().int().positive(),
     data: heroShowcaseDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("ai-chat-reply"),
+    durationInFrames: z.number().int().positive(),
+    data: aiChatReplyDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -56,6 +74,7 @@ export const videoProjectSchema = z.object({
 
 export type Brand = z.infer<typeof brandSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
+export type AiChatReplyData = z.infer<typeof aiChatReplyDataSchema>;
 export type CallToActionData = z.infer<typeof callToActionDataSchema>;
 export type VideoScene = z.infer<typeof sceneSchema>;
 export type VideoProject = z.infer<typeof videoProjectSchema>;
