@@ -1,0 +1,10 @@
+.cursor {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  opacity: var(--cursor-opacity);
+  transform: translate(var(--cursor-x), var(--cursor-y))
+    scale(var(--cursor-scale));
+  filter: drop-shadow(0 10px 16px rgba(15, 23, 42, 0.28));
+  pointer-events: none;
+}
