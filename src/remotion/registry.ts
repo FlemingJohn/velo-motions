@@ -1,0 +1,33 @@
+import type { TemplateName, VideoCategory } from "@/shared/types/template";
+
+export interface VideoTemplateInfo {
+  id: TemplateName;
+  name: string;
+  category: VideoCategory;
+  usesProductUi: boolean;
+  defaultDurationInFrames: number;
+  summary: string;
+  referenceVideo: string;
+}
+
+export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
+  {
+    id: "hero-showcase",
+    name: "Hero Showcase",
+    category: "Opener",
+    usesProductUi: true,
+    defaultDurationInFrames: 135,
+    summary:
+      "Logo in center, two headlines that switch smoothly, and a rising product window.",
+    referenceVideo: "wevi-templates/Opener/hero-showcase.mp4",
+  },
+  {
+    id: "call-to-action",
+    name: "Call to Action",
+    category: "Ending",
+    usesProductUi: false,
+    defaultDurationInFrames: 150,
+    summary: "Logo with a rounded button that a cursor moves onto and clicks.",
+    referenceVideo: "wevi-templates/Ending/call-to-action.mp4",
+  },
+];
