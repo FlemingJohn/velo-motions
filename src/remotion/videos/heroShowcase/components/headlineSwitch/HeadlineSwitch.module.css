@@ -1,0 +1,28 @@
+.container {
+  position: absolute;
+  top: 224px;
+  width: 100%;
+  height: 76px;
+  display: flex;
+  justify-content: center;
+}
+
+.firstLine {
+  position: absolute;
+  font-size: 44px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--secondary-text-color);
+  opacity: var(--first-opacity);
+  transform: translateY(var(--first-offset-y));
+}
+
+.secondLine {
+  position: absolute;
+  font-size: 44px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-color);
+  opacity: var(--second-opacity);
+  transform: translateY(var(--second-offset-y));
+}
