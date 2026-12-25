@@ -1,0 +1,135 @@
+.section {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-left: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.flipped .textColumn {
+  order: 2;
+  border-right: none;
+  border-left: 1px solid var(--color-border);
+}
+
+.flipped .visualColumn {
+  order: 1;
+}
+
+.textColumn {
+  padding: 52px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  border-right: 1px solid var(--color-border);
+}
+
+.heading {
+  margin: 0;
+  font-size: clamp(28px, 3.2vw, 38px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+
+.description {
+  margin: 12px 0 20px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--color-button-bg);
+  color: var(--color-button-text);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pointList {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border);
+}
+
+.point {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pointTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.pointDetail {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.visualColumn {
+  padding: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(
+      145deg,
+      rgba(62, 126, 74, 0.92),
+      rgba(86, 160, 101, 0.88),
+      rgba(157, 205, 143, 0.8)
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(24, 24, 24, 0.14) 0px,
+      rgba(24, 24, 24, 0.14) 24px,
+      transparent 24px,
+      transparent 48px
+    );
+}
+
+.previewCard {
+  width: 100%;
+  max-width: 360px;
+  min-height: 220px;
+  padding: 28px;
+  background-color: rgba(24, 24, 24, 0.92);
+  border: 1px solid var(--color-border-strong);
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+@media (max-width: 820px) {
+  .section {
+    grid-template-columns: 1fr;
+  }
+
+  .flipped .textColumn,
+  .flipped .visualColumn {
+    order: unset;
+    border-left: none;
+  }
+
+  .textColumn {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+    padding: 36px 24px;
+  }
+
+  .visualColumn {
+    padding: 32px 24px;
+  }
+}
