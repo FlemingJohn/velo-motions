@@ -22,6 +22,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Opener/hero-showcase.mp4",
   },
   {
+    id: "ai-chat-reply",
+    name: "AI Chat Reply",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 135,
+    summary:
+      "User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.",
+    referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
+  },
+  {
     id: "call-to-action",
     name: "Call to Action",
     category: "Ending",
