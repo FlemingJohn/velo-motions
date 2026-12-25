@@ -5,4 +5,7 @@ export type VideoCategory =
   | "Transition"
   | "Ending";
 
-export type TemplateName = "hero-showcase" | "call-to-action";
+export type TemplateName =
+  | "hero-showcase"
+  | "ai-chat-reply"
+  | "call-to-action";
