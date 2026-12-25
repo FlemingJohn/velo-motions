@@ -29,6 +29,23 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "chat-feature-scene",
+      templateName: "ai-chat-reply",
+      durationInFrames: 135,
+      data: {
+        userPrompt: "Turn my hackathon app into a crisp demo video.",
+        replyTitle: "Building your launch sequence:",
+        bullets: [
+          "Match your logo and brand colors",
+          "Pick opener, feature, and ending scenes",
+          "Render smooth 30fps Remotion motion",
+          "Export sharp 1080p MP4 for judges",
+        ],
+        closingLine: "Your demo video is ready to play.",
+        followUpMessage: "Awesome, ship it now.",
+      },
+    },
+    {
       id: "ending-scene",
       templateName: "call-to-action",
       durationInFrames: 150,
