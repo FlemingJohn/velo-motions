@@ -1,0 +1,16 @@
+.header {
+  position: absolute;
+  top: 96px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  opacity: var(--opacity);
+  transform: translateY(var(--offset-y)) scale(var(--scale));
+}
+
+.productName {
+  font-size: 72px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--text-color);
+}
