@@ -9,9 +9,9 @@
 
 .firstLine {
   position: absolute;
-  font-size: 44px;
-  font-weight: 500;
-  letter-spacing: -0.02em;
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
   color: var(--secondary-text-color);
   opacity: var(--first-opacity);
   transform: translateY(var(--first-offset-y));
@@ -19,9 +19,9 @@
 
 .secondLine {
   position: absolute;
-  font-size: 44px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
   color: var(--text-color);
   opacity: var(--second-opacity);
   transform: translateY(var(--second-offset-y));
