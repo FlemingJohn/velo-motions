@@ -16,11 +16,11 @@ npm.cmd run typecheck
 
 `FullVideo` chains the active scenes below into one 1080p 30fps sequence (`420 frames` / `14s`):
 
-| Composition | Role | Duration | Folder | Sub-components | Reference |
+| Preview | Composition | Role | Duration | Folder | Sub-components |
 | --- | --- | --- | --- | --- | --- |
-| `HeroShowcase` | Opener | `135 frames` (`4.5s`) | `src/remotion/videos/heroShowcase/` | `BrandHeader`, `HeadlineSwitch`, `ProductWindow`, `DashboardGrid` | `wevi-templates/Opener/hero-showcase.mp4` |
-| `AiChatReply` | Feature | `135 frames` (`4.5s`) | `src/remotion/videos/aiChatReply/` | `UserBubble`, `ReplyStream` | `wevi-templates/Feature/ai-chat-reply.mp4` |
-| `CallToAction` | Ending | `150 frames` (`5.0s`) | `src/remotion/videos/callToAction/` | `ActionButton`, `ClickCursor` | `wevi-templates/Ending/call-to-action.mp4` |
+| ![HeroShowcase](./docs/previews/hero-showcase.gif) | `HeroShowcase` | Opener | `135 frames` (`4.5s`) | `src/remotion/videos/heroShowcase/` | `BrandHeader`, `HeadlineSwitch`, `ProductWindow`, `DashboardGrid` |
+| ![AiChatReply](./docs/previews/ai-chat-reply.gif) | `AiChatReply` | Feature | `135 frames` (`4.5s`) | `src/remotion/videos/aiChatReply/` | `UserBubble`, `ReplyStream` |
+| ![CallToAction](./docs/previews/call-to-action.gif) | `CallToAction` | Ending | `150 frames` (`5.0s`) | `src/remotion/videos/callToAction/` | `ActionButton`, `ClickCursor` |
 
 ## Structure
 
