@@ -1,0 +1,83 @@
+.mosaic {
+  position: relative;
+  width: 100%;
+  padding: 54px 24px;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  background-image: linear-gradient(
+      90deg,
+      rgba(62, 126, 74, 0.92) 0%,
+      rgba(86, 160, 101, 0.85) 14%,
+      rgba(157, 205, 143, 0.9) 28%,
+      rgba(62, 126, 74, 0.9) 42%,
+      rgba(86, 160, 101, 0.95) 56%,
+      rgba(157, 205, 143, 0.82) 70%,
+      rgba(62, 126, 74, 0.9) 85%,
+      rgba(86, 160, 101, 0.9) 100%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(24, 24, 24, 0.22) 0px,
+      rgba(24, 24, 24, 0.22) 2px,
+      transparent 2px,
+      transparent 26px
+    );
+  display: flex;
+  justify-content: center;
+}
+
+.panel {
+  width: 100%;
+  max-width: 720px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 10px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.5);
+}
+
+.promptLine {
+  font-size: 15px;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.bottomRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.chipList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface-raised);
+  border-radius: 999px;
+  padding: 5px 10px;
+}
+
+.actionDot {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background-color: var(--color-button-bg);
+  color: var(--color-button-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+}
