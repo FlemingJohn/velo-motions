@@ -1,0 +1,35 @@
+.logoImage {
+  object-fit: contain;
+}
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  box-shadow: 0 20px 44px -12px var(--shadow-color);
+}
+
+.small {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.medium {
+  width: 86px;
+  height: 86px;
+  border-radius: 22px;
+  font-size: 38px;
+}
+
+.large {
+  width: 108px;
+  height: 108px;
+  border-radius: 28px;
+  font-size: 50px;
+}
