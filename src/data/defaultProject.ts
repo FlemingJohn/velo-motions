@@ -29,6 +29,26 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "word-wheel-scene",
+      templateName: "word-wheel",
+      durationInFrames: 89,
+      data: {
+        fixedPrefix: "Built for",
+        words: [
+          "founders",
+          "designers",
+          "engineers",
+          "creators",
+          "storytellers",
+          "launchers",
+          "teams",
+          "builders",
+          "marketers",
+          "everyone",
+        ],
+      },
+    },
+    {
       id: "problem-scene",
       templateName: "3d-ui-hover",
       durationInFrames: 180,
@@ -46,6 +66,27 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "agent-terminal-scene",
+      templateName: "agent-terminal",
+      durationInFrames: 80,
+      data: {
+        windowTitle: "Agent CLI",
+        statusLabel: "Running task",
+        command: "velo build --scenes all --optimize",
+        outputLines: [
+          "Analyzing brand tokens and story beats...",
+          "Generating kinetic motion timeline for 10 scenes.",
+          "",
+          "Compiled HeroShowcase and WordWheel.",
+          "",
+          "Streaming AgentTerminal and AiChatReply.",
+          "",
+          "Verified contrast, timing, and layout across 1,222 frames.",
+          "Ready to render 1920x1080 MP4.",
+        ],
+      },
+    },
+    {
       id: "chat-feature-scene",
       templateName: "ai-chat-reply",
       durationInFrames: 135,
@@ -60,6 +101,27 @@ export const defaultProject: VideoProject = {
         ],
         closingLine: "Your demo video is ready to play.",
         followUpMessage: "Awesome, ship it now.",
+      },
+    },
+    {
+      id: "stat-roll-scene",
+      templateName: "stat-roll",
+      durationInFrames: 99,
+      data: {
+        prefixText: "Cut demo prep time by",
+        targetValue: 75,
+        suffix: "%",
+      },
+    },
+    {
+      id: "notification-pop-scene",
+      templateName: "notification-pop",
+      durationInFrames: 135,
+      data: {
+        badgeCount: 3,
+        title: "Launch video ready to ship",
+        body: "All 10 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+        timeLabel: "Now",
       },
     },
     {
