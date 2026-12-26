@@ -37,6 +37,15 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "word-to-sentence-scene",
+      templateName: "word-to-sentence-typing",
+      durationInFrames: 86,
+      data: {
+        leadWord: "Ideas",
+        fullSentence: "Ideas turn into motion",
+      },
+    },
+    {
       id: "chat-feature-scene",
       templateName: "ai-chat-reply",
       durationInFrames: 135,
@@ -51,6 +60,14 @@ export const defaultProject: VideoProject = {
         ],
         closingLine: "Your demo video is ready to play.",
         followUpMessage: "Awesome, ship it now.",
+      },
+    },
+    {
+      id: "full-stop-scene",
+      templateName: "full-stop",
+      durationInFrames: 133,
+      data: {
+        text: "Every frame ends with clarity.",
       },
     },
     {
