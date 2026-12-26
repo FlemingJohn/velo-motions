@@ -1,0 +1,55 @@
+.wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  flex-shrink: 0;
+}
+
+.wordBox {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.wordMuted {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--ink-color);
+  opacity: 0.46;
+}
+
+.wordInk {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--ink-color);
+  clip-path: inset(-12% var(--ink-clip-right) -18% -4%);
+  pointer-events: none;
+}
+
+.char {
+  display: inline-block;
+  opacity: var(--char-opacity);
+  transform: translateY(var(--char-y));
+}
+
+.ellipsis {
+  position: absolute;
+  left: calc(100% + 18px);
+  bottom: 0.085em;
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 20px;
+  pointer-events: none;
+}
+
+.dot {
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+  background-color: var(--ink-color);
+  opacity: var(--dot-opacity);
+  transform: translateY(var(--dot-y)) scale(var(--dot-scale));
+  transform-origin: center bottom;
+}
