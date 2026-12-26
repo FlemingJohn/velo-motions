@@ -1,0 +1,16 @@
+.card {
+  border-radius: 18px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background-color: #ffffff;
+  padding: 24px;
+  transform: translate3d(
+    var(--lift-x),
+    var(--lift-y),
+    var(--lift-z)
+  );
+  box-shadow: 0 var(--shadow-y) var(--shadow-blur)
+    rgba(15, 23, 42, var(--shadow-alpha));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
