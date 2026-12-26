@@ -1,0 +1,62 @@
+.container {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  max-width: 1640px;
+  font-size: 108px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+.bodyWrapper {
+  position: relative;
+  display: inline-block;
+  margin: 0 -24px;
+}
+
+.sharpBody {
+  display: inline-block;
+  padding: 36px 24px;
+  -webkit-mask-image: linear-gradient(
+    to left,
+    #000 var(--sharp-start),
+    transparent var(--sharp-end)
+  );
+  mask-image: linear-gradient(
+    to left,
+    #000 var(--sharp-start),
+    transparent var(--sharp-end)
+  );
+}
+
+.blurBody {
+  position: absolute;
+  inset: 0;
+  padding: 36px 24px;
+  filter: blur(10px);
+  opacity: var(--blur-opacity);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(
+    to left,
+    #000 var(--blur-start),
+    transparent var(--blur-end)
+  );
+  mask-image: linear-gradient(
+    to left,
+    #000 var(--blur-start),
+    transparent var(--blur-end)
+  );
+}
+
+.periodAnchor {
+  position: relative;
+  display: inline-block;
+}
+
+.period {
+  display: inline-block;
+  opacity: var(--period-opacity);
+}
