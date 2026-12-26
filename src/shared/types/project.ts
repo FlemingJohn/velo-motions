@@ -18,6 +18,12 @@ export const heroShowcaseDataSchema = z.object({
   screenshotUrl: z.string().optional(),
 });
 
+export const wordWheelDataSchema = z.object({
+  fixedPrefix: z.string(),
+  words: z.array(z.string()).min(1),
+  selectedIndex: z.number().int().nonnegative().optional(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -27,12 +33,33 @@ export const wordToSentenceTypingDataSchema = z.object({
   fullSentence: z.string(),
 });
 
+export const agentTerminalDataSchema = z.object({
+  windowTitle: z.string(),
+  statusLabel: z.string(),
+  command: z.string(),
+  outputLines: z.array(z.string()).min(1),
+});
+
 export const aiChatReplyDataSchema = z.object({
   userPrompt: z.string(),
   replyTitle: z.string(),
   bullets: z.array(z.string()).min(1),
   closingLine: z.string(),
   followUpMessage: z.string(),
+});
+
+export const statRollDataSchema = z.object({
+  prefixText: z.string(),
+  targetValue: z.number(),
+  suffix: z.string().optional(),
+  trailingText: z.string().optional(),
+});
+
+export const notificationPopDataSchema = z.object({
+  badgeCount: z.number().int().nonnegative(),
+  title: z.string(),
+  body: z.string(),
+  timeLabel: z.string(),
 });
 
 export const fullStopDataSchema = z.object({
@@ -48,6 +75,10 @@ export const heroShowcasePropsSchema = heroShowcaseDataSchema.extend({
   brand: brandSchema,
 });
 
+export const wordWheelPropsSchema = wordWheelDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const uiHover3DPropsSchema = uiHover3DDataSchema.extend({
   brand: brandSchema,
 });
@@ -57,7 +88,19 @@ export const wordToSentenceTypingPropsSchema =
     brand: brandSchema,
   });
 
+export const agentTerminalPropsSchema = agentTerminalDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const aiChatReplyPropsSchema = aiChatReplyDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const statRollPropsSchema = statRollDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const notificationPopPropsSchema = notificationPopDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -78,6 +121,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("word-wheel"),
+    durationInFrames: z.number().int().positive(),
+    data: wordWheelDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("3d-ui-hover"),
     durationInFrames: z.number().int().positive(),
     data: uiHover3DDataSchema,
@@ -90,9 +139,27 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("agent-terminal"),
+    durationInFrames: z.number().int().positive(),
+    data: agentTerminalDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("ai-chat-reply"),
     durationInFrames: z.number().int().positive(),
     data: aiChatReplyDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("stat-roll"),
+    durationInFrames: z.number().int().positive(),
+    data: statRollDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("notification-pop"),
+    durationInFrames: z.number().int().positive(),
+    data: notificationPopDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -118,11 +185,15 @@ export const videoProjectSchema = z.object({
 
 export type Brand = z.infer<typeof brandSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
+export type WordWheelData = z.infer<typeof wordWheelDataSchema>;
 export type UiHover3DData = z.infer<typeof uiHover3DDataSchema>;
 export type WordToSentenceTypingData = z.infer<
   typeof wordToSentenceTypingDataSchema
 >;
+export type AgentTerminalData = z.infer<typeof agentTerminalDataSchema>;
 export type AiChatReplyData = z.infer<typeof aiChatReplyDataSchema>;
+export type StatRollData = z.infer<typeof statRollDataSchema>;
+export type NotificationPopData = z.infer<typeof notificationPopDataSchema>;
 export type FullStopData = z.infer<typeof fullStopDataSchema>;
 export type CallToActionData = z.infer<typeof callToActionDataSchema>;
 export type VideoScene = z.infer<typeof sceneSchema>;
