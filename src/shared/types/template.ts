@@ -7,5 +7,6 @@ export type VideoCategory =
 
 export type TemplateName =
   | "hero-showcase"
+  | "3d-ui-hover"
   | "ai-chat-reply"
   | "call-to-action";
