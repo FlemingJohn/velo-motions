@@ -1,0 +1,15 @@
+.container {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--headline-color);
+  gap: 0.25em;
+}
+
+.word {
+  display: inline-block;
+  line-height: 1;
+  opacity: var(--word-opacity);
+  transform: translate3d(var(--word-x), var(--word-y), 0);
+  filter: blur(var(--word-blur));
+  will-change: transform, opacity, filter;
+}
