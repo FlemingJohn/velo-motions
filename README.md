@@ -21,9 +21,9 @@ Fast, modular hackathon demo video studio built with **Next.js** and **Remotion*
 
 ## Motion Previews
 
-`FullVideo` chains these scenes into one 1080p 30fps video (`819 frames` / `27.3s`):
+`FullVideo` chains these scenes into one 1080p 30fps video (`1,222 frames` / `40.7s`):
 
-`HeroShowcase` → `UiHover3D` → `WordToSentenceTyping` → `AiChatReply` → `FullStop` → `CallToAction`
+`HeroShowcase` → `WordWheel` → `UiHover3D` → `WordToSentenceTyping` → `AgentTerminal` → `AiChatReply` → `StatRoll` → `NotificationPop` → `FullStop` → `CallToAction`
 
 ---
 
@@ -39,7 +39,19 @@ Logo in the center, two headlines that switch smoothly, and a rising product win
 
 ---
 
-### 2. 3D UI Hover (`Problem`)
+### 2. Word Wheel (`Opener`)
+
+Fixed prefix stays locked while a vertical picker wheel spins through words and snaps one into place.
+
+![WordWheel](./docs/previews/word-wheel.gif)
+
+- **Duration:** `89 frames` (`3.0s`)
+- **Folder:** `src/remotion/videos/wordWheel/`
+- **Sub-components:** `FixedLabel`, `WheelColumn`
+
+---
+
+### 3. 3D UI Hover (`Problem`)
 
 Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.
 
@@ -51,7 +63,7 @@ Dashboard tilts into 3D perspective while each card lifts off in sequence and se
 
 ---
 
-### 3. Word to Sentence Typing (`Transition`)
+### 4. Word to Sentence Typing (`Transition`)
 
 Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and expands into a typed sentence with follow-camera pan.
 
@@ -63,7 +75,19 @@ Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and exp
 
 ---
 
-### 4. AI Chat Reply (`Feature`)
+### 5. Agent Terminal (`Feature`)
+
+Clean CLI window types a monospace command, streams multi-line output, and scrolls to the final lines.
+
+![AgentTerminal](./docs/previews/agent-terminal.gif)
+
+- **Duration:** `80 frames` (`2.7s`)
+- **Folder:** `src/remotion/videos/agentTerminal/`
+- **Sub-components:** `WindowChrome`, `StatusHeader`, `TerminalBody`
+
+---
+
+### 6. AI Chat Reply (`Feature`)
 
 User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.
 
@@ -75,7 +99,31 @@ User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up 
 
 ---
 
-### 5. Full Stop (`Transition`)
+### 7. Stat Roll (`Feature`)
+
+Centered metric sentence with a vertical motion-blurred odometer rolling smoothly into the target stat.
+
+![StatRoll](./docs/previews/stat-roll.gif)
+
+- **Duration:** `99 frames` (`3.3s`)
+- **Folder:** `src/remotion/videos/statRoll/`
+- **Sub-components:** `HeadlineText`, `OdometerDigit`
+
+---
+
+### 8. Notification Pop (`Feature`)
+
+App icon tile with unread badge nudges left and expands into a full notification banner before blurring out.
+
+![NotificationPop](./docs/previews/notification-pop.gif)
+
+- **Duration:** `135 frames` (`4.5s`)
+- **Folder:** `src/remotion/videos/notificationPop/`
+- **Sub-components:** `AppBadgeIcon`, `NotificationBanner`
+
+---
+
+### 9. Full Stop (`Transition`)
 
 Pill-bar dot launches upward, collapses into a period anchor, and reveals the statement right-to-left from blur to sharp.
 
@@ -87,7 +135,7 @@ Pill-bar dot launches upward, collapses into a period anchor, and reveals the st
 
 ---
 
-### 6. Call to Action (`Ending`)
+### 10. Call to Action (`Ending`)
 
 Brand lockup with a rounded button that a cursor moves onto and clicks.
 
