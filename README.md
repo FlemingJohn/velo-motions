@@ -21,9 +21,9 @@ Fast, modular hackathon demo video studio built with **Next.js** and **Remotion*
 
 ## Motion Previews
 
-`FullVideo` chains these scenes into one 1080p 30fps video (`600 frames` / `20s`):
+`FullVideo` chains these scenes into one 1080p 30fps video (`819 frames` / `27.3s`):
 
-`HeroShowcase` → `UiHover3D` → `AiChatReply` → `CallToAction`
+`HeroShowcase` → `UiHover3D` → `WordToSentenceTyping` → `AiChatReply` → `FullStop` → `CallToAction`
 
 ---
 
@@ -51,7 +51,19 @@ Dashboard tilts into 3D perspective while each card lifts off in sequence and se
 
 ---
 
-### 3. AI Chat Reply (`Feature`)
+### 3. Word to Sentence Typing (`Transition`)
+
+Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and expands into a typed sentence with follow-camera pan.
+
+![WordToSentenceTyping](./docs/previews/word-to-sentence-typing.gif)
+
+- **Duration:** `86 frames` (`2.9s`)
+- **Folder:** `src/remotion/videos/wordToSentenceTyping/`
+- **Sub-components:** `LeadWord`, `HighlightSweep`, `TypingSentence`
+
+---
+
+### 4. AI Chat Reply (`Feature`)
 
 User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.
 
@@ -63,7 +75,19 @@ User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up 
 
 ---
 
-### 4. Call to Action (`Ending`)
+### 5. Full Stop (`Transition`)
+
+Pill-bar dot launches upward, collapses into a period anchor, and reveals the statement right-to-left from blur to sharp.
+
+![FullStop](./docs/previews/full-stop.gif)
+
+- **Duration:** `133 frames` (`4.4s`)
+- **Folder:** `src/remotion/videos/fullStop/`
+- **Sub-components:** `InputBar`, `MorphDot`, `RevealText`
+
+---
+
+### 6. Call to Action (`Ending`)
 
 Brand lockup with a rounded button that a cursor moves onto and clicks.
 
