@@ -1,0 +1,43 @@
+.anchor {
+  position: relative;
+  width: 256px;
+  height: 256px;
+  opacity: var(--icon-opacity);
+  filter: blur(var(--icon-blur));
+  transform: translateX(var(--icon-offset-x)) scale(var(--icon-scale));
+  will-change: transform, filter, opacity;
+}
+
+.tile {
+  width: 256px;
+  height: 256px;
+  border-radius: 60px;
+  background-color: var(--card-color);
+  box-shadow: 0 24px 60px -18px rgba(15, 23, 42, 0.16),
+    0 4px 16px rgba(15, 23, 42, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge {
+  position: absolute;
+  top: -22px;
+  right: -22px;
+  min-width: 92px;
+  height: 92px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background-color: var(--badge-color);
+  color: #ffffff;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 26px -8px rgba(15, 23, 42, 0.28);
+  opacity: var(--badge-opacity);
+  transform: scale(var(--badge-scale));
+  box-sizing: border-box;
+}
