@@ -1,0 +1,10 @@
+.sweep {
+  position: absolute;
+  top: -0.06em;
+  bottom: -0.08em;
+  left: var(--sweep-left);
+  width: var(--sweep-width);
+  background-color: var(--sweep-color);
+  opacity: var(--sweep-opacity);
+  pointer-events: none;
+}
