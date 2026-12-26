@@ -1,16 +1,23 @@
+![Velo Motions](./docs/banner.svg)
+
 # Velo Motions
 
-Fast, modular hackathon demo video studio built with Next.js and Remotion.
+Fast, modular hackathon demo video studio built with **Next.js** and **Remotion**.
 
-## Commands
+`remotion` · `nextjs` · `react` · `typescript` · `motion-graphics` · `product-demo` · `hackathon` · `MIT`
 
-```bash
-npm.cmd run dev        # Start the landing page (http://localhost:3000)
-npm.cmd run build      # Build the static landing page
-npm.cmd run studio     # Open Remotion Studio (http://localhost:3001)
-npm.cmd run render     # Export out/full-video.mp4 (1080p, 30fps)
-npm.cmd run typecheck  # Check TypeScript types
-```
+---
+
+## About
+
+**Velo Motions** turns product ideas into crisp, repeatable **1080p 30fps** demo videos without dragging clips on a timeline.
+
+- **Modular by design:** Every video scene lives in its own folder with its component, sub-components, motion hook, interface, and CSS modules.
+- **Brand-driven:** Change the product name, logo, colors, and copy once in `src/data/defaultProject.ts` and every scene updates together.
+- **Fast landing page:** The marketing homepage (`/`) renders pure static HTML with zero video player overhead.
+- **Zero clutter:** No inline CSS, no comments, simple readable names across every file.
+
+---
 
 ## Motion Previews
 
@@ -76,3 +83,37 @@ Brand lockup with a rounded button that a cursor moves onto and clicks.
 - `src/shared/` — Code reused by 2+ folders (`BrandLogo`, `CursorArrow`, `useCssVariables`, project types)
 - `src/components/` — Landing page sections, each grouped with its own `.tsx`, `.module.css`, and `.interface.ts`
 - `src/remotion/videos/` — Modular Remotion videos, each with its own sub-components, hook, interface, and CSS modules
+- `docs/` — SVG banner and animated GIF previews
+
+---
+
+## Commands & Local Setup
+
+### Prerequisites
+- Node.js 20+
+- npm 10+
+- Google Chrome (for local Remotion rendering)
+
+### Install & Run
+
+```bash
+git clone <your-repo-url>
+cd velo-motions
+npm.cmd install
+```
+
+```bash
+npm.cmd run dev        # Start the landing page (http://localhost:3000)
+npm.cmd run build      # Build the static landing page
+npm.cmd run studio     # Open Remotion Studio (http://localhost:3001)
+npm.cmd run render     # Export out/full-video.mp4 (1080p, 30fps)
+npm.cmd run typecheck  # Check TypeScript types
+```
+
+*(On macOS / Linux, use `npm` instead of `npm.cmd`.)*
+
+---
+
+## License
+
+Released under the [MIT License](./LICENSE).
