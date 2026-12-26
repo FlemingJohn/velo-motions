@@ -14,11 +14,12 @@ npm.cmd run typecheck
 
 ## Motion Components
 
-`FullVideo` chains the active scenes below into one 1080p 30fps sequence (`420 frames` / `14s`):
+`FullVideo` chains the active scenes below into one 1080p 30fps sequence (`600 frames` / `20s`):
 
 | Preview | Composition | Role | Duration | Folder | Sub-components |
 | --- | --- | --- | --- | --- | --- |
 | ![HeroShowcase](./docs/previews/hero-showcase.gif) | `HeroShowcase` | Opener | `135 frames` (`4.5s`) | `src/remotion/videos/heroShowcase/` | `BrandHeader`, `HeadlineSwitch`, `ProductWindow`, `DashboardGrid` |
+| ![UiHover3D](./docs/previews/3d-ui-hover.gif) | `UiHover3D` | Problem | `180 frames` (`6.0s`) | `src/remotion/videos/uiHover3D/` | `SideNav`, `FloatingCard`, `DashboardBoard` |
 | ![AiChatReply](./docs/previews/ai-chat-reply.gif) | `AiChatReply` | Feature | `135 frames` (`4.5s`) | `src/remotion/videos/aiChatReply/` | `UserBubble`, `ReplyStream` |
 | ![CallToAction](./docs/previews/call-to-action.gif) | `CallToAction` | Ending | `150 frames` (`5.0s`) | `src/remotion/videos/callToAction/` | `ActionButton`, `ClickCursor` |
 
