@@ -29,6 +29,14 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "problem-scene",
+      templateName: "3d-ui-hover",
+      durationInFrames: 180,
+      data: {
+        windowLabel: "Velo Motions Workspace",
+      },
+    },
+    {
       id: "chat-feature-scene",
       templateName: "ai-chat-reply",
       durationInFrames: 135,
