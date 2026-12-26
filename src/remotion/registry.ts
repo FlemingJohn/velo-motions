@@ -22,6 +22,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Opener/hero-showcase.mp4",
   },
   {
+    id: "word-wheel",
+    name: "Word Wheel",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 89,
+    summary:
+      "Fixed prefix sits beside a spinning vertical picker wheel that lands sharply on the final word.",
+    referenceVideo: "wevi-templates/Opener/word-wheel.mp4",
+  },
+  {
     id: "3d-ui-hover",
     name: "3D UI Hover",
     category: "Problem",
@@ -42,6 +52,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Transition/word-to-sentence-typing.mp4",
   },
   {
+    id: "agent-terminal",
+    name: "Agent Terminal",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 80,
+    summary:
+      "Clean terminal window types a command, streams monospace output, and scrolls to the final result.",
+    referenceVideo: "wevi-templates/Feature/agent-terminal.mp4",
+  },
+  {
     id: "ai-chat-reply",
     name: "AI Chat Reply",
     category: "Feature",
@@ -50,6 +70,26 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.",
     referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
+  },
+  {
+    id: "stat-roll",
+    name: "Stat Roll",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 99,
+    summary:
+      "Centered claim line builds word by word while a trailing metric rolls like an odometer and locks.",
+    referenceVideo: "wevi-templates/Feature/stat-roll.mp4",
+  },
+  {
+    id: "notification-pop",
+    name: "Notification Pop",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 135,
+    summary:
+      "App icon with unread badge nudges left and expands into a mobile notification banner.",
+    referenceVideo: "wevi-templates/Feature/notification-pop.mp4",
   },
   {
     id: "full-stop",
