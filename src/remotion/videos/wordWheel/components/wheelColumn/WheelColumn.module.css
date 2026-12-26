@@ -1,0 +1,24 @@
+.column {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.word {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  color: var(--word-color);
+  font-size: 100px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  transform-origin: left center;
+  opacity: var(--word-opacity);
+  filter: blur(var(--word-blur));
+  transform: translate3d(var(--word-x), calc(-50% + var(--word-y)), 0)
+    scale(var(--word-scale)) scaleY(var(--word-stretch));
+  will-change: transform, opacity, filter;
+}
