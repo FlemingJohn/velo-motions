@@ -11,19 +11,27 @@ import {
 import {
   aiChatReplyPropsSchema,
   callToActionPropsSchema,
+  fullStopPropsSchema,
   heroShowcasePropsSchema,
   uiHover3DPropsSchema,
   videoProjectSchema,
+  wordToSentenceTypingPropsSchema,
 } from "@/shared/types/project";
 import { FullVideo } from "./FullVideo";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
+import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
 
 type HeroShowcaseCompositionProps = z.infer<typeof heroShowcasePropsSchema>;
 type UiHover3DCompositionProps = z.infer<typeof uiHover3DPropsSchema>;
+type WordToSentenceTypingCompositionProps = z.infer<
+  typeof wordToSentenceTypingPropsSchema
+>;
 type AiChatReplyCompositionProps = z.infer<typeof aiChatReplyPropsSchema>;
+type FullStopCompositionProps = z.infer<typeof fullStopPropsSchema>;
 type CallToActionCompositionProps = z.infer<typeof callToActionPropsSchema>;
 
 const HeroShowcaseEntry: React.FC<HeroShowcaseCompositionProps> = (props) => {
@@ -34,8 +42,18 @@ const UiHover3DEntry: React.FC<UiHover3DCompositionProps> = (props) => {
   return <UiHover3D {...props} />;
 };
 
+const WordToSentenceTypingEntry: React.FC<
+  WordToSentenceTypingCompositionProps
+> = (props) => {
+  return <WordToSentenceTyping {...props} />;
+};
+
 const AiChatReplyEntry: React.FC<AiChatReplyCompositionProps> = (props) => {
   return <AiChatReply {...props} />;
+};
+
+const FullStopEntry: React.FC<FullStopCompositionProps> = (props) => {
+  return <FullStop {...props} />;
 };
 
 const CallToActionEntry: React.FC<CallToActionCompositionProps> = (props) => {
@@ -94,6 +112,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="WordToSentenceTyping"
+        component={WordToSentenceTypingEntry}
+        schema={wordToSentenceTypingPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          leadWord: "Ideas",
+          fullSentence: "Ideas turn into motion",
+        }}
+        durationInFrames={86}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="AiChatReply"
         component={AiChatReplyEntry}
         schema={aiChatReplyPropsSchema}
@@ -111,6 +144,20 @@ export const RemotionRoot: React.FC = () => {
           followUpMessage: "Awesome, render it in 1080p.",
         }}
         durationInFrames={135}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="FullStop"
+        component={FullStopEntry}
+        schema={fullStopPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          text: "Every frame ends with clarity.",
+        }}
+        durationInFrames={133}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
