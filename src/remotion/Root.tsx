@@ -9,33 +9,51 @@ import {
   defaultProject,
 } from "@/data/defaultProject";
 import {
+  agentTerminalPropsSchema,
   aiChatReplyPropsSchema,
   callToActionPropsSchema,
   fullStopPropsSchema,
   heroShowcasePropsSchema,
+  notificationPopPropsSchema,
+  statRollPropsSchema,
   uiHover3DPropsSchema,
   videoProjectSchema,
   wordToSentenceTypingPropsSchema,
+  wordWheelPropsSchema,
 } from "@/shared/types/project";
 import { FullVideo } from "./FullVideo";
+import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { CallToAction } from "./videos/callToAction/CallToAction";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { NotificationPop } from "./videos/notificationPop/NotificationPop";
+import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
+import { WordWheel } from "./videos/wordWheel/WordWheel";
 
 type HeroShowcaseCompositionProps = z.infer<typeof heroShowcasePropsSchema>;
+type WordWheelCompositionProps = z.infer<typeof wordWheelPropsSchema>;
 type UiHover3DCompositionProps = z.infer<typeof uiHover3DPropsSchema>;
 type WordToSentenceTypingCompositionProps = z.infer<
   typeof wordToSentenceTypingPropsSchema
 >;
+type AgentTerminalCompositionProps = z.infer<typeof agentTerminalPropsSchema>;
 type AiChatReplyCompositionProps = z.infer<typeof aiChatReplyPropsSchema>;
+type StatRollCompositionProps = z.infer<typeof statRollPropsSchema>;
+type NotificationPopCompositionProps = z.infer<
+  typeof notificationPopPropsSchema
+>;
 type FullStopCompositionProps = z.infer<typeof fullStopPropsSchema>;
 type CallToActionCompositionProps = z.infer<typeof callToActionPropsSchema>;
 
 const HeroShowcaseEntry: React.FC<HeroShowcaseCompositionProps> = (props) => {
   return <HeroShowcase {...props} />;
+};
+
+const WordWheelEntry: React.FC<WordWheelCompositionProps> = (props) => {
+  return <WordWheel {...props} />;
 };
 
 const UiHover3DEntry: React.FC<UiHover3DCompositionProps> = (props) => {
@@ -48,8 +66,22 @@ const WordToSentenceTypingEntry: React.FC<
   return <WordToSentenceTyping {...props} />;
 };
 
+const AgentTerminalEntry: React.FC<AgentTerminalCompositionProps> = (props) => {
+  return <AgentTerminal {...props} />;
+};
+
 const AiChatReplyEntry: React.FC<AiChatReplyCompositionProps> = (props) => {
   return <AiChatReply {...props} />;
+};
+
+const StatRollEntry: React.FC<StatRollCompositionProps> = (props) => {
+  return <StatRoll {...props} />;
+};
+
+const NotificationPopEntry: React.FC<NotificationPopCompositionProps> = (
+  props,
+) => {
+  return <NotificationPop {...props} />;
 };
 
 const FullStopEntry: React.FC<FullStopCompositionProps> = (props) => {
@@ -98,6 +130,32 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="WordWheel"
+        component={WordWheelEntry}
+        schema={wordWheelPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          fixedPrefix: "Built for",
+          words: [
+            "founders",
+            "designers",
+            "engineers",
+            "creators",
+            "storytellers",
+            "launchers",
+            "teams",
+            "builders",
+            "marketers",
+            "everyone",
+          ],
+        }}
+        durationInFrames={89}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="UiHover3D"
         component={UiHover3DEntry}
         schema={uiHover3DPropsSchema}
@@ -127,6 +185,33 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="AgentTerminal"
+        component={AgentTerminalEntry}
+        schema={agentTerminalPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          windowTitle: "Agent CLI",
+          statusLabel: "Running task",
+          command: "velo build --scenes all --optimize",
+          outputLines: [
+            "Analyzing brand tokens and story beats...",
+            "Generating kinetic motion timeline for 10 scenes.",
+            "",
+            "Compiled HeroShowcase and WordWheel.",
+            "",
+            "Streaming AgentTerminal and AiChatReply.",
+            "",
+            "Verified contrast, timing, and layout across 1,222 frames.",
+            "Ready to render 1920x1080 MP4.",
+          ],
+        }}
+        durationInFrames={80}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="AiChatReply"
         component={AiChatReplyEntry}
         schema={aiChatReplyPropsSchema}
@@ -142,6 +227,39 @@ export const RemotionRoot: React.FC = () => {
           ],
           closingLine: "Your demo video is ready to play.",
           followUpMessage: "Awesome, render it in 1080p.",
+        }}
+        durationInFrames={135}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="StatRoll"
+        component={StatRollEntry}
+        schema={statRollPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          prefixText: "Cut demo prep time by",
+          targetValue: 75,
+          suffix: "%",
+        }}
+        durationInFrames={99}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="NotificationPop"
+        component={NotificationPopEntry}
+        schema={notificationPopPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          badgeCount: 3,
+          title: "Launch video ready to ship",
+          body: "All 10 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+          timeLabel: "Now",
         }}
         durationInFrames={135}
         fps={VIDEO_FPS}
