@@ -32,6 +32,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Problem/3d-ui-hover.mp4",
   },
   {
+    id: "word-to-sentence-typing",
+    name: "Word to Sentence Typing",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 86,
+    summary:
+      "Lead word rises with pulsing ellipsis dots, sweeps into a caret, and types out the full sentence.",
+    referenceVideo: "wevi-templates/Transition/word-to-sentence-typing.mp4",
+  },
+  {
     id: "ai-chat-reply",
     name: "AI Chat Reply",
     category: "Feature",
@@ -40,6 +50,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.",
     referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
+  },
+  {
+    id: "full-stop",
+    name: "Full Stop",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 133,
+    summary:
+      "Input bar dot launches upward, match-cuts into a period, and reveals the statement right-to-left.",
+    referenceVideo: "wevi-templates/Transition/full-stop.mp4",
   },
   {
     id: "call-to-action",
