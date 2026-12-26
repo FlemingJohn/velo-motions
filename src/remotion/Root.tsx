@@ -12,19 +12,26 @@ import {
   aiChatReplyPropsSchema,
   callToActionPropsSchema,
   heroShowcasePropsSchema,
+  uiHover3DPropsSchema,
   videoProjectSchema,
 } from "@/shared/types/project";
 import { FullVideo } from "./FullVideo";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { CallToAction } from "./videos/callToAction/CallToAction";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 
 type HeroShowcaseCompositionProps = z.infer<typeof heroShowcasePropsSchema>;
+type UiHover3DCompositionProps = z.infer<typeof uiHover3DPropsSchema>;
 type AiChatReplyCompositionProps = z.infer<typeof aiChatReplyPropsSchema>;
 type CallToActionCompositionProps = z.infer<typeof callToActionPropsSchema>;
 
 const HeroShowcaseEntry: React.FC<HeroShowcaseCompositionProps> = (props) => {
   return <HeroShowcase {...props} />;
+};
+
+const UiHover3DEntry: React.FC<UiHover3DCompositionProps> = (props) => {
+  return <UiHover3D {...props} />;
 };
 
 const AiChatReplyEntry: React.FC<AiChatReplyCompositionProps> = (props) => {
@@ -67,6 +74,20 @@ export const RemotionRoot: React.FC = () => {
           secondHeadline: "Ready for demo day in seconds.",
         }}
         durationInFrames={135}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="UiHover3D"
+        component={UiHover3DEntry}
+        schema={uiHover3DPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          windowLabel: "Velo Motions Workspace",
+        }}
+        durationInFrames={180}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
