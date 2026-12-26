@@ -1,0 +1,21 @@
+.dot {
+  position: absolute;
+  width: var(--dot-width);
+  height: var(--dot-height);
+  border-radius: 999px;
+  background-color: var(--dot-color);
+  opacity: var(--dot-opacity);
+  filter: blur(var(--dot-blur));
+  transform: translate(-50%, -50%) translate(var(--dot-x), var(--dot-y));
+  pointer-events: none;
+}
+
+.canvas {
+  left: 0;
+  top: 0;
+}
+
+.anchor {
+  left: 50%;
+  top: 76%;
+}
