@@ -1,0 +1,38 @@
+.bar {
+  position: absolute;
+  left: -200px;
+  top: 50%;
+  width: 1515px;
+  height: 390px;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  background-color: var(--card-color);
+  border: 1px solid rgba(15, 23, 42, 0.04);
+  box-shadow:
+    0 28px 64px rgba(15, 23, 42, 0.08),
+    0 8px 22px rgba(15, 23, 42, 0.04);
+}
+
+.secondaryDot {
+  position: absolute;
+  left: 966px;
+  top: 50%;
+  width: 116px;
+  height: 116px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background-color: var(--secondary-color);
+}
+
+.cutoutArc {
+  position: absolute;
+  left: 1189px;
+  top: 50%;
+  width: 214px;
+  height: 214px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  border: 3px solid transparent;
+  border-right-color: rgba(15, 23, 42, 0.14);
+  opacity: var(--cutout-opacity);
+}
