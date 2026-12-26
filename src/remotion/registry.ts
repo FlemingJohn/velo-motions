@@ -22,6 +22,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Opener/hero-showcase.mp4",
   },
   {
+    id: "3d-ui-hover",
+    name: "3D UI Hover",
+    category: "Problem",
+    usesProductUi: true,
+    defaultDurationInFrames: 180,
+    summary:
+      "Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.",
+    referenceVideo: "wevi-templates/Problem/3d-ui-hover.mp4",
+  },
+  {
     id: "ai-chat-reply",
     name: "AI Chat Reply",
     category: "Feature",
