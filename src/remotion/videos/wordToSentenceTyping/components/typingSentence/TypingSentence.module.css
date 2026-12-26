@@ -1,0 +1,21 @@
+.wrap {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: pre;
+  flex-shrink: 0;
+}
+
+.text {
+  color: var(--ink-color);
+}
+
+.caret {
+  display: inline-block;
+  width: 22px;
+  height: 0.96em;
+  margin-left: 16px;
+  background-color: var(--ink-color);
+  transform: translateY(0.1em) scaleY(var(--caret-scale-y));
+  transform-origin: center center;
+  flex-shrink: 0;
+}
