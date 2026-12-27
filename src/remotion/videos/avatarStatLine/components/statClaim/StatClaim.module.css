@@ -1,0 +1,25 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+  font-size: 66px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+.compact {
+  font-size: 54px;
+}
+
+.measure {
+  visibility: hidden;
+  display: block;
+}
+
+.visible {
+  position: absolute;
+  inset: 0;
+  color: var(--text-color);
+  display: block;
+}
