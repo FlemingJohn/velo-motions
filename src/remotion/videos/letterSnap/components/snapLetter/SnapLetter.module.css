@@ -1,0 +1,18 @@
+.letter {
+  display: inline-block;
+  transform: translate(var(--letter-x), var(--letter-y))
+    rotate(var(--letter-rotate)) scale(var(--letter-scale));
+  opacity: var(--letter-opacity);
+  filter: blur(var(--letter-blur));
+  transform-origin: center center;
+  will-change: transform, opacity, filter;
+}
+
+.keystoneBlur {
+  filter: url(#letter-snap-keystone-blur);
+}
+
+.space {
+  display: inline-block;
+  width: 0.28em;
+}
