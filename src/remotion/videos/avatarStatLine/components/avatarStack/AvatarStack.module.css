@@ -1,0 +1,51 @@
+.stack {
+  display: inline-flex;
+  align-items: center;
+}
+
+.avatar {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 3px solid var(--card-color);
+  box-shadow: 0 12px 24px -10px rgba(15, 23, 42, 0.24);
+  margin-left: -18px;
+  transform: translateX(var(--avatar-x));
+  opacity: var(--avatar-opacity);
+  z-index: var(--avatar-z);
+  box-sizing: border-box;
+  flex-shrink: 0;
+  will-change: transform, opacity;
+}
+
+.avatarFirst {
+  margin-left: 0;
+}
+
+.tint0 {
+  background-color: #d6dae1;
+  color: #3a3f47;
+}
+
+.tint1 {
+  background-color: color-mix(in srgb, var(--primary-color) 18%, #e2e5ea);
+  color: color-mix(in srgb, var(--primary-color) 42%, #2c3138);
+}
+
+.tint2 {
+  background-color: #cfd4dc;
+  color: #2f343c;
+}
+
+.tint3 {
+  background-color: color-mix(in srgb, var(--accent-color) 16%, #e5e7eb);
+  color: color-mix(in srgb, var(--accent-color) 38%, #343941);
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
