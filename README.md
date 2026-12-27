@@ -21,9 +21,9 @@ Fast, modular hackathon demo video studio built with **Next.js** and **Remotion*
 
 ## Motion Previews
 
-`FullVideo` chains these scenes into one 1080p 30fps video (`2,392 frames` / `79.7s`):
+`FullVideo` chains these scenes into one 1080p 30fps video (`2,907 frames` / `96.9s`):
 
-`LogoUnfold` → `HeroShowcase` → `WordWheel` → `ButtonWord` → `UiHover3D` → `CloseTheTabs` → `WordToSentenceTyping` → `AgentTerminal` → `AiChecklist` → `VerticalLabelPopIn` → `AiChatReply` → `FeatureWall` → `DecodeDrop` → `LetterSnap` → `StatRoll` → `DialIn` → `AvatarStatLine` → `EchoWord` → `NotificationPop` → `LogoToggle` → `FullStop` → `CallToAction`
+`LogoUnfold` → `HeroShowcase` → `WordPulse` → `WordWheel` → `ButtonWord` → `UiHover3D` → `CloseTheTabs` → `WordToSentenceTyping` → `SingleCommandLine` → `AgentTerminal` → `AiChecklist` → `VerticalLabelPopIn` → `AiChatReply` → `ChatConversation` → `FeatureWall` → `DecodeDrop` → `LetterSnap` → `StatRoll` → `DialIn` → `AvatarStatLine` → `EchoWord` → `NotificationPop` → `DockLift` → `LogoToggle` → `FullStop` → `CallToAction`
 
 ---
 
@@ -51,7 +51,19 @@ Logo in the center, two headlines that switch smoothly, and a rising product win
 
 ---
 
-### 3. Word Wheel (`Opener`)
+### 3. Word Pulse (`Opener`)
+
+Rapid editorial single-word cuts punch in with a left-to-right gradient ink sweep over a subtly pulsing studio spotlight.
+
+![WordPulse](./docs/previews/word-pulse.gif)
+
+- **Duration:** `135 frames` (`4.5s`)
+- **Folder:** `src/remotion/videos/wordPulse/`
+- **Sub-components:** `WordStage`, `PulseWord`
+
+---
+
+### 4. Word Wheel (`Opener`)
 
 Fixed prefix stays locked while a vertical picker wheel spins through words and snaps one into place.
 
@@ -63,7 +75,7 @@ Fixed prefix stays locked while a vertical picker wheel spins through words and 
 
 ---
 
-### 4. Button Word (`Opener`)
+### 5. Button Word (`Opener`)
 
 Wide sentence introduces an inline pill button, the camera punches in tightly, and a cursor glides over and clicks it with a brand fill flood.
 
@@ -75,7 +87,7 @@ Wide sentence introduces an inline pill button, the camera punches in tightly, a
 
 ---
 
-### 5. 3D UI Hover (`Problem`)
+### 6. 3D UI Hover (`Problem`)
 
 Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.
 
@@ -87,7 +99,7 @@ Dashboard tilts into 3D perspective while each card lifts off in sequence and se
 
 ---
 
-### 6. Close the Tabs (`Feature`)
+### 7. Close the Tabs (`Feature`)
 
 Crowded browser tab strip pans left as competing tabs drop away one by one, leaving only the active brand tab.
 
@@ -99,7 +111,7 @@ Crowded browser tab strip pans left as competing tabs drop away one by one, leav
 
 ---
 
-### 7. Word to Sentence Typing (`Transition`)
+### 8. Word to Sentence Typing (`Transition`)
 
 Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and expands into a typed sentence with follow-camera pan.
 
@@ -111,7 +123,19 @@ Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and exp
 
 ---
 
-### 8. Agent Terminal (`Feature`)
+### 9. Single Command Line (`Feature`)
+
+Punchy setup headline with a whip-blurred monospace install command typing out inside a clean shell box and brand underline sweep.
+
+![SingleCommandLine](./docs/previews/single-command-line.gif)
+
+- **Duration:** `48 frames` (`1.6s`)
+- **Folder:** `src/remotion/videos/singleCommandLine/`
+- **Sub-components:** `CommandHeadline`, `CommandBox`
+
+---
+
+### 10. Agent Terminal (`Feature`)
 
 Clean CLI window types a monospace command, streams multi-line output, and scrolls to the final lines.
 
@@ -123,7 +147,7 @@ Clean CLI window types a monospace command, streams multi-line output, and scrol
 
 ---
 
-### 9. AI Checklist (`Feature`)
+### 11. AI Checklist (`Feature`)
 
 Logo and header anchor a connected vertical timeline of animated check rows that collapses into a centered summary.
 
@@ -135,7 +159,7 @@ Logo and header anchor a connected vertical timeline of animated check rows that
 
 ---
 
-### 10. Vertical Label Pop In (`Feature`)
+### 12. Vertical Label Pop In (`Feature`)
 
 Inline headline builds word by word while a 3-pill vertical tag stack splits open beside it, holds, and collapses back cleanly.
 
@@ -147,7 +171,7 @@ Inline headline builds word by word while a 3-pill vertical tag stack splits ope
 
 ---
 
-### 11. AI Chat Reply (`Feature`)
+### 13. AI Chat Reply (`Feature`)
 
 User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.
 
@@ -159,7 +183,19 @@ User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up 
 
 ---
 
-### 12. Feature Wall (`Feature`)
+### 14. Chat Conversation (`Feature`)
+
+Five depth-layered chat bubbles weave along a curving S-path with rack-focus pullback, vector avatars, and brand replies.
+
+![ChatConversation](./docs/previews/chat-conversation.gif)
+
+- **Duration:** `220 frames` (`7.3s`)
+- **Folder:** `src/remotion/videos/chatConversation/`
+- **Sub-components:** `MessageBubble`, `SenderAvatar`
+
+---
+
+### 15. Feature Wall (`Feature`)
 
 Centered brand logo anchors a 5-row staggered wall of outlined pills typing out distinct features before pushing forward.
 
@@ -171,7 +207,7 @@ Centered brand logo anchors a 5-row staggered wall of outlined pills typing out 
 
 ---
 
-### 13. Decode Drop (`Feature`)
+### 16. Decode Drop (`Feature`)
 
 Blurred cipher rows unscramble into a crisp sentence, isolate a single focus word, and whip-blur off screen.
 
@@ -183,7 +219,7 @@ Blurred cipher rows unscramble into a crisp sentence, isolate a single focus wor
 
 ---
 
-### 14. Letter Snap (`Transition`)
+### 17. Letter Snap (`Transition`)
 
 Deterministic scattered letters tumble into baseline kerning as the final keystone letter drops straight down with vertical motion blur.
 
@@ -195,7 +231,7 @@ Deterministic scattered letters tumble into baseline kerning as the final keysto
 
 ---
 
-### 15. Stat Roll (`Feature`)
+### 18. Stat Roll (`Feature`)
 
 Centered metric sentence with a vertical motion-blurred odometer rolling smoothly into the target stat.
 
@@ -207,7 +243,7 @@ Centered metric sentence with a vertical motion-blurred odometer rolling smoothl
 
 ---
 
-### 16. Dial In (`Transition`)
+### 19. Dial In (`Transition`)
 
 Curved arc dial and pivoting needle sweep cleanly onto the target stat before morphing inline into the surrounding caption.
 
@@ -219,7 +255,7 @@ Curved arc dial and pivoting needle sweep cleanly onto the target stat before mo
 
 ---
 
-### 17. Avatar Stat Line (`Feature`)
+### 20. Avatar Stat Line (`Feature`)
 
 Overlapping vector avatar stack slides in alongside a bold social-proof claim line that pulls back and types out completely.
 
@@ -231,7 +267,7 @@ Overlapping vector avatar stack slides in alongside a bold social-proof claim li
 
 ---
 
-### 18. Echo Word (`Feature`)
+### 21. Echo Word (`Feature`)
 
 Macro pill zooms out into a staggered repeating grid wall and collapses into a spinning-ring status pill.
 
@@ -243,7 +279,7 @@ Macro pill zooms out into a staggered repeating grid wall and collapses into a s
 
 ---
 
-### 19. Notification Pop (`Feature`)
+### 22. Notification Pop (`Feature`)
 
 App icon tile with unread badge nudges left and expands into a full notification banner before blurring out.
 
@@ -255,7 +291,19 @@ App icon tile with unread badge nudges left and expands into a full notification
 
 ---
 
-### 20. Logo Toggle (`Transition`)
+### 23. Dock Lift (`Transition`)
+
+Frosted 5-icon app dock collapses smoothly as the center brand tile lifts upward with a soft glow and optional caption.
+
+![DockLift](./docs/previews/dock-lift.gif)
+
+- **Duration:** `112 frames` (`3.7s`)
+- **Folder:** `src/remotion/videos/dockLift/`
+- **Sub-components:** `DockShelf`, `DockTile`
+
+---
+
+### 24. Logo Toggle (`Transition`)
 
 Floating pill card with logo tile and label clicks a toggle switch ON, holds, then folds cleanly into the logo.
 
@@ -267,7 +315,7 @@ Floating pill card with logo tile and label clicks a toggle switch ON, holds, th
 
 ---
 
-### 21. Full Stop (`Transition`)
+### 25. Full Stop (`Transition`)
 
 Pill-bar dot launches upward, collapses into a period anchor, and reveals the statement right-to-left from blur to sharp.
 
@@ -279,7 +327,7 @@ Pill-bar dot launches upward, collapses into a period anchor, and reveals the st
 
 ---
 
-### 22. Call to Action (`Ending`)
+### 26. Call to Action (`Ending`)
 
 Brand lockup with a rounded button that a cursor moves onto and clicks.
 
