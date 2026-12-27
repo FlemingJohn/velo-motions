@@ -12,6 +12,16 @@ export interface VideoTemplateInfo {
 
 export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
   {
+    id: "logo-unfold",
+    name: "Logo Unfold",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 75,
+    summary:
+      "Brand mark settles and glides left while the product wordmark unfolds letter by letter behind it.",
+    referenceVideo: "wevi-templates/Opener/logo-unfold.mp4",
+  },
+  {
     id: "hero-showcase",
     name: "Hero Showcase",
     category: "Opener",
@@ -50,6 +60,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.",
     referenceVideo: "wevi-templates/Problem/3d-ui-hover.mp4",
+  },
+  {
+    id: "close-the-tabs",
+    name: "Close the Tabs",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 88,
+    summary:
+      "Crowded browser tab strip pans left as competing tabs drop away, leaving your brand tab alone.",
+    referenceVideo: "wevi-templates/Feature/close-the-tabs.mp4",
   },
   {
     id: "word-to-sentence-typing",
@@ -102,6 +122,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
   },
   {
+    id: "feature-wall",
+    name: "Feature Wall",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Five-row pill wall types feature labels around your logo before zooming forward over soft blur.",
+    referenceVideo: "wevi-templates/Feature/feature-wall.mp4",
+  },
+  {
     id: "decode-drop",
     name: "Decode Drop",
     category: "Feature",
@@ -140,6 +170,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Curved number dial spins beneath a pivoting needle, locks on target, and completes the sentence.",
     referenceVideo: "wevi-templates/Transition/dial-in.mp4",
+  },
+  {
+    id: "avatar-stat-line",
+    name: "Avatar Stat Line",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 90,
+    summary:
+      "Overlapping vector avatars sit above a social-proof line that pulls back to reveal the full claim.",
+    referenceVideo: "wevi-templates/Feature/avatar-stat-line.mp4",
   },
   {
     id: "echo-word",
