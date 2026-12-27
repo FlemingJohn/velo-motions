@@ -11,9 +11,13 @@ import {
 import {
   agentTerminalPropsSchema,
   aiChatReplyPropsSchema,
+  aiChecklistPropsSchema,
   callToActionPropsSchema,
+  decodeDropPropsSchema,
+  echoWordPropsSchema,
   fullStopPropsSchema,
   heroShowcasePropsSchema,
+  logoTogglePropsSchema,
   notificationPopPropsSchema,
   statRollPropsSchema,
   uiHover3DPropsSchema,
@@ -24,9 +28,13 @@ import {
 import { FullVideo } from "./FullVideo";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
+import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
+import { EchoWord } from "./videos/echoWord/EchoWord";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
@@ -40,11 +48,15 @@ type WordToSentenceTypingCompositionProps = z.infer<
   typeof wordToSentenceTypingPropsSchema
 >;
 type AgentTerminalCompositionProps = z.infer<typeof agentTerminalPropsSchema>;
+type AiChecklistCompositionProps = z.infer<typeof aiChecklistPropsSchema>;
 type AiChatReplyCompositionProps = z.infer<typeof aiChatReplyPropsSchema>;
+type DecodeDropCompositionProps = z.infer<typeof decodeDropPropsSchema>;
 type StatRollCompositionProps = z.infer<typeof statRollPropsSchema>;
+type EchoWordCompositionProps = z.infer<typeof echoWordPropsSchema>;
 type NotificationPopCompositionProps = z.infer<
   typeof notificationPopPropsSchema
 >;
+type LogoToggleCompositionProps = z.infer<typeof logoTogglePropsSchema>;
 type FullStopCompositionProps = z.infer<typeof fullStopPropsSchema>;
 type CallToActionCompositionProps = z.infer<typeof callToActionPropsSchema>;
 
@@ -70,18 +82,34 @@ const AgentTerminalEntry: React.FC<AgentTerminalCompositionProps> = (props) => {
   return <AgentTerminal {...props} />;
 };
 
+const AiChecklistEntry: React.FC<AiChecklistCompositionProps> = (props) => {
+  return <AiChecklist {...props} />;
+};
+
 const AiChatReplyEntry: React.FC<AiChatReplyCompositionProps> = (props) => {
   return <AiChatReply {...props} />;
+};
+
+const DecodeDropEntry: React.FC<DecodeDropCompositionProps> = (props) => {
+  return <DecodeDrop {...props} />;
 };
 
 const StatRollEntry: React.FC<StatRollCompositionProps> = (props) => {
   return <StatRoll {...props} />;
 };
 
+const EchoWordEntry: React.FC<EchoWordCompositionProps> = (props) => {
+  return <EchoWord {...props} />;
+};
+
 const NotificationPopEntry: React.FC<NotificationPopCompositionProps> = (
   props,
 ) => {
   return <NotificationPop {...props} />;
+};
+
+const LogoToggleEntry: React.FC<LogoToggleCompositionProps> = (props) => {
+  return <LogoToggle {...props} />;
 };
 
 const FullStopEntry: React.FC<FullStopCompositionProps> = (props) => {
@@ -212,6 +240,54 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="AiChecklist"
+        component={AiChecklistEntry}
+        schema={aiChecklistPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          headerText: "Shipping your launch video automatically.",
+          steps: [
+            {
+              title: "Extract brand tokens",
+              detail: "Style guide -> Palette & type",
+              badge: "Done",
+            },
+            {
+              title: "Structure story beats",
+              detail: "Script -> 14 paced scenes",
+              badge: "Done",
+            },
+            {
+              title: "Choreograph motion",
+              detail: "Keyframes -> Spring easing",
+              badge: "Done",
+            },
+            {
+              title: "Sync typography",
+              detail: "Headlines -> Exact baselines",
+              badge: "Done",
+            },
+            {
+              title: "Verify visual layout",
+              detail: "Frames -> Zero clipping",
+              badge: "Done",
+            },
+            {
+              title: "Export launch cut",
+              detail: "1080p MP4 -> Ready to share",
+              badge: "Ready",
+            },
+          ],
+          summaryText:
+            "From rough brief to polished motion, every step runs end to end.",
+        }}
+        durationInFrames={135}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="AiChatReply"
         component={AiChatReplyEntry}
         schema={aiChatReplyPropsSchema}
@@ -235,6 +311,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="DecodeDrop"
+        component={DecodeDropEntry}
+        schema={decodeDropPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          sentence: "Turn product ideas into launch videos fast",
+          focusWord: "launch",
+        }}
+        durationInFrames={105}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="StatRoll"
         component={StatRollEntry}
         schema={statRollPropsSchema}
@@ -251,6 +342,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="EchoWord"
+        component={EchoWordEntry}
+        schema={echoWordPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          echoWord: "Launch",
+          finalLabel: "Ready to ship",
+        }}
+        durationInFrames={86}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="NotificationPop"
         component={NotificationPopEntry}
         schema={notificationPopPropsSchema}
@@ -258,10 +364,24 @@ export const RemotionRoot: React.FC = () => {
           brand: defaultProject.brand,
           badgeCount: 3,
           title: "Launch video ready to ship",
-          body: "All 10 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+          body: "All 14 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
           timeLabel: "Now",
         }}
         durationInFrames={135}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="LogoToggle"
+        component={LogoToggleEntry}
+        schema={logoTogglePropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          label: "Velo Motions",
+        }}
+        durationInFrames={103}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
