@@ -1,0 +1,52 @@
+.container {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: var(--caption-visible);
+}
+
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28em;
+  font-size: var(--caption-font-size);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+.wordSlot {
+  position: relative;
+  display: inline-block;
+  opacity: var(--word-opacity);
+  filter: blur(var(--word-blur));
+}
+
+.wordBase {
+  color: var(--muted-color);
+  white-space: nowrap;
+}
+
+.wordCrisp {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--text-color);
+  opacity: var(--word-color-mix);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.targetNumber {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-color);
+  transform: translate(var(--target-offset-x), var(--target-offset-y))
+    scale(var(--target-scale));
+  transform-origin: center center;
+}
