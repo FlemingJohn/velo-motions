@@ -49,6 +49,16 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "button-word-scene",
+      templateName: "button-word",
+      durationInFrames: 91,
+      data: {
+        beforeWord: "Make every launch",
+        buttonWord: "ship",
+        afterWord: "faster",
+      },
+    },
+    {
       id: "problem-scene",
       templateName: "3d-ui-hover",
       durationInFrames: 180,
@@ -100,7 +110,7 @@ export const defaultProject: VideoProject = {
           },
           {
             title: "Structure story beats",
-            detail: "Script -> 14 paced scenes",
+            detail: "Script -> 18 paced scenes",
             badge: "Done",
           },
           {
@@ -126,6 +136,15 @@ export const defaultProject: VideoProject = {
         ],
         summaryText:
           "From rough brief to polished motion, every step runs end to end.",
+      },
+    },
+    {
+      id: "vertical-label-pop-in-scene",
+      templateName: "vertical-label-pop-in",
+      durationInFrames: 99,
+      data: {
+        headline: "Ship motion that feels",
+        labels: ["Fast", "Branded", "Ready"],
       },
     },
     {
@@ -155,6 +174,15 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "letter-snap-scene",
+      templateName: "letter-snap",
+      durationInFrames: 88,
+      data: {
+        word: "momentum",
+        caption: "Every frame locked into place.",
+      },
+    },
+    {
       id: "stat-roll-scene",
       templateName: "stat-roll",
       durationInFrames: 99,
@@ -162,6 +190,17 @@ export const defaultProject: VideoProject = {
         prefixText: "Cut demo prep time by",
         targetValue: 75,
         suffix: "%",
+      },
+    },
+    {
+      id: "dial-in-scene",
+      templateName: "dial-in",
+      durationInFrames: 105,
+      data: {
+        targetValue: 10,
+        unit: "x",
+        prefixText: "Ship",
+        suffixText: "faster launch videos",
       },
     },
     {
@@ -180,7 +219,7 @@ export const defaultProject: VideoProject = {
       data: {
         badgeCount: 3,
         title: "Launch video ready to ship",
-        body: "All 14 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+        body: "All 18 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
         timeLabel: "Now",
       },
     },
