@@ -1,0 +1,20 @@
+.row {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.26em;
+  white-space: nowrap;
+  font-size: 88px;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.028em;
+  color: var(--headline-color);
+  flex-shrink: 0;
+}
+
+.word {
+  display: inline-block;
+  opacity: var(--word-opacity);
+  transform: translateY(var(--word-y)) scale(var(--word-scale));
+  filter: blur(var(--word-blur));
+  will-change: transform, opacity, filter;
+}
