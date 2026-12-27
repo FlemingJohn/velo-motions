@@ -1,0 +1,35 @@
+.strip {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 272px;
+  display: flex;
+  align-items: flex-end;
+  padding-left: 112px;
+  box-sizing: border-box;
+  border-top-left-radius: 56px;
+  background-color: #ffffff;
+}
+
+.trafficLights {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-right: 118px;
+  margin-bottom: 92px;
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background-color: #b4b7be;
+}
+
+.tabTrack {
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+  flex-shrink: 0;
+}
