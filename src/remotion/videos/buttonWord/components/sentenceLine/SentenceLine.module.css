@@ -1,0 +1,92 @@
+.anchor {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 74px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.beforeGroup {
+  position: absolute;
+  right: calc(100% + 0.3em);
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28em;
+  white-space: nowrap;
+  color: var(--text-color);
+}
+
+.prefixWord {
+  display: inline-block;
+  opacity: var(--word-opacity);
+  transform: translate3d(0, var(--word-y), 0);
+  will-change: transform, opacity;
+}
+
+.buttonSlot {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: var(--button-opacity);
+  transform: scale(var(--button-scale));
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.buttonRipple {
+  position: absolute;
+  inset: -6px;
+  border-radius: 18px;
+  border: 2.5px solid var(--primary-color);
+  opacity: var(--ripple-opacity);
+  transform: scale(var(--ripple-scale));
+  pointer-events: none;
+}
+
+.buttonPill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.18em 0.36em 0.22em;
+  border-radius: 14px;
+  background-color: #4f5259;
+  color: #ffffff;
+  white-space: nowrap;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9),
+    0 0 0 3px rgba(15, 23, 42, 0.14),
+    0 10px 26px -12px rgba(15, 23, 42, 0.32);
+}
+
+.buttonActiveFill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-color: var(--primary-color);
+  opacity: var(--button-active);
+  pointer-events: none;
+}
+
+.buttonLabel {
+  position: relative;
+  z-index: 1;
+}
+
+.afterWord {
+  position: absolute;
+  left: calc(100% + 0.3em);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  color: var(--text-color);
+  opacity: var(--after-opacity);
+}
