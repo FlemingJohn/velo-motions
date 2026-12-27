@@ -4,15 +4,19 @@ import type { Brand, VideoProject, VideoScene } from "@/shared/types/project";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
+import { AvatarStatLine } from "./videos/avatarStatLine/AvatarStatLine";
 import { ButtonWord } from "./videos/buttonWord/ButtonWord";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { CloseTheTabs } from "./videos/closeTheTabs/CloseTheTabs";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
 import { DialIn } from "./videos/dialIn/DialIn";
 import { EchoWord } from "./videos/echoWord/EchoWord";
+import { FeatureWall } from "./videos/featureWall/FeatureWall";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
+import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
@@ -22,6 +26,8 @@ import { WordWheel } from "./videos/wordWheel/WordWheel";
 
 function renderScene(scene: VideoScene, brand: Brand) {
   switch (scene.templateName) {
+    case "logo-unfold":
+      return <LogoUnfold brand={brand} {...scene.data} />;
     case "hero-showcase":
       return <HeroShowcase brand={brand} {...scene.data} />;
     case "word-wheel":
@@ -30,6 +36,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <ButtonWord brand={brand} {...scene.data} />;
     case "3d-ui-hover":
       return <UiHover3D brand={brand} {...scene.data} />;
+    case "close-the-tabs":
+      return <CloseTheTabs brand={brand} {...scene.data} />;
     case "word-to-sentence-typing":
       return <WordToSentenceTyping brand={brand} {...scene.data} />;
     case "agent-terminal":
@@ -40,6 +48,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <VerticalLabelPopIn brand={brand} {...scene.data} />;
     case "ai-chat-reply":
       return <AiChatReply brand={brand} {...scene.data} />;
+    case "feature-wall":
+      return <FeatureWall brand={brand} {...scene.data} />;
     case "decode-drop":
       return <DecodeDrop brand={brand} {...scene.data} />;
     case "letter-snap":
@@ -48,6 +58,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <StatRoll brand={brand} {...scene.data} />;
     case "dial-in":
       return <DialIn brand={brand} {...scene.data} />;
+    case "avatar-stat-line":
+      return <AvatarStatLine brand={brand} {...scene.data} />;
     case "echo-word":
       return <EchoWord brand={brand} {...scene.data} />;
     case "notification-pop":
