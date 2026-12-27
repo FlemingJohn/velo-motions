@@ -1,0 +1,35 @@
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--stage-bg);
+  overflow: hidden;
+}
+
+.spotlight {
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(
+    ellipse at 50% 48%,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.92) 34%,
+    rgba(226, 229, 235, 0.55) 72%,
+    rgba(208, 212, 220, 0.72) 100%
+  );
+  transform: scale(var(--spotlight-scale));
+  will-change: transform;
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
