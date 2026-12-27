@@ -21,9 +21,9 @@ Fast, modular hackathon demo video studio built with **Next.js** and **Remotion*
 
 ## Motion Previews
 
-`FullVideo` chains these scenes into one 1080p 30fps video (`1,222 frames` / `40.7s`):
+`FullVideo` chains these scenes into one 1080p 30fps video (`1,651 frames` / `55.0s`):
 
-`HeroShowcase` → `WordWheel` → `UiHover3D` → `WordToSentenceTyping` → `AgentTerminal` → `AiChatReply` → `StatRoll` → `NotificationPop` → `FullStop` → `CallToAction`
+`HeroShowcase` → `WordWheel` → `UiHover3D` → `WordToSentenceTyping` → `AgentTerminal` → `AiChecklist` → `AiChatReply` → `DecodeDrop` → `StatRoll` → `EchoWord` → `NotificationPop` → `LogoToggle` → `FullStop` → `CallToAction`
 
 ---
 
@@ -87,7 +87,19 @@ Clean CLI window types a monospace command, streams multi-line output, and scrol
 
 ---
 
-### 6. AI Chat Reply (`Feature`)
+### 6. AI Checklist (`Feature`)
+
+Logo and header anchor a connected vertical timeline of animated check rows that collapses into a centered summary.
+
+![AiChecklist](./docs/previews/ai-checklist.gif)
+
+- **Duration:** `135 frames` (`4.5s`)
+- **Folder:** `src/remotion/videos/aiChecklist/`
+- **Sub-components:** `ChecklistRow`, `ChecklistSummary`
+
+---
+
+### 7. AI Chat Reply (`Feature`)
 
 User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.
 
@@ -99,7 +111,19 @@ User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up 
 
 ---
 
-### 7. Stat Roll (`Feature`)
+### 8. Decode Drop (`Feature`)
+
+Blurred cipher rows unscramble into a crisp sentence, isolate a single focus word, and whip-blur off screen.
+
+![DecodeDrop](./docs/previews/decode-drop.gif)
+
+- **Duration:** `105 frames` (`3.5s`)
+- **Folder:** `src/remotion/videos/decodeDrop/`
+- **Sub-components:** `ScrambleRow`, `FocusWord`
+
+---
+
+### 9. Stat Roll (`Feature`)
 
 Centered metric sentence with a vertical motion-blurred odometer rolling smoothly into the target stat.
 
@@ -111,7 +135,19 @@ Centered metric sentence with a vertical motion-blurred odometer rolling smoothl
 
 ---
 
-### 8. Notification Pop (`Feature`)
+### 10. Echo Word (`Feature`)
+
+Macro pill zooms out into a staggered repeating grid wall and collapses into a spinning-ring status pill.
+
+![EchoWord](./docs/previews/echo-word.gif)
+
+- **Duration:** `86 frames` (`2.9s`)
+- **Folder:** `src/remotion/videos/echoWord/`
+- **Sub-components:** `EchoPillGrid`, `StatusLoaderPill`
+
+---
+
+### 11. Notification Pop (`Feature`)
 
 App icon tile with unread badge nudges left and expands into a full notification banner before blurring out.
 
@@ -123,7 +159,19 @@ App icon tile with unread badge nudges left and expands into a full notification
 
 ---
 
-### 9. Full Stop (`Transition`)
+### 12. Logo Toggle (`Transition`)
+
+Floating pill card with logo tile and label clicks a toggle switch ON, holds, then folds cleanly into the logo.
+
+![LogoToggle](./docs/previews/logo-toggle.gif)
+
+- **Duration:** `103 frames` (`3.4s`)
+- **Folder:** `src/remotion/videos/logoToggle/`
+- **Sub-components:** `ToggleCard`, `ToggleSwitch`
+
+---
+
+### 13. Full Stop (`Transition`)
 
 Pill-bar dot launches upward, collapses into a period anchor, and reveals the statement right-to-left from blur to sharp.
 
@@ -135,7 +183,7 @@ Pill-bar dot launches upward, collapses into a period anchor, and reveals the st
 
 ---
 
-### 10. Call to Action (`Ending`)
+### 14. Call to Action (`Ending`)
 
 Brand lockup with a rounded button that a cursor moves onto and clicks.
 
