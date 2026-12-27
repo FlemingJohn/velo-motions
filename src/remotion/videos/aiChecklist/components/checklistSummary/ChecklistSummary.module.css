@@ -1,0 +1,26 @@
+.summary {
+  position: absolute;
+  top: 364px;
+  left: 222px;
+  width: 740px;
+  height: 160px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  column-gap: 0.27em;
+  row-gap: 0.08em;
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.24;
+  letter-spacing: -0.022em;
+  color: var(--summary-color);
+  z-index: 2;
+}
+
+.word {
+  display: inline-block;
+  opacity: var(--word-opacity);
+  transform: translate3d(0, var(--word-y), 0);
+  filter: blur(var(--word-blur));
+  will-change: transform, opacity, filter;
+}
