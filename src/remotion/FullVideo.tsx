@@ -3,9 +3,13 @@ import { Series } from "remotion";
 import type { Brand, VideoProject, VideoScene } from "@/shared/types/project";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
+import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
+import { EchoWord } from "./videos/echoWord/EchoWord";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
@@ -24,12 +28,20 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <WordToSentenceTyping brand={brand} {...scene.data} />;
     case "agent-terminal":
       return <AgentTerminal brand={brand} {...scene.data} />;
+    case "ai-checklist":
+      return <AiChecklist brand={brand} {...scene.data} />;
     case "ai-chat-reply":
       return <AiChatReply brand={brand} {...scene.data} />;
+    case "decode-drop":
+      return <DecodeDrop brand={brand} {...scene.data} />;
     case "stat-roll":
       return <StatRoll brand={brand} {...scene.data} />;
+    case "echo-word":
+      return <EchoWord brand={brand} {...scene.data} />;
     case "notification-pop":
       return <NotificationPop brand={brand} {...scene.data} />;
+    case "logo-toggle":
+      return <LogoToggle brand={brand} {...scene.data} />;
     case "full-stop":
       return <FullStop brand={brand} {...scene.data} />;
     case "call-to-action":
