@@ -4,15 +4,19 @@ import type { Brand, VideoProject, VideoScene } from "@/shared/types/project";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
+import { ButtonWord } from "./videos/buttonWord/ButtonWord";
 import { CallToAction } from "./videos/callToAction/CallToAction";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
+import { DialIn } from "./videos/dialIn/DialIn";
 import { EchoWord } from "./videos/echoWord/EchoWord";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
+import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
 import { WordWheel } from "./videos/wordWheel/WordWheel";
 
@@ -22,6 +26,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <HeroShowcase brand={brand} {...scene.data} />;
     case "word-wheel":
       return <WordWheel brand={brand} {...scene.data} />;
+    case "button-word":
+      return <ButtonWord brand={brand} {...scene.data} />;
     case "3d-ui-hover":
       return <UiHover3D brand={brand} {...scene.data} />;
     case "word-to-sentence-typing":
@@ -30,12 +36,18 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <AgentTerminal brand={brand} {...scene.data} />;
     case "ai-checklist":
       return <AiChecklist brand={brand} {...scene.data} />;
+    case "vertical-label-pop-in":
+      return <VerticalLabelPopIn brand={brand} {...scene.data} />;
     case "ai-chat-reply":
       return <AiChatReply brand={brand} {...scene.data} />;
     case "decode-drop":
       return <DecodeDrop brand={brand} {...scene.data} />;
+    case "letter-snap":
+      return <LetterSnap brand={brand} {...scene.data} />;
     case "stat-roll":
       return <StatRoll brand={brand} {...scene.data} />;
+    case "dial-in":
+      return <DialIn brand={brand} {...scene.data} />;
     case "echo-word":
       return <EchoWord brand={brand} {...scene.data} />;
     case "notification-pop":
