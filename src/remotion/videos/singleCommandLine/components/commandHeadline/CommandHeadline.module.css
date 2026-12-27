@@ -1,0 +1,12 @@
+.headline {
+  font-size: 92px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--headline-color);
+  opacity: var(--headline-opacity);
+  transform: translateX(var(--headline-x)) scale(var(--headline-scale));
+  filter: var(--headline-filter);
+  text-align: center;
+  white-space: nowrap;
+}
