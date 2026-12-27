@@ -37,6 +37,14 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "word-pulse-scene",
+      templateName: "word-pulse",
+      durationInFrames: 135,
+      data: {
+        words: ["Build", "faster", "launch", "sharper", "today"],
+      },
+    },
+    {
       id: "word-wheel-scene",
       templateName: "word-wheel",
       durationInFrames: 89,
@@ -93,6 +101,15 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "single-command-line-scene",
+      templateName: "single-command-line",
+      durationInFrames: 48,
+      data: {
+        headline: "Start in one line",
+        command: "npx i -g @velo-motions/cli",
+      },
+    },
+    {
       id: "agent-terminal-scene",
       templateName: "agent-terminal",
       durationInFrames: 80,
@@ -127,7 +144,7 @@ export const defaultProject: VideoProject = {
           },
           {
             title: "Structure story beats",
-            detail: "Script -> 22 paced scenes",
+            detail: "Script -> 26 paced scenes",
             badge: "Done",
           },
           {
@@ -179,6 +196,40 @@ export const defaultProject: VideoProject = {
         ],
         closingLine: "Your demo video is ready to play.",
         followUpMessage: "Awesome, ship it now.",
+      },
+    },
+    {
+      id: "chat-conversation-scene",
+      templateName: "chat-conversation",
+      durationInFrames: 220,
+      data: {
+        messages: [
+          {
+            sender: "Maya",
+            text: "We need a crisp demo video before pitching judges tomorrow morning.",
+            isBrand: false,
+          },
+          {
+            sender: "Velo Motions",
+            text: "Paste your product link — I'll pull your brand palette and build the story arc.",
+            isBrand: true,
+          },
+          {
+            sender: "Maya",
+            text: "Can it match our typography and pace without manual keyframes?",
+            isBrand: false,
+          },
+          {
+            sender: "Velo Motions",
+            text: "Every scene uses clean easing, live preview, and balanced 30fps timing.",
+            isBrand: true,
+          },
+          {
+            sender: "Velo Motions",
+            text: "Your 1080p launch cut is ready to export.",
+            isBrand: true,
+          },
+        ],
       },
     },
     {
@@ -266,8 +317,16 @@ export const defaultProject: VideoProject = {
       data: {
         badgeCount: 3,
         title: "Launch video ready to ship",
-        body: "All 22 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+        body: "All 26 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
         timeLabel: "Now",
+      },
+    },
+    {
+      id: "dock-lift-scene",
+      templateName: "dock-lift",
+      durationInFrames: 112,
+      data: {
+        caption: "Front and center in every workflow.",
       },
     },
     {
