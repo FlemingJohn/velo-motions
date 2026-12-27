@@ -1,0 +1,22 @@
+.wrap {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  opacity: var(--word-opacity);
+  transform: translateX(var(--word-slide-x));
+  will-change: transform, opacity;
+}
+
+.text {
+  display: inline-block;
+  font-size: var(--word-font-size);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: var(--word-letter-spacing);
+  color: var(--word-color);
+  white-space: nowrap;
+  clip-path: inset(-32% -28% -32% var(--word-clip-left));
+  will-change: clip-path, letter-spacing;
+}
