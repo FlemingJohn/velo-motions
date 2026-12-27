@@ -12,6 +12,10 @@ export const brandSchema = z.object({
   logoUrl: z.string().optional(),
 });
 
+export const logoUnfoldDataSchema = z.object({
+  wordmark: z.string().optional(),
+});
+
 export const heroShowcaseDataSchema = z.object({
   firstHeadline: z.string(),
   secondHeadline: z.string(),
@@ -32,6 +36,11 @@ export const buttonWordDataSchema = z.object({
 
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
+});
+
+export const closeTheTabsDataSchema = z.object({
+  activeTabLabel: z.string().optional(),
+  otherTabs: z.array(z.string()).optional(),
 });
 
 export const wordToSentenceTypingDataSchema = z.object({
@@ -71,6 +80,10 @@ export const aiChatReplyDataSchema = z.object({
   followUpMessage: z.string(),
 });
 
+export const featureWallDataSchema = z.object({
+  features: z.array(z.string()).min(1),
+});
+
 export const decodeDropDataSchema = z.object({
   sentence: z.string(),
   focusWord: z.string(),
@@ -93,6 +106,11 @@ export const dialInDataSchema = z.object({
   unit: z.string().optional(),
   prefixText: z.string().optional(),
   suffixText: z.string().optional(),
+});
+
+export const avatarStatLineDataSchema = z.object({
+  statLine: z.string(),
+  avatarCount: z.number().int().positive().optional(),
 });
 
 export const echoWordDataSchema = z.object({
@@ -120,6 +138,10 @@ export const callToActionDataSchema = z.object({
   bottomText: z.string().optional(),
 });
 
+export const logoUnfoldPropsSchema = logoUnfoldDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const heroShowcasePropsSchema = heroShowcaseDataSchema.extend({
   brand: brandSchema,
 });
@@ -133,6 +155,10 @@ export const buttonWordPropsSchema = buttonWordDataSchema.extend({
 });
 
 export const uiHover3DPropsSchema = uiHover3DDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const closeTheTabsPropsSchema = closeTheTabsDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -158,6 +184,10 @@ export const aiChatReplyPropsSchema = aiChatReplyDataSchema.extend({
   brand: brandSchema,
 });
 
+export const featureWallPropsSchema = featureWallDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const decodeDropPropsSchema = decodeDropDataSchema.extend({
   brand: brandSchema,
 });
@@ -171,6 +201,10 @@ export const statRollPropsSchema = statRollDataSchema.extend({
 });
 
 export const dialInPropsSchema = dialInDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const avatarStatLinePropsSchema = avatarStatLineDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -197,6 +231,12 @@ export const callToActionPropsSchema = callToActionDataSchema.extend({
 export const sceneSchema = z.discriminatedUnion("templateName", [
   z.object({
     id: z.string(),
+    templateName: z.literal("logo-unfold"),
+    durationInFrames: z.number().int().positive(),
+    data: logoUnfoldDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("hero-showcase"),
     durationInFrames: z.number().int().positive(),
     data: heroShowcaseDataSchema,
@@ -218,6 +258,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
     templateName: z.literal("3d-ui-hover"),
     durationInFrames: z.number().int().positive(),
     data: uiHover3DDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("close-the-tabs"),
+    durationInFrames: z.number().int().positive(),
+    data: closeTheTabsDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -251,6 +297,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("feature-wall"),
+    durationInFrames: z.number().int().positive(),
+    data: featureWallDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("decode-drop"),
     durationInFrames: z.number().int().positive(),
     data: decodeDropDataSchema,
@@ -272,6 +324,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
     templateName: z.literal("dial-in"),
     durationInFrames: z.number().int().positive(),
     data: dialInDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("avatar-stat-line"),
+    durationInFrames: z.number().int().positive(),
+    data: avatarStatLineDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -314,10 +372,12 @@ export const videoProjectSchema = z.object({
 });
 
 export type Brand = z.infer<typeof brandSchema>;
+export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
 export type WordWheelData = z.infer<typeof wordWheelDataSchema>;
 export type ButtonWordData = z.infer<typeof buttonWordDataSchema>;
 export type UiHover3DData = z.infer<typeof uiHover3DDataSchema>;
+export type CloseTheTabsData = z.infer<typeof closeTheTabsDataSchema>;
 export type WordToSentenceTypingData = z.infer<
   typeof wordToSentenceTypingDataSchema
 >;
@@ -327,10 +387,12 @@ export type VerticalLabelPopInData = z.infer<
   typeof verticalLabelPopInDataSchema
 >;
 export type AiChatReplyData = z.infer<typeof aiChatReplyDataSchema>;
+export type FeatureWallData = z.infer<typeof featureWallDataSchema>;
 export type DecodeDropData = z.infer<typeof decodeDropDataSchema>;
 export type LetterSnapData = z.infer<typeof letterSnapDataSchema>;
 export type StatRollData = z.infer<typeof statRollDataSchema>;
 export type DialInData = z.infer<typeof dialInDataSchema>;
+export type AvatarStatLineData = z.infer<typeof avatarStatLineDataSchema>;
 export type EchoWordData = z.infer<typeof echoWordDataSchema>;
 export type NotificationPopData = z.infer<typeof notificationPopDataSchema>;
 export type LogoToggleData = z.infer<typeof logoToggleDataSchema>;
