@@ -1,0 +1,64 @@
+.wall {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 112px;
+  transform: scale(var(--wall-scale));
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 88px;
+  white-space: nowrap;
+}
+
+.topRow {
+  transform: translateX(var(--top-row-shift));
+}
+
+.bottomRow {
+  transform: translateX(var(--bottom-row-shift));
+}
+
+.pill {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 118px;
+  border-radius: 999px;
+  background-color: var(--card-color);
+  border: 2px solid color-mix(in srgb, var(--text-color) 8%, #ffffff);
+  box-shadow: 0 18px 46px -22px rgba(15, 23, 42, 0.14),
+    0 2px 10px rgba(15, 23, 42, 0.04);
+  font-size: 132px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  color: var(--text-color);
+}
+
+.heroPill {
+  opacity: var(--hero-opacity);
+  filter: blur(var(--hero-blur));
+  transform: translateX(var(--hero-offset-x));
+  will-change: transform, opacity, filter;
+}
+
+.nearPill {
+  opacity: var(--near-opacity);
+  filter: blur(var(--near-blur));
+  will-change: opacity, filter;
+}
+
+.farPill {
+  opacity: var(--far-opacity);
+  filter: blur(var(--far-blur));
+  will-change: opacity, filter;
+}
