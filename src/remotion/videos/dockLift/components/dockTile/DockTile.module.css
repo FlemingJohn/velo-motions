@@ -1,0 +1,53 @@
+.anchor {
+  position: absolute;
+  width: 162px;
+  height: 162px;
+  transform: translate(var(--tile-x), var(--tile-y)) scale(var(--tile-scale));
+  transform-origin: center center;
+  z-index: var(--tile-z);
+  will-change: transform;
+}
+
+.glow {
+  position: absolute;
+  inset: -18px;
+  border-radius: 52px;
+  background: radial-gradient(
+    circle at 50% 55%,
+    var(--primary-color) 0%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  opacity: var(--glow-opacity);
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+.tile {
+  position: relative;
+  width: 162px;
+  height: 162px;
+  border-radius: 38px;
+  background-color: var(--card-color);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 calc(10px + var(--shadow-boost) * 20px)
+      calc(22px + var(--shadow-boost) * 32px)
+      calc(-8px - var(--shadow-boost) * 6px) rgba(15, 23, 42, 0.16),
+    0 2px 6px rgba(15, 23, 42, 0.05);
+  box-sizing: border-box;
+}
+
+.heroLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0.92);
+}
+
+.glyph {
+  width: 64px;
+  height: 64px;
+  color: #9aa1ac;
+}
