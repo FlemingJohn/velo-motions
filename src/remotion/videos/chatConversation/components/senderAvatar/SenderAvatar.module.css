@@ -1,0 +1,35 @@
+.avatar {
+  flex-shrink: 0;
+  width: 112px;
+  height: 112px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.24),
+    0 4px 10px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.userAvatar {
+  background: linear-gradient(145deg, #b5bcc6 0%, #8f98a6 100%);
+  border: 4px solid var(--ring-color);
+}
+
+.brandAvatar {
+  background-color: var(--ring-color);
+  border: 3px solid var(--brand-ring);
+}
+
+.logoScale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0.92);
+}
+
+.silhouette {
+  width: 72px;
+  height: 72px;
+  fill: #ffffff;
+}
