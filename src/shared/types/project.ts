@@ -24,6 +24,12 @@ export const wordWheelDataSchema = z.object({
   selectedIndex: z.number().int().nonnegative().optional(),
 });
 
+export const buttonWordDataSchema = z.object({
+  beforeWord: z.string(),
+  buttonWord: z.string(),
+  afterWord: z.string().optional(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -52,6 +58,11 @@ export const aiChecklistDataSchema = z.object({
   summaryText: z.string(),
 });
 
+export const verticalLabelPopInDataSchema = z.object({
+  headline: z.string(),
+  labels: z.array(z.string()).min(1),
+});
+
 export const aiChatReplyDataSchema = z.object({
   userPrompt: z.string(),
   replyTitle: z.string(),
@@ -65,11 +76,23 @@ export const decodeDropDataSchema = z.object({
   focusWord: z.string(),
 });
 
+export const letterSnapDataSchema = z.object({
+  word: z.string(),
+  caption: z.string().optional(),
+});
+
 export const statRollDataSchema = z.object({
   prefixText: z.string(),
   targetValue: z.number(),
   suffix: z.string().optional(),
   trailingText: z.string().optional(),
+});
+
+export const dialInDataSchema = z.object({
+  targetValue: z.number(),
+  unit: z.string().optional(),
+  prefixText: z.string().optional(),
+  suffixText: z.string().optional(),
 });
 
 export const echoWordDataSchema = z.object({
@@ -105,6 +128,10 @@ export const wordWheelPropsSchema = wordWheelDataSchema.extend({
   brand: brandSchema,
 });
 
+export const buttonWordPropsSchema = buttonWordDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const uiHover3DPropsSchema = uiHover3DDataSchema.extend({
   brand: brandSchema,
 });
@@ -122,6 +149,11 @@ export const aiChecklistPropsSchema = aiChecklistDataSchema.extend({
   brand: brandSchema,
 });
 
+export const verticalLabelPopInPropsSchema =
+  verticalLabelPopInDataSchema.extend({
+    brand: brandSchema,
+  });
+
 export const aiChatReplyPropsSchema = aiChatReplyDataSchema.extend({
   brand: brandSchema,
 });
@@ -130,7 +162,15 @@ export const decodeDropPropsSchema = decodeDropDataSchema.extend({
   brand: brandSchema,
 });
 
+export const letterSnapPropsSchema = letterSnapDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const statRollPropsSchema = statRollDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const dialInPropsSchema = dialInDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -169,6 +209,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("button-word"),
+    durationInFrames: z.number().int().positive(),
+    data: buttonWordDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("3d-ui-hover"),
     durationInFrames: z.number().int().positive(),
     data: uiHover3DDataSchema,
@@ -193,6 +239,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("vertical-label-pop-in"),
+    durationInFrames: z.number().int().positive(),
+    data: verticalLabelPopInDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("ai-chat-reply"),
     durationInFrames: z.number().int().positive(),
     data: aiChatReplyDataSchema,
@@ -205,9 +257,21 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("letter-snap"),
+    durationInFrames: z.number().int().positive(),
+    data: letterSnapDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("stat-roll"),
     durationInFrames: z.number().int().positive(),
     data: statRollDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("dial-in"),
+    durationInFrames: z.number().int().positive(),
+    data: dialInDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -252,15 +316,21 @@ export const videoProjectSchema = z.object({
 export type Brand = z.infer<typeof brandSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
 export type WordWheelData = z.infer<typeof wordWheelDataSchema>;
+export type ButtonWordData = z.infer<typeof buttonWordDataSchema>;
 export type UiHover3DData = z.infer<typeof uiHover3DDataSchema>;
 export type WordToSentenceTypingData = z.infer<
   typeof wordToSentenceTypingDataSchema
 >;
 export type AgentTerminalData = z.infer<typeof agentTerminalDataSchema>;
 export type AiChecklistData = z.infer<typeof aiChecklistDataSchema>;
+export type VerticalLabelPopInData = z.infer<
+  typeof verticalLabelPopInDataSchema
+>;
 export type AiChatReplyData = z.infer<typeof aiChatReplyDataSchema>;
 export type DecodeDropData = z.infer<typeof decodeDropDataSchema>;
+export type LetterSnapData = z.infer<typeof letterSnapDataSchema>;
 export type StatRollData = z.infer<typeof statRollDataSchema>;
+export type DialInData = z.infer<typeof dialInDataSchema>;
 export type EchoWordData = z.infer<typeof echoWordDataSchema>;
 export type NotificationPopData = z.infer<typeof notificationPopDataSchema>;
 export type LogoToggleData = z.infer<typeof logoToggleDataSchema>;
