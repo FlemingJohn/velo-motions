@@ -7,9 +7,11 @@ import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
 import { AvatarStatLine } from "./videos/avatarStatLine/AvatarStatLine";
 import { ButtonWord } from "./videos/buttonWord/ButtonWord";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { ChatConversation } from "./videos/chatConversation/ChatConversation";
 import { CloseTheTabs } from "./videos/closeTheTabs/CloseTheTabs";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
 import { DialIn } from "./videos/dialIn/DialIn";
+import { DockLift } from "./videos/dockLift/DockLift";
 import { EchoWord } from "./videos/echoWord/EchoWord";
 import { FeatureWall } from "./videos/featureWall/FeatureWall";
 import { FullStop } from "./videos/fullStop/FullStop";
@@ -18,9 +20,11 @@ import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
+import { SingleCommandLine } from "./videos/singleCommandLine/SingleCommandLine";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
+import { WordPulse } from "./videos/wordPulse/WordPulse";
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
 import { WordWheel } from "./videos/wordWheel/WordWheel";
 
@@ -30,6 +34,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <LogoUnfold brand={brand} {...scene.data} />;
     case "hero-showcase":
       return <HeroShowcase brand={brand} {...scene.data} />;
+    case "word-pulse":
+      return <WordPulse brand={brand} {...scene.data} />;
     case "word-wheel":
       return <WordWheel brand={brand} {...scene.data} />;
     case "button-word":
@@ -40,6 +46,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <CloseTheTabs brand={brand} {...scene.data} />;
     case "word-to-sentence-typing":
       return <WordToSentenceTyping brand={brand} {...scene.data} />;
+    case "single-command-line":
+      return <SingleCommandLine brand={brand} {...scene.data} />;
     case "agent-terminal":
       return <AgentTerminal brand={brand} {...scene.data} />;
     case "ai-checklist":
@@ -48,6 +56,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <VerticalLabelPopIn brand={brand} {...scene.data} />;
     case "ai-chat-reply":
       return <AiChatReply brand={brand} {...scene.data} />;
+    case "chat-conversation":
+      return <ChatConversation brand={brand} {...scene.data} />;
     case "feature-wall":
       return <FeatureWall brand={brand} {...scene.data} />;
     case "decode-drop":
@@ -64,6 +74,8 @@ function renderScene(scene: VideoScene, brand: Brand) {
       return <EchoWord brand={brand} {...scene.data} />;
     case "notification-pop":
       return <NotificationPop brand={brand} {...scene.data} />;
+    case "dock-lift":
+      return <DockLift brand={brand} {...scene.data} />;
     case "logo-toggle":
       return <LogoToggle brand={brand} {...scene.data} />;
     case "full-stop":
