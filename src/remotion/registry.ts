@@ -62,6 +62,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Feature/agent-terminal.mp4",
   },
   {
+    id: "ai-checklist",
+    name: "AI Checklist",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 135,
+    summary:
+      "Header logo with up to six connected checklist rows resolving into a centered summary statement.",
+    referenceVideo: "wevi-templates/Feature/ai-checklist.mp4",
+  },
+  {
     id: "ai-chat-reply",
     name: "AI Chat Reply",
     category: "Feature",
@@ -70,6 +80,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.",
     referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
+  },
+  {
+    id: "decode-drop",
+    name: "Decode Drop",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Shifting cipher glyphs decode into a crisp sentence, isolate one focus word, and whip-blur out.",
+    referenceVideo: "wevi-templates/Feature/decode-drop.mp4",
   },
   {
     id: "stat-roll",
@@ -82,6 +102,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Feature/stat-roll.mp4",
   },
   {
+    id: "echo-word",
+    name: "Echo Word",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 86,
+    summary:
+      "Single pill word zooms out into a repeating wall, then collapses into a loader-ring status pill.",
+    referenceVideo: "wevi-templates/Feature/echo-word.mp4",
+  },
+  {
     id: "notification-pop",
     name: "Notification Pop",
     category: "Feature",
@@ -90,6 +120,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "App icon with unread badge nudges left and expands into a mobile notification banner.",
     referenceVideo: "wevi-templates/Feature/notification-pop.mp4",
+  },
+  {
+    id: "logo-toggle",
+    name: "Logo Toggle",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 103,
+    summary:
+      "Floating pill card with logo, name, and switch clicks on smoothly before folding away.",
+    referenceVideo: "wevi-templates/Transition/logo-toggle.mp4",
   },
   {
     id: "full-stop",
