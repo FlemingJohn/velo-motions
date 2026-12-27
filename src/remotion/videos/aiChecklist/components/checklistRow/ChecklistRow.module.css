@@ -1,0 +1,125 @@
+.row {
+  position: absolute;
+  top: var(--row-top);
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  opacity: var(--row-opacity);
+  transform: translate3d(0, var(--row-y), 0);
+  filter: blur(var(--row-blur));
+  will-change: transform, opacity, filter;
+}
+
+.nodeWrap {
+  position: relative;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+}
+
+.circleRing {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid rgba(15, 23, 42, 0.28);
+  box-sizing: border-box;
+}
+
+.circleFill {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  opacity: var(--check-fill);
+  transform: scale(var(--check-scale));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkSvg {
+  width: 54px;
+  height: 54px;
+  display: block;
+}
+
+.checkPath {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 3.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 36;
+  stroke-dashoffset: var(--check-dash);
+}
+
+.connector {
+  position: absolute;
+  top: 61px;
+  left: 26px;
+  width: 2px;
+  height: var(--connector-height);
+  background-color: rgba(15, 23, 42, 0.16);
+  transform-origin: top center;
+  transform: scaleY(var(--connector-scale));
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-color);
+  opacity: var(--title-opacity);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--secondary-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.detailLeft {
+  opacity: var(--detail-left-opacity);
+}
+
+.detailArrow {
+  opacity: var(--detail-arrow-opacity);
+}
+
+.detailRight {
+  opacity: var(--detail-right-opacity);
+}
+
+.badge {
+  flex-shrink: 0;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background-color: var(--badge-bg);
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  opacity: var(--badge-opacity);
+}
