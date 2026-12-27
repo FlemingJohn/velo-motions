@@ -1,0 +1,18 @@
+.word {
+  display: inline-block;
+  padding: 0.14em 0.18em;
+  font-size: var(--word-size);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.032em;
+  white-space: nowrap;
+  background-image: var(--ink-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  opacity: var(--word-opacity);
+  transform: scale(var(--word-scale));
+  filter: blur(var(--word-blur));
+  transform-origin: center center;
+  will-change: transform, opacity, filter;
+}
