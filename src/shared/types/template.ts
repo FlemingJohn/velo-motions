@@ -6,19 +6,23 @@ export type VideoCategory =
   | "Ending";
 
 export type TemplateName =
+  | "logo-unfold"
   | "hero-showcase"
   | "word-wheel"
   | "button-word"
   | "3d-ui-hover"
+  | "close-the-tabs"
   | "word-to-sentence-typing"
   | "agent-terminal"
   | "ai-checklist"
   | "vertical-label-pop-in"
   | "ai-chat-reply"
+  | "feature-wall"
   | "decode-drop"
   | "letter-snap"
   | "stat-roll"
   | "dial-in"
+  | "avatar-stat-line"
   | "echo-word"
   | "notification-pop"
   | "logo-toggle"
