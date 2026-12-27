@@ -12,15 +12,19 @@ import {
   agentTerminalPropsSchema,
   aiChatReplyPropsSchema,
   aiChecklistPropsSchema,
+  avatarStatLinePropsSchema,
   buttonWordPropsSchema,
   callToActionPropsSchema,
+  closeTheTabsPropsSchema,
   decodeDropPropsSchema,
   dialInPropsSchema,
   echoWordPropsSchema,
+  featureWallPropsSchema,
   fullStopPropsSchema,
   heroShowcasePropsSchema,
   letterSnapPropsSchema,
   logoTogglePropsSchema,
+  logoUnfoldPropsSchema,
   notificationPopPropsSchema,
   statRollPropsSchema,
   uiHover3DPropsSchema,
@@ -33,15 +37,19 @@ import { FullVideo } from "./FullVideo";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
+import { AvatarStatLine } from "./videos/avatarStatLine/AvatarStatLine";
 import { ButtonWord } from "./videos/buttonWord/ButtonWord";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { CloseTheTabs } from "./videos/closeTheTabs/CloseTheTabs";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
 import { DialIn } from "./videos/dialIn/DialIn";
 import { EchoWord } from "./videos/echoWord/EchoWord";
+import { FeatureWall } from "./videos/featureWall/FeatureWall";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
+import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
@@ -49,10 +57,12 @@ import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPop
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
 import { WordWheel } from "./videos/wordWheel/WordWheel";
 
+type LogoUnfoldCompositionProps = z.infer<typeof logoUnfoldPropsSchema>;
 type HeroShowcaseCompositionProps = z.infer<typeof heroShowcasePropsSchema>;
 type WordWheelCompositionProps = z.infer<typeof wordWheelPropsSchema>;
 type ButtonWordCompositionProps = z.infer<typeof buttonWordPropsSchema>;
 type UiHover3DCompositionProps = z.infer<typeof uiHover3DPropsSchema>;
+type CloseTheTabsCompositionProps = z.infer<typeof closeTheTabsPropsSchema>;
 type WordToSentenceTypingCompositionProps = z.infer<
   typeof wordToSentenceTypingPropsSchema
 >;
@@ -62,10 +72,14 @@ type VerticalLabelPopInCompositionProps = z.infer<
   typeof verticalLabelPopInPropsSchema
 >;
 type AiChatReplyCompositionProps = z.infer<typeof aiChatReplyPropsSchema>;
+type FeatureWallCompositionProps = z.infer<typeof featureWallPropsSchema>;
 type DecodeDropCompositionProps = z.infer<typeof decodeDropPropsSchema>;
 type LetterSnapCompositionProps = z.infer<typeof letterSnapPropsSchema>;
 type StatRollCompositionProps = z.infer<typeof statRollPropsSchema>;
 type DialInCompositionProps = z.infer<typeof dialInPropsSchema>;
+type AvatarStatLineCompositionProps = z.infer<
+  typeof avatarStatLinePropsSchema
+>;
 type EchoWordCompositionProps = z.infer<typeof echoWordPropsSchema>;
 type NotificationPopCompositionProps = z.infer<
   typeof notificationPopPropsSchema
@@ -73,6 +87,10 @@ type NotificationPopCompositionProps = z.infer<
 type LogoToggleCompositionProps = z.infer<typeof logoTogglePropsSchema>;
 type FullStopCompositionProps = z.infer<typeof fullStopPropsSchema>;
 type CallToActionCompositionProps = z.infer<typeof callToActionPropsSchema>;
+
+const LogoUnfoldEntry: React.FC<LogoUnfoldCompositionProps> = (props) => {
+  return <LogoUnfold {...props} />;
+};
 
 const HeroShowcaseEntry: React.FC<HeroShowcaseCompositionProps> = (props) => {
   return <HeroShowcase {...props} />;
@@ -88,6 +106,10 @@ const ButtonWordEntry: React.FC<ButtonWordCompositionProps> = (props) => {
 
 const UiHover3DEntry: React.FC<UiHover3DCompositionProps> = (props) => {
   return <UiHover3D {...props} />;
+};
+
+const CloseTheTabsEntry: React.FC<CloseTheTabsCompositionProps> = (props) => {
+  return <CloseTheTabs {...props} />;
 };
 
 const WordToSentenceTypingEntry: React.FC<
@@ -114,6 +136,10 @@ const AiChatReplyEntry: React.FC<AiChatReplyCompositionProps> = (props) => {
   return <AiChatReply {...props} />;
 };
 
+const FeatureWallEntry: React.FC<FeatureWallCompositionProps> = (props) => {
+  return <FeatureWall {...props} />;
+};
+
 const DecodeDropEntry: React.FC<DecodeDropCompositionProps> = (props) => {
   return <DecodeDrop {...props} />;
 };
@@ -128,6 +154,12 @@ const StatRollEntry: React.FC<StatRollCompositionProps> = (props) => {
 
 const DialInEntry: React.FC<DialInCompositionProps> = (props) => {
   return <DialIn {...props} />;
+};
+
+const AvatarStatLineEntry: React.FC<AvatarStatLineCompositionProps> = (
+  props,
+) => {
+  return <AvatarStatLine {...props} />;
 };
 
 const EchoWordEntry: React.FC<EchoWordCompositionProps> = (props) => {
@@ -172,6 +204,20 @@ export const RemotionRoot: React.FC = () => {
           width: props.width,
           height: props.height,
         })}
+      />
+
+      <Composition
+        id="LogoUnfold"
+        component={LogoUnfoldEntry}
+        schema={logoUnfoldPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          wordmark: "Velo Motions",
+        }}
+        durationInFrames={75}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
       />
 
       <Composition
@@ -246,6 +292,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="CloseTheTabs"
+        component={CloseTheTabsEntry}
+        schema={closeTheTabsPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          activeTabLabel: "Velo Motions",
+          otherTabs: ["Docs", "Slack", "Figma", "Notion", "Linear", "Drive"],
+        }}
+        durationInFrames={88}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="WordToSentenceTyping"
         component={WordToSentenceTypingEntry}
         schema={wordToSentenceTypingPropsSchema}
@@ -302,7 +363,7 @@ export const RemotionRoot: React.FC = () => {
             },
             {
               title: "Structure story beats",
-              detail: "Script -> 18 paced scenes",
+              detail: "Script -> 22 paced scenes",
               badge: "Done",
             },
             {
@@ -374,6 +435,33 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="FeatureWall"
+        component={FeatureWallEntry}
+        schema={featureWallPropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          features: [
+            "Brand tokens",
+            "Story beats",
+            "Kinetic type",
+            "Auto pacing",
+            "Scene timing",
+            "Zero keyframes",
+            "Crisp easing",
+            "Live preview",
+            "Cloud render",
+            "1080p MP4",
+            "Team review",
+            "One-click export",
+          ],
+        }}
+        durationInFrames={105}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="DecodeDrop"
         component={DecodeDropEntry}
         schema={decodeDropPropsSchema}
@@ -437,6 +525,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="AvatarStatLine"
+        component={AvatarStatLineEntry}
+        schema={avatarStatLinePropsSchema}
+        defaultProps={{
+          brand: defaultProject.brand,
+          statLine: "10,000+ teams ship launch videos faster",
+          avatarCount: 4,
+        }}
+        durationInFrames={90}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="EchoWord"
         component={EchoWordEntry}
         schema={echoWordPropsSchema}
@@ -459,7 +562,7 @@ export const RemotionRoot: React.FC = () => {
           brand: defaultProject.brand,
           badgeCount: 3,
           title: "Launch video ready to ship",
-          body: "All 18 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+          body: "All 22 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
           timeLabel: "Now",
         }}
         durationInFrames={135}
