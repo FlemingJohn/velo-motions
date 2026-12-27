@@ -1,0 +1,69 @@
+.pill {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  height: 122px;
+  padding: 0 58px 0 38px;
+  border-radius: 999px;
+  background-color: var(--card-color);
+  border: 2px solid color-mix(in srgb, var(--text-color) 8%, #ffffff);
+  box-shadow: 0 22px 54px -20px rgba(15, 23, 42, 0.14),
+    0 4px 14px rgba(15, 23, 42, 0.05);
+  opacity: var(--status-opacity);
+  transform: scale(var(--status-scale));
+  will-change: transform, opacity;
+  box-sizing: border-box;
+}
+
+.iconWrap {
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: var(--icon-opacity);
+  transform: scale(var(--icon-scale));
+}
+
+.iconSvg {
+  width: 58px;
+  height: 58px;
+  overflow: visible;
+}
+
+.ring {
+  fill: none;
+  stroke: var(--primary-color);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-dasharray: var(--ring-circumference);
+  stroke-dashoffset: var(--ring-dashoffset);
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: rotate(var(--ring-rotation));
+}
+
+.check {
+  fill: none;
+  stroke: var(--primary-color);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--check-length);
+  stroke-dashoffset: var(--check-dashoffset);
+}
+
+.label {
+  font-size: 56px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--text-color);
+  white-space: nowrap;
+  opacity: var(--label-opacity);
+  filter: blur(var(--label-blur));
+  will-change: opacity, filter;
+}
