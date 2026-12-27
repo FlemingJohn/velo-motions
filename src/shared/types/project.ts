@@ -22,6 +22,10 @@ export const heroShowcaseDataSchema = z.object({
   screenshotUrl: z.string().optional(),
 });
 
+export const wordPulseDataSchema = z.object({
+  words: z.array(z.string()).min(1),
+});
+
 export const wordWheelDataSchema = z.object({
   fixedPrefix: z.string(),
   words: z.array(z.string()).min(1),
@@ -46,6 +50,11 @@ export const closeTheTabsDataSchema = z.object({
 export const wordToSentenceTypingDataSchema = z.object({
   leadWord: z.string(),
   fullSentence: z.string(),
+});
+
+export const singleCommandLineDataSchema = z.object({
+  headline: z.string(),
+  command: z.string(),
 });
 
 export const agentTerminalDataSchema = z.object({
@@ -78,6 +87,16 @@ export const aiChatReplyDataSchema = z.object({
   bullets: z.array(z.string()).min(1),
   closingLine: z.string(),
   followUpMessage: z.string(),
+});
+
+export const chatMessageSchema = z.object({
+  sender: z.string(),
+  text: z.string(),
+  isBrand: z.boolean(),
+});
+
+export const chatConversationDataSchema = z.object({
+  messages: z.array(chatMessageSchema).min(1),
 });
 
 export const featureWallDataSchema = z.object({
@@ -125,6 +144,10 @@ export const notificationPopDataSchema = z.object({
   timeLabel: z.string(),
 });
 
+export const dockLiftDataSchema = z.object({
+  caption: z.string().optional(),
+});
+
 export const logoToggleDataSchema = z.object({
   label: z.string().optional(),
 });
@@ -143,6 +166,10 @@ export const logoUnfoldPropsSchema = logoUnfoldDataSchema.extend({
 });
 
 export const heroShowcasePropsSchema = heroShowcaseDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const wordPulsePropsSchema = wordPulseDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -167,6 +194,10 @@ export const wordToSentenceTypingPropsSchema =
     brand: brandSchema,
   });
 
+export const singleCommandLinePropsSchema = singleCommandLineDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const agentTerminalPropsSchema = agentTerminalDataSchema.extend({
   brand: brandSchema,
 });
@@ -181,6 +212,10 @@ export const verticalLabelPopInPropsSchema =
   });
 
 export const aiChatReplyPropsSchema = aiChatReplyDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const chatConversationPropsSchema = chatConversationDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -216,6 +251,10 @@ export const notificationPopPropsSchema = notificationPopDataSchema.extend({
   brand: brandSchema,
 });
 
+export const dockLiftPropsSchema = dockLiftDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const logoTogglePropsSchema = logoToggleDataSchema.extend({
   brand: brandSchema,
 });
@@ -240,6 +279,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
     templateName: z.literal("hero-showcase"),
     durationInFrames: z.number().int().positive(),
     data: heroShowcaseDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("word-pulse"),
+    durationInFrames: z.number().int().positive(),
+    data: wordPulseDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -273,6 +318,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("single-command-line"),
+    durationInFrames: z.number().int().positive(),
+    data: singleCommandLineDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("agent-terminal"),
     durationInFrames: z.number().int().positive(),
     data: agentTerminalDataSchema,
@@ -294,6 +345,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
     templateName: z.literal("ai-chat-reply"),
     durationInFrames: z.number().int().positive(),
     data: aiChatReplyDataSchema,
+  }),
+  z.object({
+    id: z.string(),
+    templateName: z.literal("chat-conversation"),
+    durationInFrames: z.number().int().positive(),
+    data: chatConversationDataSchema,
   }),
   z.object({
     id: z.string(),
@@ -345,6 +402,12 @@ export const sceneSchema = z.discriminatedUnion("templateName", [
   }),
   z.object({
     id: z.string(),
+    templateName: z.literal("dock-lift"),
+    durationInFrames: z.number().int().positive(),
+    data: dockLiftDataSchema,
+  }),
+  z.object({
+    id: z.string(),
     templateName: z.literal("logo-toggle"),
     durationInFrames: z.number().int().positive(),
     data: logoToggleDataSchema,
@@ -374,6 +437,7 @@ export const videoProjectSchema = z.object({
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
+export type WordPulseData = z.infer<typeof wordPulseDataSchema>;
 export type WordWheelData = z.infer<typeof wordWheelDataSchema>;
 export type ButtonWordData = z.infer<typeof buttonWordDataSchema>;
 export type UiHover3DData = z.infer<typeof uiHover3DDataSchema>;
@@ -381,12 +445,14 @@ export type CloseTheTabsData = z.infer<typeof closeTheTabsDataSchema>;
 export type WordToSentenceTypingData = z.infer<
   typeof wordToSentenceTypingDataSchema
 >;
+export type SingleCommandLineData = z.infer<typeof singleCommandLineDataSchema>;
 export type AgentTerminalData = z.infer<typeof agentTerminalDataSchema>;
 export type AiChecklistData = z.infer<typeof aiChecklistDataSchema>;
 export type VerticalLabelPopInData = z.infer<
   typeof verticalLabelPopInDataSchema
 >;
 export type AiChatReplyData = z.infer<typeof aiChatReplyDataSchema>;
+export type ChatConversationData = z.infer<typeof chatConversationDataSchema>;
 export type FeatureWallData = z.infer<typeof featureWallDataSchema>;
 export type DecodeDropData = z.infer<typeof decodeDropDataSchema>;
 export type LetterSnapData = z.infer<typeof letterSnapDataSchema>;
@@ -395,6 +461,7 @@ export type DialInData = z.infer<typeof dialInDataSchema>;
 export type AvatarStatLineData = z.infer<typeof avatarStatLineDataSchema>;
 export type EchoWordData = z.infer<typeof echoWordDataSchema>;
 export type NotificationPopData = z.infer<typeof notificationPopDataSchema>;
+export type DockLiftData = z.infer<typeof dockLiftDataSchema>;
 export type LogoToggleData = z.infer<typeof logoToggleDataSchema>;
 export type FullStopData = z.infer<typeof fullStopDataSchema>;
 export type CallToActionData = z.infer<typeof callToActionDataSchema>;
