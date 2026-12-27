@@ -20,6 +20,14 @@ export const defaultProject: VideoProject = {
   },
   scenes: [
     {
+      id: "logo-unfold-scene",
+      templateName: "logo-unfold",
+      durationInFrames: 75,
+      data: {
+        wordmark: "Velo Motions",
+      },
+    },
+    {
       id: "opening-scene",
       templateName: "hero-showcase",
       durationInFrames: 135,
@@ -67,6 +75,15 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "close-the-tabs-scene",
+      templateName: "close-the-tabs",
+      durationInFrames: 88,
+      data: {
+        activeTabLabel: "Velo Motions",
+        otherTabs: ["Docs", "Slack", "Figma", "Notion", "Linear", "Drive"],
+      },
+    },
+    {
       id: "word-to-sentence-scene",
       templateName: "word-to-sentence-typing",
       durationInFrames: 86,
@@ -110,7 +127,7 @@ export const defaultProject: VideoProject = {
           },
           {
             title: "Structure story beats",
-            detail: "Script -> 18 paced scenes",
+            detail: "Script -> 22 paced scenes",
             badge: "Done",
           },
           {
@@ -165,6 +182,27 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "feature-wall-scene",
+      templateName: "feature-wall",
+      durationInFrames: 105,
+      data: {
+        features: [
+          "Brand tokens",
+          "Story beats",
+          "Kinetic type",
+          "Auto pacing",
+          "Scene timing",
+          "Zero keyframes",
+          "Crisp easing",
+          "Live preview",
+          "Cloud render",
+          "1080p MP4",
+          "Team review",
+          "One-click export",
+        ],
+      },
+    },
+    {
       id: "decode-drop-scene",
       templateName: "decode-drop",
       durationInFrames: 105,
@@ -204,6 +242,15 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "avatar-stat-line-scene",
+      templateName: "avatar-stat-line",
+      durationInFrames: 90,
+      data: {
+        statLine: "10,000+ teams ship launch videos faster",
+        avatarCount: 4,
+      },
+    },
+    {
       id: "echo-word-scene",
       templateName: "echo-word",
       durationInFrames: 86,
@@ -219,7 +266,7 @@ export const defaultProject: VideoProject = {
       data: {
         badgeCount: 3,
         title: "Launch video ready to ship",
-        body: "All 18 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+        body: "All 22 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
         timeLabel: "Now",
       },
     },
