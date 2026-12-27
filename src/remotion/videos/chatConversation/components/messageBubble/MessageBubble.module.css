@@ -1,0 +1,54 @@
+.row {
+  position: absolute;
+  left: var(--msg-x);
+  top: var(--msg-y);
+  width: var(--msg-width);
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  z-index: var(--msg-z);
+  opacity: var(--msg-opacity);
+  transform: scale(var(--msg-scale));
+  transform-origin: center center;
+  filter: blur(var(--msg-blur));
+  will-change: transform, opacity, filter;
+}
+
+.rowRight {
+  flex-direction: row-reverse;
+}
+
+.bubble {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 36px;
+  background-color: var(--card-color);
+  border-radius: 34px 34px 34px 10px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 7px 0 rgba(15, 23, 42, 0.09),
+    0 24px 52px -18px rgba(15, 23, 42, 0.16);
+}
+
+.bubbleRight {
+  border-radius: 34px 34px 10px 34px;
+  border-color: var(--brand-border);
+  box-shadow: 0 7px 0 var(--brand-lip),
+    0 24px 52px -18px rgba(15, 23, 42, 0.18);
+}
+
+.sender {
+  font-size: 29px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--sender-color);
+  margin-bottom: 8px;
+}
+
+.body {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.38;
+  letter-spacing: -0.012em;
+  color: var(--body-color);
+}
