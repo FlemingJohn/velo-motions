@@ -1,0 +1,97 @@
+.activeTab {
+  position: relative;
+  height: 214px;
+  min-width: 396px;
+  padding: 0 54px 0 42px;
+  border-top-left-radius: 42px;
+  border-top-right-radius: 42px;
+  background-color: #eceef1;
+  display: inline-flex;
+  align-items: center;
+  gap: 34px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  z-index: 3;
+}
+
+.logoBadge {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08),
+    inset 0 0 0 1px rgba(15, 23, 42, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logoScale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scale(2.95);
+  transform-origin: center center;
+}
+
+.activeLabel {
+  max-width: 320px;
+  font-size: 50px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--active-text-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.closeIcon {
+  width: 56px;
+  height: 56px;
+  margin-left: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.inactiveTab {
+  position: relative;
+  height: 186px;
+  min-width: 244px;
+  padding: 0 28px;
+  border-radius: 44px;
+  background-color: #dadde2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  margin-bottom: 18px;
+  opacity: var(--tab-opacity);
+  transform: translate3d(0, var(--tab-y), 0);
+  will-change: transform, opacity;
+  z-index: 2;
+}
+
+.inactiveCutout {
+  width: 112px;
+  height: 112px;
+  border-radius: 26px;
+  background-color: #ffffff;
+  flex-shrink: 0;
+}
+
+.inactiveLabel {
+  max-width: 190px;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #6b7280;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
