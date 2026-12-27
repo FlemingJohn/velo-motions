@@ -87,6 +87,48 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "ai-checklist-scene",
+      templateName: "ai-checklist",
+      durationInFrames: 135,
+      data: {
+        headerText: "Shipping your launch video automatically.",
+        steps: [
+          {
+            title: "Extract brand tokens",
+            detail: "Style guide -> Palette & type",
+            badge: "Done",
+          },
+          {
+            title: "Structure story beats",
+            detail: "Script -> 14 paced scenes",
+            badge: "Done",
+          },
+          {
+            title: "Choreograph motion",
+            detail: "Keyframes -> Spring easing",
+            badge: "Done",
+          },
+          {
+            title: "Sync typography",
+            detail: "Headlines -> Exact baselines",
+            badge: "Done",
+          },
+          {
+            title: "Verify visual layout",
+            detail: "Frames -> Zero clipping",
+            badge: "Done",
+          },
+          {
+            title: "Export launch cut",
+            detail: "1080p MP4 -> Ready to share",
+            badge: "Ready",
+          },
+        ],
+        summaryText:
+          "From rough brief to polished motion, every step runs end to end.",
+      },
+    },
+    {
       id: "chat-feature-scene",
       templateName: "ai-chat-reply",
       durationInFrames: 135,
@@ -104,6 +146,15 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "decode-drop-scene",
+      templateName: "decode-drop",
+      durationInFrames: 105,
+      data: {
+        sentence: "Turn product ideas into launch videos fast",
+        focusWord: "launch",
+      },
+    },
+    {
       id: "stat-roll-scene",
       templateName: "stat-roll",
       durationInFrames: 99,
@@ -114,14 +165,31 @@ export const defaultProject: VideoProject = {
       },
     },
     {
+      id: "echo-word-scene",
+      templateName: "echo-word",
+      durationInFrames: 86,
+      data: {
+        echoWord: "Launch",
+        finalLabel: "Ready to ship",
+      },
+    },
+    {
       id: "notification-pop-scene",
       templateName: "notification-pop",
       durationInFrames: 135,
       data: {
         badgeCount: 3,
         title: "Launch video ready to ship",
-        body: "All 10 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+        body: "All 14 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
         timeLabel: "Now",
+      },
+    },
+    {
+      id: "logo-toggle-scene",
+      templateName: "logo-toggle",
+      durationInFrames: 103,
+      data: {
+        label: "Velo Motions",
       },
     },
     {
