@@ -32,6 +32,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Opener/word-wheel.mp4",
   },
   {
+    id: "button-word",
+    name: "Button Word",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 91,
+    summary:
+      "Headline builds around an inline pill button before a fast camera punch-in and cursor click.",
+    referenceVideo: "wevi-templates/Opener/button-word.mp4",
+  },
+  {
     id: "3d-ui-hover",
     name: "3D UI Hover",
     category: "Problem",
@@ -72,6 +82,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Feature/ai-checklist.mp4",
   },
   {
+    id: "vertical-label-pop-in",
+    name: "Vertical Label Pop-In",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 99,
+    summary:
+      "Inline headline enters beside a three-pill vertical stack that pops open and collapses cleanly.",
+    referenceVideo: "wevi-templates/Feature/vertical-label-pop-in.mp4",
+  },
+  {
     id: "ai-chat-reply",
     name: "AI Chat Reply",
     category: "Feature",
@@ -92,6 +112,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Feature/decode-drop.mp4",
   },
   {
+    id: "letter-snap",
+    name: "Letter Snap",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 88,
+    summary:
+      "Scattered letters tumble into baseline alignment with a crisp vertical keystone letter drop.",
+    referenceVideo: "wevi-templates/Transition/letter-snap.mp4",
+  },
+  {
     id: "stat-roll",
     name: "Stat Roll",
     category: "Feature",
@@ -100,6 +130,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Centered claim line builds word by word while a trailing metric rolls like an odometer and locks.",
     referenceVideo: "wevi-templates/Feature/stat-roll.mp4",
+  },
+  {
+    id: "dial-in",
+    name: "Dial In",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Curved number dial spins beneath a pivoting needle, locks on target, and completes the sentence.",
+    referenceVideo: "wevi-templates/Transition/dial-in.mp4",
   },
   {
     id: "echo-word",
