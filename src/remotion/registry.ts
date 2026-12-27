@@ -32,6 +32,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Opener/hero-showcase.mp4",
   },
   {
+    id: "word-pulse",
+    name: "Word Pulse",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 135,
+    summary:
+      "Punchy single words cut in rapidly with a left-to-right ink sweep and soft blur transitions.",
+    referenceVideo: "wevi-templates/Opener/word-pulse.mp4",
+  },
+  {
     id: "word-wheel",
     name: "Word Wheel",
     category: "Opener",
@@ -82,6 +92,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "wevi-templates/Transition/word-to-sentence-typing.mp4",
   },
   {
+    id: "single-command-line",
+    name: "Single Command Line",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 48,
+    summary:
+      "Setup headline over one monospace shell command typing out with an underline completion sweep.",
+    referenceVideo: "wevi-templates/Feature/single-command-line.mp4",
+  },
+  {
     id: "agent-terminal",
     name: "Agent Terminal",
     category: "Feature",
@@ -120,6 +140,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.",
     referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
+  },
+  {
+    id: "chat-conversation",
+    name: "Chat Conversation",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 220,
+    summary:
+      "Five depth-layered chat bubbles with vector avatars sweep along a curving rack-focus path.",
+    referenceVideo: "wevi-templates/Feature/chat-conversation.mp4",
   },
   {
     id: "feature-wall",
@@ -200,6 +230,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "App icon with unread badge nudges left and expands into a mobile notification banner.",
     referenceVideo: "wevi-templates/Feature/notification-pop.mp4",
+  },
+  {
+    id: "dock-lift",
+    name: "Dock Lift",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 112,
+    summary:
+      "Brand app tile lifts cleanly out of a five-icon frosted dock shelf as neighbors glide together.",
+    referenceVideo: "wevi-templates/Transition/dock-lift.mp4",
   },
   {
     id: "logo-toggle",
