@@ -11,8 +11,12 @@ export type TemplateName =
   | "3d-ui-hover"
   | "word-to-sentence-typing"
   | "agent-terminal"
+  | "ai-checklist"
   | "ai-chat-reply"
+  | "decode-drop"
   | "stat-roll"
+  | "echo-word"
   | "notification-pop"
+  | "logo-toggle"
   | "full-stop"
   | "call-to-action";
