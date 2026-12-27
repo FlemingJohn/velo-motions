@@ -1,0 +1,15 @@
+.word {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  font-size: 136px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+.compact {
+  font-size: 108px;
+}
