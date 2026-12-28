@@ -19,7 +19,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 75,
     summary:
       "Brand mark settles and glides left while the product wordmark unfolds letter by letter behind it.",
-    referenceVideo: "wevi-templates/Opener/logo-unfold.mp4",
+    referenceVideo: "video-reference/opener/logo-unfold.mp4",
   },
   {
     id: "hero-showcase",
@@ -29,7 +29,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 135,
     summary:
       "Logo in center, two headlines that switch smoothly, and a rising product window.",
-    referenceVideo: "wevi-templates/Opener/hero-showcase.mp4",
+    referenceVideo: "video-reference/opener/hero-showcase.mp4",
   },
   {
     id: "word-pulse",
@@ -39,7 +39,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 135,
     summary:
       "Punchy single words cut in rapidly with a left-to-right ink sweep and soft blur transitions.",
-    referenceVideo: "wevi-templates/Opener/word-pulse.mp4",
+    referenceVideo: "video-reference/opener/word-pulse.mp4",
   },
   {
     id: "word-wheel",
@@ -49,7 +49,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 89,
     summary:
       "Fixed prefix sits beside a spinning vertical picker wheel that lands sharply on the final word.",
-    referenceVideo: "wevi-templates/Opener/word-wheel.mp4",
+    referenceVideo: "video-reference/opener/word-wheel.mp4",
   },
   {
     id: "button-word",
@@ -59,7 +59,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 91,
     summary:
       "Headline builds around an inline pill button before a fast camera punch-in and cursor click.",
-    referenceVideo: "wevi-templates/Opener/button-word.mp4",
+    referenceVideo: "video-reference/opener/button-word.mp4",
   },
   {
     id: "3d-ui-hover",
@@ -69,7 +69,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 180,
     summary:
       "Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.",
-    referenceVideo: "wevi-templates/Problem/3d-ui-hover.mp4",
+    referenceVideo: "video-reference/problem/3d-ui-hover.mp4",
   },
   {
     id: "close-the-tabs",
@@ -79,7 +79,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 88,
     summary:
       "Crowded browser tab strip pans left as competing tabs drop away, leaving your brand tab alone.",
-    referenceVideo: "wevi-templates/Feature/close-the-tabs.mp4",
+    referenceVideo: "video-reference/feature/close-the-tabs.mp4",
   },
   {
     id: "word-to-sentence-typing",
@@ -89,7 +89,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 86,
     summary:
       "Lead word rises with pulsing ellipsis dots, sweeps into a caret, and types out the full sentence.",
-    referenceVideo: "wevi-templates/Transition/word-to-sentence-typing.mp4",
+    referenceVideo: "video-reference/transition/word-to-sentence-typing.mp4",
   },
   {
     id: "single-command-line",
@@ -99,7 +99,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 48,
     summary:
       "Setup headline over one monospace shell command typing out with an underline completion sweep.",
-    referenceVideo: "wevi-templates/Feature/single-command-line.mp4",
+    referenceVideo: "video-reference/feature/single-command-line.mp4",
   },
   {
     id: "agent-terminal",
@@ -109,7 +109,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 80,
     summary:
       "Clean terminal window types a command, streams monospace output, and scrolls to the final result.",
-    referenceVideo: "wevi-templates/Feature/agent-terminal.mp4",
+    referenceVideo: "video-reference/feature/agent-terminal.mp4",
   },
   {
     id: "ai-checklist",
@@ -119,7 +119,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 135,
     summary:
       "Header logo with up to six connected checklist rows resolving into a centered summary statement.",
-    referenceVideo: "wevi-templates/Feature/ai-checklist.mp4",
+    referenceVideo: "video-reference/feature/ai-checklist.mp4",
   },
   {
     id: "vertical-label-pop-in",
@@ -129,7 +129,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 99,
     summary:
       "Inline headline enters beside a three-pill vertical stack that pops open and collapses cleanly.",
-    referenceVideo: "wevi-templates/Feature/vertical-label-pop-in.mp4",
+    referenceVideo: "video-reference/feature/vertical-label-pop-in.mp4",
   },
   {
     id: "ai-chat-reply",
@@ -139,7 +139,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 135,
     summary:
       "User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.",
-    referenceVideo: "wevi-templates/Feature/ai-chat-reply.mp4",
+    referenceVideo: "video-reference/feature/ai-chat-reply.mp4",
   },
   {
     id: "chat-conversation",
@@ -149,7 +149,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 220,
     summary:
       "Five depth-layered chat bubbles with vector avatars sweep along a curving rack-focus path.",
-    referenceVideo: "wevi-templates/Feature/chat-conversation.mp4",
+    referenceVideo: "video-reference/feature/chat-conversation.mp4",
   },
   {
     id: "feature-wall",
@@ -159,7 +159,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 105,
     summary:
       "Five-row pill wall types feature labels around your logo before zooming forward over soft blur.",
-    referenceVideo: "wevi-templates/Feature/feature-wall.mp4",
+    referenceVideo: "video-reference/feature/feature-wall.mp4",
   },
   {
     id: "decode-drop",
@@ -169,7 +169,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 105,
     summary:
       "Shifting cipher glyphs decode into a crisp sentence, isolate one focus word, and whip-blur out.",
-    referenceVideo: "wevi-templates/Feature/decode-drop.mp4",
+    referenceVideo: "video-reference/feature/decode-drop.mp4",
   },
   {
     id: "letter-snap",
@@ -179,7 +179,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 88,
     summary:
       "Scattered letters tumble into baseline alignment with a crisp vertical keystone letter drop.",
-    referenceVideo: "wevi-templates/Transition/letter-snap.mp4",
+    referenceVideo: "video-reference/transition/letter-snap.mp4",
   },
   {
     id: "stat-roll",
@@ -189,7 +189,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 99,
     summary:
       "Centered claim line builds word by word while a trailing metric rolls like an odometer and locks.",
-    referenceVideo: "wevi-templates/Feature/stat-roll.mp4",
+    referenceVideo: "video-reference/feature/stat-roll.mp4",
   },
   {
     id: "dial-in",
@@ -199,7 +199,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 105,
     summary:
       "Curved number dial spins beneath a pivoting needle, locks on target, and completes the sentence.",
-    referenceVideo: "wevi-templates/Transition/dial-in.mp4",
+    referenceVideo: "video-reference/transition/dial-in.mp4",
   },
   {
     id: "avatar-stat-line",
@@ -209,7 +209,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 90,
     summary:
       "Overlapping vector avatars sit above a social-proof line that pulls back to reveal the full claim.",
-    referenceVideo: "wevi-templates/Feature/avatar-stat-line.mp4",
+    referenceVideo: "video-reference/feature/avatar-stat-line.mp4",
   },
   {
     id: "echo-word",
@@ -219,7 +219,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 86,
     summary:
       "Single pill word zooms out into a repeating wall, then collapses into a loader-ring status pill.",
-    referenceVideo: "wevi-templates/Feature/echo-word.mp4",
+    referenceVideo: "video-reference/feature/echo-word.mp4",
   },
   {
     id: "notification-pop",
@@ -229,7 +229,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 135,
     summary:
       "App icon with unread badge nudges left and expands into a mobile notification banner.",
-    referenceVideo: "wevi-templates/Feature/notification-pop.mp4",
+    referenceVideo: "video-reference/feature/notification-pop.mp4",
   },
   {
     id: "dock-lift",
@@ -239,7 +239,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 112,
     summary:
       "Brand app tile lifts cleanly out of a five-icon frosted dock shelf as neighbors glide together.",
-    referenceVideo: "wevi-templates/Transition/dock-lift.mp4",
+    referenceVideo: "video-reference/transition/dock-lift.mp4",
   },
   {
     id: "logo-toggle",
@@ -249,7 +249,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 103,
     summary:
       "Floating pill card with logo, name, and switch clicks on smoothly before folding away.",
-    referenceVideo: "wevi-templates/Transition/logo-toggle.mp4",
+    referenceVideo: "video-reference/transition/logo-toggle.mp4",
   },
   {
     id: "full-stop",
@@ -259,7 +259,7 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     defaultDurationInFrames: 133,
     summary:
       "Input bar dot launches upward, match-cuts into a period, and reveals the statement right-to-left.",
-    referenceVideo: "wevi-templates/Transition/full-stop.mp4",
+    referenceVideo: "video-reference/transition/full-stop.mp4",
   },
   {
     id: "call-to-action",
@@ -268,6 +268,6 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     usesProductUi: false,
     defaultDurationInFrames: 150,
     summary: "Logo with a rounded button that a cursor moves onto and clicks.",
-    referenceVideo: "wevi-templates/Ending/call-to-action.mp4",
+    referenceVideo: "video-reference/ending/call-to-action.mp4",
   },
 ];
