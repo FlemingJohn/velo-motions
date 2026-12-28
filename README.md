@@ -21,7 +21,7 @@ Fast, modular hackathon demo video studio built with **Next.js** and **Remotion*
 
 ## Motion Previews
 
-`FullVideo` chains these scenes into one 1080p 30fps video (`2,907 frames` / `96.9s`):
+All **26 standalone 1080p 30fps scenes** registered in `src/remotion/Root.tsx`:
 
 `LogoUnfold` → `HeroShowcase` → `WordPulse` → `WordWheel` → `ButtonWord` → `UiHover3D` → `CloseTheTabs` → `WordToSentenceTyping` → `SingleCommandLine` → `AgentTerminal` → `AiChecklist` → `VerticalLabelPopIn` → `AiChatReply` → `ChatConversation` → `FeatureWall` → `DecodeDrop` → `LetterSnap` → `StatRoll` → `DialIn` → `AvatarStatLine` → `EchoWord` → `NotificationPop` → `DockLift` → `LogoToggle` → `FullStop` → `CallToAction`
 
@@ -343,7 +343,7 @@ Brand lockup with a rounded button that a cursor moves onto and clicks.
 
 - `src/app/` — Fast landing page (`/`), zero video player loaded
 - `src/styles/` — Theme tokens (`theme.css`) and base styles (`globals.css`)
-- `src/data/` — Landing copy and default Remotion project data
+- `src/data/` — Landing copy and default brand data (`defaultBrand`)
 - `src/shared/` — Code reused by 2+ folders (`BrandLogo`, `CursorArrow`, `useCssVariables`, project types)
 - `src/components/` — Landing page sections, each grouped with its own `.tsx`, `.module.css`, and `.interface.ts`
 - `src/remotion/videos/` — Modular Remotion videos, each with its own sub-components, hook, interface, and CSS modules
@@ -370,11 +370,17 @@ npm.cmd install
 npm.cmd run dev        # Start the landing page (http://localhost:3000)
 npm.cmd run build      # Build the static landing page
 npm.cmd run studio     # Open Remotion Studio (http://localhost:3001)
-npm.cmd run render     # Export out/full-video.mp4 (1080p, 30fps)
+npm.cmd run render -- <CompositionId> out/<name>.mp4  # Export any scene (1080p, 30fps)
 npm.cmd run typecheck  # Check TypeScript types
 ```
 
 *(On macOS / Linux, use `npm` instead of `npm.cmd`.)*
+
+---
+
+## Contributing
+
+Read [CONTRIBUTING.md](./CONTRIBUTING.md) for code rules, folder structure, commit format, and the pull request checklist.
 
 ---
 
