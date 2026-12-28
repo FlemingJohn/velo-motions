@@ -110,7 +110,7 @@ export const landingContent = {
         },
       ],
       previewLabel:
-        "npm run studio opens your scene library. npm run render outputs out/full-video.mp4.",
+        "npm run studio opens your scene library. npm run render -- <Scene> out/<name>.mp4 exports any clip.",
       flipped: true,
     },
   ],
