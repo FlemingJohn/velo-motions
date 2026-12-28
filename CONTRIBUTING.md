@@ -147,7 +147,7 @@ docs: add button word preview gif
 chore: add pull request template
 ```
 
-Do **not** commit generated local files: `AGENTS.md`, `next-env.d.ts`, or `tsconfig.tsbuildinfo`.
+Do **not** commit generated local files: `next-env.d.ts` or `tsconfig.tsbuildinfo`.
 
 ---
 
