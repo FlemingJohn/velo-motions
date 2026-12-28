@@ -29,6 +29,14 @@ velo-motions/
 ├── docs/
 │   ├── banner.svg
 │   └── previews/                      # Looping 672x378 GIF previews
+├── video-reference/                   # Organized Wevi reference clips
+│   ├── INDEX.md                       # Browsable catalog by role
+│   ├── catalog.json                   # Metadata, source URLs & local paths
+│   ├── opener/                        # 30 opener clips
+│   ├── problem/                       # 3 problem clips
+│   ├── transition/                    # 12 transition clips
+│   ├── feature/                       # 57 feature clips
+│   └── ending/                        # 1 ending clip
 ├── public/assets/
 ├── src/
 │   ├── app/                           # Static landing page (/)
@@ -60,6 +68,28 @@ velo-motions/
 ├── package.json
 └── remotion.config.ts
 ```
+
+---
+
+## Using `video-reference/`
+
+All 103 downloaded Wevi template preview clips live inside `video-reference/`, organized by story role:
+
+- `video-reference/opener/` — 30 openers
+- `video-reference/problem/` — 3 problem scenes
+- `video-reference/transition/` — 12 transitions
+- `video-reference/feature/` — 57 feature scenes
+- `video-reference/ending/` — 1 ending scene
+
+To pick and build a new component:
+
+1. Open `video-reference/INDEX.md` (or search `video-reference/catalog.json`) and choose a template not already listed in `src/remotion/registry.ts`.
+2. Watch `video-reference/<role>/<slug>.mp4` to capture exact duration (`30fps`), layout, pacing, and motion beats.
+3. Build the scene in `src/remotion/videos/<camelCaseName>/` using clean, brand-driven props (no hardcoded *Lorem ipsum*, no external image URLs).
+4. Set `referenceVideo` in `src/remotion/registry.ts` to `video-reference/<role>/<slug>.mp4`.
+5. Include both the `sourceUrl` from `video-reference/catalog.json` and the clip (`video-reference/<role>/<slug>.mp4` or attached `.mp4`) in your pull request.
+
+*(Note: `video-reference/**/*.mp4` is ignored in `.gitignore` to keep the Git repo lightweight while keeping `INDEX.md` and `catalog.json` tracked.)*
 
 ---
 
