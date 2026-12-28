@@ -5,8 +5,7 @@ import {
   VIDEO_FPS,
   VIDEO_HEIGHT,
   VIDEO_WIDTH,
-  countProjectFrames,
-  defaultProject,
+  defaultBrand,
 } from "@/data/defaultProject";
 import {
   agentTerminalPropsSchema,
@@ -32,12 +31,10 @@ import {
   statRollPropsSchema,
   uiHover3DPropsSchema,
   verticalLabelPopInPropsSchema,
-  videoProjectSchema,
   wordPulsePropsSchema,
   wordToSentenceTypingPropsSchema,
   wordWheelPropsSchema,
 } from "@/shared/types/project";
-import { FullVideo } from "./FullVideo";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
@@ -221,33 +218,14 @@ const CallToActionEntry: React.FC<CallToActionCompositionProps> = (props) => {
 };
 
 export const RemotionRoot: React.FC = () => {
-  const totalFrames = countProjectFrames(defaultProject.scenes);
-
   return (
     <>
-      <Composition
-        id="FullVideo"
-        component={FullVideo}
-        schema={videoProjectSchema}
-        defaultProps={defaultProject}
-        durationInFrames={totalFrames}
-        fps={VIDEO_FPS}
-        width={VIDEO_WIDTH}
-        height={VIDEO_HEIGHT}
-        calculateMetadata={({ props }) => ({
-          durationInFrames: countProjectFrames(props.scenes),
-          fps: props.fps,
-          width: props.width,
-          height: props.height,
-        })}
-      />
-
       <Composition
         id="LogoUnfold"
         component={LogoUnfoldEntry}
         schema={logoUnfoldPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           wordmark: "Velo Motions",
         }}
         durationInFrames={75}
@@ -261,7 +239,7 @@ export const RemotionRoot: React.FC = () => {
         component={HeroShowcaseEntry}
         schema={heroShowcasePropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           firstHeadline: "Turn any product URL into motion.",
           secondHeadline: "Ready for demo day in seconds.",
         }}
@@ -276,7 +254,7 @@ export const RemotionRoot: React.FC = () => {
         component={WordPulseEntry}
         schema={wordPulsePropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           words: ["Build", "faster", "launch", "sharper", "today"],
         }}
         durationInFrames={135}
@@ -290,7 +268,7 @@ export const RemotionRoot: React.FC = () => {
         component={WordWheelEntry}
         schema={wordWheelPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           fixedPrefix: "Built for",
           words: [
             "founders",
@@ -316,7 +294,7 @@ export const RemotionRoot: React.FC = () => {
         component={ButtonWordEntry}
         schema={buttonWordPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           beforeWord: "Make every launch",
           buttonWord: "ship",
           afterWord: "faster",
@@ -332,7 +310,7 @@ export const RemotionRoot: React.FC = () => {
         component={UiHover3DEntry}
         schema={uiHover3DPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           windowLabel: "Velo Motions Workspace",
         }}
         durationInFrames={180}
@@ -346,7 +324,7 @@ export const RemotionRoot: React.FC = () => {
         component={CloseTheTabsEntry}
         schema={closeTheTabsPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           activeTabLabel: "Velo Motions",
           otherTabs: ["Docs", "Slack", "Figma", "Notion", "Linear", "Drive"],
         }}
@@ -361,7 +339,7 @@ export const RemotionRoot: React.FC = () => {
         component={WordToSentenceTypingEntry}
         schema={wordToSentenceTypingPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           leadWord: "Ideas",
           fullSentence: "Ideas turn into motion",
         }}
@@ -376,7 +354,7 @@ export const RemotionRoot: React.FC = () => {
         component={SingleCommandLineEntry}
         schema={singleCommandLinePropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           headline: "Start in one line",
           command: "npx i -g @velo-motions/cli",
         }}
@@ -391,7 +369,7 @@ export const RemotionRoot: React.FC = () => {
         component={AgentTerminalEntry}
         schema={agentTerminalPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           windowTitle: "Agent CLI",
           statusLabel: "Running task",
           command: "velo build --scenes all --optimize",
@@ -418,7 +396,7 @@ export const RemotionRoot: React.FC = () => {
         component={AiChecklistEntry}
         schema={aiChecklistPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           headerText: "Shipping your launch video automatically.",
           steps: [
             {
@@ -466,7 +444,7 @@ export const RemotionRoot: React.FC = () => {
         component={VerticalLabelPopInEntry}
         schema={verticalLabelPopInPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           headline: "Ship motion that feels",
           labels: ["Fast", "Branded", "Ready"],
         }}
@@ -481,7 +459,7 @@ export const RemotionRoot: React.FC = () => {
         component={AiChatReplyEntry}
         schema={aiChatReplyPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           userPrompt: "Turn my hackathon app into a crisp 20-second demo.",
           replyTitle: "Building your launch sequence:",
           bullets: [
@@ -504,7 +482,7 @@ export const RemotionRoot: React.FC = () => {
         component={ChatConversationEntry}
         schema={chatConversationPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           messages: [
             {
               sender: "Maya",
@@ -544,7 +522,7 @@ export const RemotionRoot: React.FC = () => {
         component={FeatureWallEntry}
         schema={featureWallPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           features: [
             "Brand tokens",
             "Story beats",
@@ -571,7 +549,7 @@ export const RemotionRoot: React.FC = () => {
         component={DecodeDropEntry}
         schema={decodeDropPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           sentence: "Turn product ideas into launch videos fast",
           focusWord: "launch",
         }}
@@ -586,7 +564,7 @@ export const RemotionRoot: React.FC = () => {
         component={LetterSnapEntry}
         schema={letterSnapPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           word: "momentum",
           caption: "Every frame locked into place.",
         }}
@@ -601,7 +579,7 @@ export const RemotionRoot: React.FC = () => {
         component={StatRollEntry}
         schema={statRollPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           prefixText: "Cut demo prep time by",
           targetValue: 75,
           suffix: "%",
@@ -617,7 +595,7 @@ export const RemotionRoot: React.FC = () => {
         component={DialInEntry}
         schema={dialInPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           targetValue: 10,
           unit: "x",
           prefixText: "Ship",
@@ -634,7 +612,7 @@ export const RemotionRoot: React.FC = () => {
         component={AvatarStatLineEntry}
         schema={avatarStatLinePropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           statLine: "10,000+ teams ship launch videos faster",
           avatarCount: 4,
         }}
@@ -649,7 +627,7 @@ export const RemotionRoot: React.FC = () => {
         component={EchoWordEntry}
         schema={echoWordPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           echoWord: "Launch",
           finalLabel: "Ready to ship",
         }}
@@ -664,7 +642,7 @@ export const RemotionRoot: React.FC = () => {
         component={NotificationPopEntry}
         schema={notificationPopPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           badgeCount: 3,
           title: "Launch video ready to ship",
           body: "All 26 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
@@ -681,7 +659,7 @@ export const RemotionRoot: React.FC = () => {
         component={DockLiftEntry}
         schema={dockLiftPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           caption: "Front and center in every workflow.",
         }}
         durationInFrames={112}
@@ -695,7 +673,7 @@ export const RemotionRoot: React.FC = () => {
         component={LogoToggleEntry}
         schema={logoTogglePropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           label: "Velo Motions",
         }}
         durationInFrames={103}
@@ -709,7 +687,7 @@ export const RemotionRoot: React.FC = () => {
         component={FullStopEntry}
         schema={fullStopPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           text: "Every frame ends with clarity.",
         }}
         durationInFrames={133}
@@ -723,7 +701,7 @@ export const RemotionRoot: React.FC = () => {
         component={CallToActionEntry}
         schema={callToActionPropsSchema}
         defaultProps={{
-          brand: defaultProject.brand,
+          brand: defaultBrand,
           buttonLabel: "Try Velo Motions",
           bottomText: "velomotions.dev",
         }}
