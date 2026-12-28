@@ -1,0 +1,1032 @@
+[
+  {
+    "slug": "animated-text-bar",
+    "name": "Animated Text Bar",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Animated Text Bar is a 3-second scene where your product's real search or prompt bar floats alone on a clean background and one short line types into\u2026",
+    "sourceUrl": "https://wevi.ai/templates/animated-text-bar",
+    "videoPath": "video-reference/opener/animated-text-bar.mp4",
+    "bytes": 2013320
+  },
+  {
+    "slug": "button-word",
+    "name": "Button Word",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Button Word is a 3-second text scene where one short sentence glides in with a single word sitting inside a button, then the camera punches in and a\u2026",
+    "sourceUrl": "https://wevi.ai/templates/button-word",
+    "videoPath": "video-reference/opener/button-word.mp4",
+    "bytes": 5847379
+  },
+  {
+    "slug": "circle-intro",
+    "name": "Circle Intro",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Circle Intro is a 7-second introduction where a round image sits beside a name while a tagline types underneath, then the circle sweeps across the\u2026",
+    "sourceUrl": "https://wevi.ai/templates/circle-intro",
+    "videoPath": "video-reference/opener/circle-intro.mp4",
+    "bytes": 11231032
+  },
+  {
+    "slug": "dropdown-menu",
+    "name": "Dropdown Menu",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Dropdown Menu is a 4-second scene where a cursor clicks a control on your real product page, its dropdown opens, and the cursor runs down the options\u2026",
+    "sourceUrl": "https://wevi.ai/templates/dropdown-menu",
+    "videoPath": "video-reference/opener/dropdown-menu.mp4",
+    "bytes": 8374742
+  },
+  {
+    "slug": "dual-color-title",
+    "name": "Dual Color Title",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Dual Color Title is a 2-second text scene where a few plain words drop in one at a time in two tones, with no picture and no interface.",
+    "sourceUrl": "https://wevi.ai/templates/dual-color-title",
+    "videoPath": "video-reference/opener/dual-color-title.mp4",
+    "bytes": 83033
+  },
+  {
+    "slug": "glow-sweep",
+    "name": "Glow Sweep",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Glow Sweep is a 3-second title scene where a sweep of light draws one short name on a near black screen, burns it bright and carries it away.",
+    "sourceUrl": "https://wevi.ai/templates/glow-sweep",
+    "videoPath": "video-reference/opener/glow-sweep.mp4",
+    "bytes": 5151706
+  },
+  {
+    "slug": "hero-showcase",
+    "name": "Hero Showcase",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Hero Showcase is a 4-second scene that goes from your brand straight into your product: your logo sits in the center with two short headlines, then\u2026",
+    "sourceUrl": "https://wevi.ai/templates/hero-showcase",
+    "videoPath": "video-reference/opener/hero-showcase.mp4",
+    "bytes": 321365
+  },
+  {
+    "slug": "hook-text-pop",
+    "name": "Hook Text Pop",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Hook Text Pop is a 2-second text scene where the first words of a line type themselves out and the rest pop in at once in a highlight color.",
+    "sourceUrl": "https://wevi.ai/templates/hook-text-pop",
+    "videoPath": "video-reference/opener/hook-text-pop.mp4",
+    "bytes": 1614309
+  },
+  {
+    "slug": "3d-ui-hover",
+    "name": "3D UI Hover",
+    "role": "Problem",
+    "usesUi": true,
+    "summary": "3D UI Hover is a 6-second scene where your whole real product page tilts into 3D and the cards and widgets you choose lift off its surface one after\u2026",
+    "sourceUrl": "https://wevi.ai/templates/3d-ui-hover",
+    "videoPath": "video-reference/problem/3d-ui-hover.mp4",
+    "bytes": 490344
+  },
+  {
+    "slug": "app-stack-fly-in",
+    "name": "App Stack Fly-In",
+    "role": "Problem",
+    "usesUi": false,
+    "summary": "App Stack Fly-In is a 2-second scene where a sentence types in an extreme close up, then the shot pulls back as three app icons fly in and stack\u2026",
+    "sourceUrl": "https://wevi.ai/templates/app-stack-fly-in",
+    "videoPath": "video-reference/problem/app-stack-fly-in.mp4",
+    "bytes": 1628298
+  },
+  {
+    "slug": "chat-bubble",
+    "name": "Chat Bubble",
+    "role": "Problem",
+    "usesUi": false,
+    "summary": "Chat Bubble is a four-second scene where a single chat message types into its bubble beside the sender's avatar.",
+    "sourceUrl": "https://wevi.ai/templates/chat-bubble",
+    "videoPath": "video-reference/problem/chat-bubble.mp4",
+    "bytes": 2993191
+  },
+  {
+    "slug": "agent-terminal",
+    "name": "Agent Terminal",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Agent Terminal is a three-second scene in which a command types at a terminal prompt and output streams back: a tool line full of numbers, a headline\u2026",
+    "sourceUrl": "https://wevi.ai/templates/agent-terminal",
+    "videoPath": "video-reference/feature/agent-terminal.mp4",
+    "bytes": 3395599
+  },
+  {
+    "slug": "ai-chat-reply",
+    "name": "AI Chat Reply",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "AI Chat Reply is a five-second scene where a customer's message sits at the top, your logo appears, and your AI's reply streams in with a heading, up\u2026",
+    "sourceUrl": "https://wevi.ai/templates/ai-chat-reply",
+    "videoPath": "video-reference/feature/ai-chat-reply.mp4",
+    "bytes": 8423856
+  },
+  {
+    "slug": "ai-checklist",
+    "name": "AI Checklist",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "AI Checklist is a five-second scene in which your logo and a one-line reply sit at the top while up to six rows build underneath, each with a check\u2026",
+    "sourceUrl": "https://wevi.ai/templates/ai-checklist",
+    "videoPath": "video-reference/feature/ai-checklist.mp4",
+    "bytes": 8632630
+  },
+  {
+    "slug": "avatar-stat-line",
+    "name": "Avatar Stat Line",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Avatar Stat Line is a three-second scene that builds one short claim about people: a stack of up to five overlapping avatar photos sits above the\u2026",
+    "sourceUrl": "https://wevi.ai/templates/avatar-stat-line",
+    "videoPath": "video-reference/feature/avatar-stat-line.mp4",
+    "bytes": 5593495
+  },
+  {
+    "slug": "cascade-land-v2",
+    "name": "Cascade Land V2",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Cascade Land V2 is a high-energy scene where cards captured from your product fly in through a fast 3D camera move, land together as your real page\u2026",
+    "sourceUrl": "https://wevi.ai/templates/cascade-land-v2",
+    "videoPath": "video-reference/feature/cascade-land-v2.mp4",
+    "bytes": 531095
+  },
+  {
+    "slug": "chat-conversation",
+    "name": "Chat Conversation",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Chat Conversation is a seven-second scene where five chat bubbles appear one after another with names and photos: a customer asks and your brand\u2026",
+    "sourceUrl": "https://wevi.ai/templates/chat-conversation",
+    "videoPath": "video-reference/feature/chat-conversation.mp4",
+    "bytes": 1003081
+  },
+  {
+    "slug": "cinematic-hero",
+    "name": "Cinematic Hero",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Cinematic Hero is a five-second mood shot where the camera drifts slowly over one corner of your real product page with shallow focus, soft light and\u2026",
+    "sourceUrl": "https://wevi.ai/templates/cinematic-hero",
+    "videoPath": "video-reference/feature/cinematic-hero.mp4",
+    "bytes": 138848
+  },
+  {
+    "slug": "caret-collapse",
+    "name": "Caret Collapse",
+    "role": "Transition",
+    "usesUi": true,
+    "summary": "Caret Collapse is a typing cursor animation that turns your product into your message: your real page sits in a window, squeezes down into a text\u2026",
+    "sourceUrl": "https://wevi.ai/templates/caret-collapse",
+    "videoPath": "video-reference/transition/caret-collapse.mp4",
+    "bytes": 7664821
+  },
+  {
+    "slug": "dial-in",
+    "name": "Dial In",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Dial In is a number counter animation for a single result: a dial of numbers spins in under a needle, slows and lands on your figure, then the rest\u2026",
+    "sourceUrl": "https://wevi.ai/templates/dial-in",
+    "videoPath": "video-reference/transition/dial-in.mp4",
+    "bytes": 7047757
+  },
+  {
+    "slug": "dock-lift",
+    "name": "Dock Lift",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Dock Lift is an app icon animation: five icons sit in a dock with your brand in the middle, and after a short hold your icon lifts out of the row and\u2026",
+    "sourceUrl": "https://wevi.ai/templates/dock-lift",
+    "videoPath": "video-reference/transition/dock-lift.mp4",
+    "bytes": 2160783
+  },
+  {
+    "slug": "full-stop",
+    "name": "Full Stop",
+    "role": "Transition",
+    "usesUi": true,
+    "summary": "Full Stop is a four-second scene where one real element from your product, such as a button, toggle, avatar or small card, lifts out of its\u2026",
+    "sourceUrl": "https://wevi.ai/templates/full-stop",
+    "videoPath": "video-reference/transition/full-stop.mp4",
+    "bytes": 3151609
+  },
+  {
+    "slug": "image-ring",
+    "name": "Image Ring",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Image Ring is a 3D carousel animation: up to ten cards, each a company logo or a real image, turn in a ring around a short headline.",
+    "sourceUrl": "https://wevi.ai/templates/image-ring",
+    "videoPath": "video-reference/transition/image-ring.mp4",
+    "bytes": 6215351
+  },
+  {
+    "slug": "letter-snap",
+    "name": "Letter Snap",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Letter Snap is a text assemble animation: the letters of a single word start scattered and tumbled around the frame, then snap into place until the\u2026",
+    "sourceUrl": "https://wevi.ai/templates/letter-snap",
+    "videoPath": "video-reference/transition/letter-snap.mp4",
+    "bytes": 5537224
+  },
+  {
+    "slug": "loading-dots",
+    "name": "Loading Dots",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Loading Dots is a loading dots animation: three dots pulse on a quiet background and nothing else happens.",
+    "sourceUrl": "https://wevi.ai/templates/loading-dots",
+    "videoPath": "video-reference/transition/loading-dots.mp4",
+    "bytes": 44524
+  },
+  {
+    "slug": "call-to-action",
+    "name": "Call to Action",
+    "role": "Ending",
+    "usesUi": false,
+    "summary": "Call to Action is a call to action end screen: your logo appears, then a button that a cursor clicks, telling the viewer exactly what to do next.",
+    "sourceUrl": "https://wevi.ai/templates/call-to-action",
+    "videoPath": "video-reference/ending/call-to-action.mp4",
+    "bytes": 130113
+  },
+  {
+    "slug": "interface-to-words",
+    "name": "Interface to Words",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Interface to Words is a 4-second scene where your real product page breaks apart and five of its components become the words of one bold sentence.",
+    "sourceUrl": "https://wevi.ai/templates/interface-to-words",
+    "videoPath": "video-reference/opener/interface-to-words.mp4",
+    "bytes": 5998302
+  },
+  {
+    "slug": "logo-drag-to-page",
+    "name": "Logo Drag to Page",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Logo Drag to Page is a four-second scene that moves from your brand into your product in one hands-on gesture.",
+    "sourceUrl": "https://wevi.ai/templates/logo-drag-to-page",
+    "videoPath": "video-reference/opener/logo-drag-to-page.mp4",
+    "bytes": 6925361
+  },
+  {
+    "slug": "logo-glint",
+    "name": "Logo Glint",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Logo Glint is a 3-second brand scene where your logo emerges from the dark, a thin light outline glints across it from left to right and a soft light\u2026",
+    "sourceUrl": "https://wevi.ai/templates/logo-glint",
+    "videoPath": "video-reference/opener/logo-glint.mp4",
+    "bytes": 1304509
+  },
+  {
+    "slug": "logo-morph",
+    "name": "Logo Morph",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Logo Morph is a 4-second scene where your captured product page fades away while one component lifts off it, glides to the center and morphs into\u2026",
+    "sourceUrl": "https://wevi.ai/templates/logo-morph",
+    "videoPath": "video-reference/opener/logo-morph.mp4",
+    "bytes": 5616699
+  },
+  {
+    "slug": "logo-nudge",
+    "name": "Logo Nudge",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Logo Nudge is a 3-second brand scene where your brand name rises and settles, then your logo cuts in beside it and nudges the name over until the\u2026",
+    "sourceUrl": "https://wevi.ai/templates/logo-nudge",
+    "videoPath": "video-reference/opener/logo-nudge.mp4",
+    "bytes": 1782793
+  },
+  {
+    "slug": "logo-unfold",
+    "name": "Logo Unfold",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Logo Unfold is a 3-second brand scene where your logo lands first, then glides aside while your brand name comes out from behind it one letter at a\u2026",
+    "sourceUrl": "https://wevi.ai/templates/logo-unfold",
+    "videoPath": "video-reference/opener/logo-unfold.mp4",
+    "bytes": 2281297
+  },
+  {
+    "slug": "opening-platform-reveal",
+    "name": "Opening Platform Reveal",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Opening Platform Reveal is a 4-second intro where your logo arrives first, then two short title lines build on one side while your real product\u2026",
+    "sourceUrl": "https://wevi.ai/templates/opening-platform-reveal",
+    "videoPath": "video-reference/opener/opening-platform-reveal.mp4",
+    "bytes": 147017
+  },
+  {
+    "slug": "platform-roll",
+    "name": "Platform Roll",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Platform Roll is a 3-second scene where a short headline sits beside a column of pills that roll past one by one, each showing the name and logo of\u2026",
+    "sourceUrl": "https://wevi.ai/templates/platform-roll",
+    "videoPath": "video-reference/opener/platform-roll.mp4",
+    "bytes": 5404068
+  },
+  {
+    "slug": "prompt-input",
+    "name": "Prompt Input",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Prompt Input is a 5-second scene where an icon opens into a prompt box, a request types itself in close up, then the shot goes wide and the end of\u2026",
+    "sourceUrl": "https://wevi.ai/templates/prompt-input",
+    "videoPath": "video-reference/opener/prompt-input.mp4",
+    "bytes": 371193
+  },
+  {
+    "slug": "pull-back-reveal",
+    "name": "Pull-Back Reveal",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Pull-Back Reveal is a 5-second scene where the first half of a headline types over a close, dim shot of one window of your real product, then the\u2026",
+    "sourceUrl": "https://wevi.ai/templates/pull-back-reveal",
+    "videoPath": "video-reference/opener/pull-back-reveal.mp4",
+    "bytes": 9531169
+  },
+  {
+    "slug": "search-reveal",
+    "name": "Search Reveal",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Search Reveal is a 4-second scene where a query types itself big and alone in the middle of the frame, then a whip cut reveals it is being typed into\u2026",
+    "sourceUrl": "https://wevi.ai/templates/search-reveal",
+    "videoPath": "video-reference/opener/search-reveal.mp4",
+    "bytes": 6364439
+  },
+  {
+    "slug": "search-spotlight",
+    "name": "Search Spotlight",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Search Spotlight is a 4-second scene where a query types into your product's real search bar in extreme close up while the camera pushes in, speeding\u2026",
+    "sourceUrl": "https://wevi.ai/templates/search-spotlight",
+    "videoPath": "video-reference/opener/search-spotlight.mp4",
+    "bytes": 5869443
+  },
+  {
+    "slug": "snap-expand",
+    "name": "Snap Expand",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Snap Expand is a 2-second text scene where one word fills the whole screen, then snaps down to size as the rest of the sentence appears around it.",
+    "sourceUrl": "https://wevi.ai/templates/snap-expand",
+    "videoPath": "video-reference/opener/snap-expand.mp4",
+    "bytes": 1419530
+  },
+  {
+    "slug": "spotlight-text-block",
+    "name": "Spotlight Text Block",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Spotlight Text Block is a 2-second text scene where a few words appear and one of them sits inside a pill, like a status tag in an app.",
+    "sourceUrl": "https://wevi.ai/templates/spotlight-text-block",
+    "videoPath": "video-reference/opener/spotlight-text-block.mp4",
+    "bytes": 82394
+  },
+  {
+    "slug": "stack-build",
+    "name": "Stack & Build",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Stack & Build is a four-second scene where a few real pieces of your product sit in a selection frame on a design canvas and fan out into a stack\u2026",
+    "sourceUrl": "https://wevi.ai/templates/stack-build",
+    "videoPath": "video-reference/opener/stack-build.mp4",
+    "bytes": 7396348
+  },
+  {
+    "slug": "sweep-and-reveal",
+    "name": "Sweep and Reveal",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Sweep and Reveal is a 4-second scene where up to seven components of your real product page appear in one gentle, continuous sweep.",
+    "sourceUrl": "https://wevi.ai/templates/sweep-and-reveal",
+    "videoPath": "video-reference/opener/sweep-and-reveal.mp4",
+    "bytes": 2198307
+  },
+  {
+    "slug": "swirl-reveal",
+    "name": "Swirl Reveal",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Swirl Reveal is a five-second scene where a short headline rises in, six photo cards of people burst out from behind it onto a turning ring, and then\u2026",
+    "sourceUrl": "https://wevi.ai/templates/swirl-reveal",
+    "videoPath": "video-reference/opener/swirl-reveal.mp4",
+    "bytes": 8810817
+  },
+  {
+    "slug": "text-typing-in",
+    "name": "Text Typing In",
+    "role": "Opener",
+    "usesUi": true,
+    "summary": "Text Typing In is a 5-second scene where your real product page is on screen, a cursor clicks a field and the camera moves in while real text types\u2026",
+    "sourceUrl": "https://wevi.ai/templates/text-typing-in",
+    "videoPath": "video-reference/opener/text-typing-in.mp4",
+    "bytes": 234772
+  },
+  {
+    "slug": "word-pulse",
+    "name": "Word Pulse",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Word Pulse is a five-second text scene where two to seven single words cut in one after another, big and centered, and each one owns the screen.",
+    "sourceUrl": "https://wevi.ai/templates/word-pulse",
+    "videoPath": "video-reference/opener/word-pulse.mp4",
+    "bytes": 979892
+  },
+  {
+    "slug": "word-snap",
+    "name": "Word Snap",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Word Snap is a five-second text scene where one line types in and holds, then breaks apart, its words hopping around the frame in quick, snappy steps\u2026",
+    "sourceUrl": "https://wevi.ai/templates/word-snap",
+    "videoPath": "video-reference/opener/word-snap.mp4",
+    "bytes": 528440
+  },
+  {
+    "slug": "word-wheel",
+    "name": "Word Wheel",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Word Wheel is a 3-second text scene where a fixed opening holds still while the last word spins like a picker wheel through a list of words and\u2026",
+    "sourceUrl": "https://wevi.ai/templates/word-wheel",
+    "videoPath": "video-reference/opener/word-wheel.mp4",
+    "bytes": 2428870
+  },
+  {
+    "slug": "word-zipper",
+    "name": "Word Zipper",
+    "role": "Opener",
+    "usesUi": false,
+    "summary": "Word Zipper is a 3-second text scene where one short statement zips together word by word, each word gliding in from above or below, then splits\u2026",
+    "sourceUrl": "https://wevi.ai/templates/word-zipper",
+    "videoPath": "video-reference/opener/word-zipper.mp4",
+    "bytes": 4980180
+  },
+  {
+    "slug": "close-the-tabs",
+    "name": "Close the Tabs",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Close the Tabs is a three-second scene where a crowded browser tab strip, full of the tools your audience juggles, slides past and the tabs drop away\u2026",
+    "sourceUrl": "https://wevi.ai/templates/close-the-tabs",
+    "videoPath": "video-reference/feature/close-the-tabs.mp4",
+    "bytes": 2572287
+  },
+  {
+    "slug": "cursor-comment",
+    "name": "Cursor Comment",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Cursor Comment is a two-second scene where a collaborator's cursor flies in, points at one real component on your product page and leaves a short\u2026",
+    "sourceUrl": "https://wevi.ai/templates/cursor-comment",
+    "videoPath": "video-reference/feature/cursor-comment.mp4",
+    "bytes": 3997871
+  },
+  {
+    "slug": "cursor-connect",
+    "name": "Cursor Connect",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Cursor Connect is a four-second scene where two real pieces of your product sit side by side and a cursor drags a line from the first to the second.",
+    "sourceUrl": "https://wevi.ai/templates/cursor-connect",
+    "videoPath": "video-reference/feature/cursor-connect.mp4",
+    "bytes": 1806771
+  },
+  {
+    "slug": "cursor-press",
+    "name": "Cursor Press",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Cursor Press is a three-second close-up where one real button or control from your product sits still and a cursor glides in and presses it.",
+    "sourceUrl": "https://wevi.ai/templates/cursor-press",
+    "videoPath": "video-reference/feature/cursor-press.mp4",
+    "bytes": 4938669
+  },
+  {
+    "slug": "cursor-select",
+    "name": "Cursor Select",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Cursor Select is a five-second scene that opens on your whole product page, moves the camera in on one control, lifts it slightly and has a cursor\u2026",
+    "sourceUrl": "https://wevi.ai/templates/cursor-select",
+    "videoPath": "video-reference/feature/cursor-select.mp4",
+    "bytes": 334617
+  },
+  {
+    "slug": "decode-drop",
+    "name": "Decode Drop",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Decode Drop is a four-second text scramble animation: a sentence decodes out of two rows of shifting glyphs, then strips itself down to the one word\u2026",
+    "sourceUrl": "https://wevi.ai/templates/decode-drop",
+    "videoPath": "video-reference/feature/decode-drop.mp4",
+    "bytes": 288216
+  },
+  {
+    "slug": "depth-field",
+    "name": "Depth Field",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Depth Field is a very short scene where one headline floats in the middle of a deep field of components captured from your product.",
+    "sourceUrl": "https://wevi.ai/templates/depth-field",
+    "videoPath": "video-reference/feature/depth-field.mp4",
+    "bytes": 2720696
+  },
+  {
+    "slug": "desk-reveal",
+    "name": "Desk Reveal",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Desk Reveal is a four-second scene where your real product page fills the screen and then the camera pulls back fast to show it on a laptop or\u2026",
+    "sourceUrl": "https://wevi.ai/templates/desk-reveal",
+    "videoPath": "video-reference/feature/desk-reveal.mp4",
+    "bytes": 7591180
+  },
+  {
+    "slug": "drag-and-drop",
+    "name": "Drag-and-Drop",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Drag-and-Drop is a three-second scene where a cursor picks up one real component from your product, drags it across the page and drops it into its\u2026",
+    "sourceUrl": "https://wevi.ai/templates/drag-and-drop",
+    "videoPath": "video-reference/feature/drag-and-drop.mp4",
+    "bytes": 215508
+  },
+  {
+    "slug": "drop-into-place",
+    "name": "Drop Into Place",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Drop Into Place is a four-second scene where your real page lies back in 3D under a close, cinematic lens and up to eleven of its components come\u2026",
+    "sourceUrl": "https://wevi.ai/templates/drop-into-place",
+    "videoPath": "video-reference/feature/drop-into-place.mp4",
+    "bytes": 8527358
+  },
+  {
+    "slug": "drum-roll",
+    "name": "Drum Roll",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Drum Roll is a five-second scene where a headline opens in the middle and a drum of profile cards spins up in the gap, turning like a slot reel\u2026",
+    "sourceUrl": "https://wevi.ai/templates/drum-roll",
+    "videoPath": "video-reference/feature/drum-roll.mp4",
+    "bytes": 856112
+  },
+  {
+    "slug": "echo-word",
+    "name": "Echo Word",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Echo Word is a three-second scene where one pill with a word slides in alone, copies of it fill the frame in rows while the camera pulls back, and\u2026",
+    "sourceUrl": "https://wevi.ai/templates/echo-word",
+    "videoPath": "video-reference/feature/echo-word.mp4",
+    "bytes": 450759
+  },
+  {
+    "slug": "expand-and-fill",
+    "name": "Expand & Fill",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Expand & Fill is a five-second scene where your real page lies back in 3D, an outline grows from a single point in the empty spot where one component\u2026",
+    "sourceUrl": "https://wevi.ai/templates/expand-and-fill",
+    "videoPath": "video-reference/feature/expand-and-fill.mp4",
+    "bytes": 8782584
+  },
+  {
+    "slug": "feature-callout",
+    "name": "Feature Callout",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Feature Callout is a quick, three-second scene where a few words appear, one real piece of your interface sits in the line as if it were a word, and\u2026",
+    "sourceUrl": "https://wevi.ai/templates/feature-callout",
+    "videoPath": "video-reference/feature/feature-callout.mp4",
+    "bytes": 101237
+  },
+  {
+    "slug": "feature-drop-in",
+    "name": "Feature Drop-In",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Feature Drop-In is a three-second scene where one real component from your product floats alone, large enough to read, and then the shot cuts to the\u2026",
+    "sourceUrl": "https://wevi.ai/templates/feature-drop-in",
+    "videoPath": "video-reference/feature/feature-drop-in.mp4",
+    "bytes": 2924745
+  },
+  {
+    "slug": "feature-lineup",
+    "name": "Feature Lineup",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Feature Lineup is a five-second scene where a set of real interface pieces flies up into a clean, centered lineup in front of their own page, then\u2026",
+    "sourceUrl": "https://wevi.ai/templates/feature-lineup",
+    "videoPath": "video-reference/feature/feature-lineup.mp4",
+    "bytes": 8617687
+  },
+  {
+    "slug": "feature-wall",
+    "name": "Feature Wall",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Feature Wall is a four-second scene where a wall of pills fills the frame around your logo and each pill types out a feature, integration, use case\u2026",
+    "sourceUrl": "https://wevi.ai/templates/feature-wall",
+    "videoPath": "video-reference/feature/feature-wall.mp4",
+    "bytes": 1375528
+  },
+  {
+    "slug": "flip-dropdown",
+    "name": "Flip Dropdown",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Flip Dropdown is a five-second scene where a real menu, panel or task list from your product opens out of the control that triggers it and fills\u2026",
+    "sourceUrl": "https://wevi.ai/templates/flip-dropdown",
+    "videoPath": "video-reference/feature/flip-dropdown.mp4",
+    "bytes": 8520548
+  },
+  {
+    "slug": "floating-button-press",
+    "name": "Floating Button Press",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Floating Button Press is a five-second scene that starts on your full interface in 3D, lifts a single button out of it to float alone in the center\u2026",
+    "sourceUrl": "https://wevi.ai/templates/floating-button-press",
+    "videoPath": "video-reference/feature/floating-button-press.mp4",
+    "bytes": 331146
+  },
+  {
+    "slug": "focus-outline",
+    "name": "Focus Outline",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Focus Outline is a three-second scene where your real page is zoomed in and a glowing outline draws itself around one component.",
+    "sourceUrl": "https://wevi.ai/templates/focus-outline",
+    "videoPath": "video-reference/feature/focus-outline.mp4",
+    "bytes": 255467
+  },
+  {
+    "slug": "global-data-flow-dashboard",
+    "name": "Global Data Flow Dashboard",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Global Data Flow Dashboard is a four-second scene where a rotating globe appears over your real product page, with four people pinned to it and lines\u2026",
+    "sourceUrl": "https://wevi.ai/templates/global-data-flow-dashboard",
+    "videoPath": "video-reference/feature/global-data-flow-dashboard.mp4",
+    "bytes": 376197
+  },
+  {
+    "slug": "integration-orbit",
+    "name": "Integration Orbit",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Integration Orbit is a five-second scene where your brand logo sits in the middle while up to eleven other logos circle it on rings.",
+    "sourceUrl": "https://wevi.ai/templates/integration-orbit",
+    "videoPath": "video-reference/feature/integration-orbit.mp4",
+    "bytes": 2917588
+  },
+  {
+    "slug": "interface-surround",
+    "name": "Interface Surround",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Interface Surround is a five-second scene where a short title, a supporting line or your logo sits in the center while four real interface cards from\u2026",
+    "sourceUrl": "https://wevi.ai/templates/interface-surround",
+    "videoPath": "video-reference/feature/interface-surround.mp4",
+    "bytes": 410545
+  },
+  {
+    "slug": "leads-fly-by",
+    "name": "Leads Fly By",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Leads Fly By is a four-second scene where a headline holds still in the middle while a deep field of people cards drifts past behind it.",
+    "sourceUrl": "https://wevi.ai/templates/leads-fly-by",
+    "videoPath": "video-reference/feature/leads-fly-by.mp4",
+    "bytes": 6800838
+  },
+  {
+    "slug": "left-to-right-reveal",
+    "name": "Left-to-Right Reveal",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Left-to-Right Reveal is a four-second detail shot where your real page is tilted in 3D, seen close up, and up to seven chosen components slide in\u2026",
+    "sourceUrl": "https://wevi.ai/templates/left-to-right-reveal",
+    "videoPath": "video-reference/feature/left-to-right-reveal.mp4",
+    "bytes": 1053233
+  },
+  {
+    "slug": "logo-spiral",
+    "name": "Logo Spiral",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Logo Spiral is a four-second scene where a ring of up to ten app logos turns slowly around one short line.",
+    "sourceUrl": "https://wevi.ai/templates/logo-spiral",
+    "videoPath": "video-reference/feature/logo-spiral.mp4",
+    "bytes": 6345651
+  },
+  {
+    "slug": "make-room",
+    "name": "Make Room",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Make Room is a four-second scene where a real window from your product makes room for something new.",
+    "sourceUrl": "https://wevi.ai/templates/make-room",
+    "videoPath": "video-reference/feature/make-room.mp4",
+    "bytes": 7625773
+  },
+  {
+    "slug": "notification-pop",
+    "name": "Notification Pop",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Notification Pop is a five-second scene where an app icon with an unread badge lands and opens into a phone-style notification banner with a title, a\u2026",
+    "sourceUrl": "https://wevi.ai/templates/notification-pop",
+    "videoPath": "video-reference/feature/notification-pop.mp4",
+    "bytes": 8015528
+  },
+  {
+    "slug": "page-glide",
+    "name": "Page Glide",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Page Glide is a two-second scene where the camera glides over your real product page in 3D.",
+    "sourceUrl": "https://wevi.ai/templates/page-glide",
+    "videoPath": "video-reference/feature/page-glide.mp4",
+    "bytes": 3072397
+  },
+  {
+    "slug": "pop-in-reveal",
+    "name": "Pop-in Reveal",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Pop-in Reveal is a four-second detail shot where your real page is tilted in 3D, seen close up, and up to seven chosen components pop into being one\u2026",
+    "sourceUrl": "https://wevi.ai/templates/pop-in-reveal",
+    "videoPath": "video-reference/feature/pop-in-reveal.mp4",
+    "bytes": 1121019
+  },
+  {
+    "slug": "push-down",
+    "name": "Push Down",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Push Down is a short activity feed animation built from a list captured in your own product.",
+    "sourceUrl": "https://wevi.ai/templates/push-down",
+    "videoPath": "video-reference/feature/push-down.mp4",
+    "bytes": 5478844
+  },
+  {
+    "slug": "push-press",
+    "name": "Push & Press",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Push & Press is a four-second close-up on a real list in your product where a new item appears.",
+    "sourceUrl": "https://wevi.ai/templates/push-press",
+    "videoPath": "video-reference/feature/push-press.mp4",
+    "bytes": 7370205
+  },
+  {
+    "slug": "rise-and-reveal",
+    "name": "Rise & Reveal",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Rise & Reveal is a 3D dashboard animation where your real product page tilts back and its cards and panels rise into place one after another until\u2026",
+    "sourceUrl": "https://wevi.ai/templates/rise-and-reveal",
+    "videoPath": "video-reference/feature/rise-and-reveal.mp4",
+    "bytes": 2130932
+  },
+  {
+    "slug": "roll-call",
+    "name": "Roll Call",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Roll Call is a five-second scene where a row of photo cards rolls past between a short headline and a big title in flowing brand colors.",
+    "sourceUrl": "https://wevi.ai/templates/roll-call",
+    "videoPath": "video-reference/feature/roll-call.mp4",
+    "bytes": 1166957
+  },
+  {
+    "slug": "simple-button-press",
+    "name": "Simple Button Press",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Simple Button Press is a button press animation that puts one real button from your product alone on a clean background and has a cursor click it.",
+    "sourceUrl": "https://wevi.ai/templates/simple-button-press",
+    "videoPath": "video-reference/feature/simple-button-press.mp4",
+    "bytes": 65037
+  },
+  {
+    "slug": "single-command-line",
+    "name": "Single Command Line",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Single Command Line is a two second command line animation: a short setup headline sits above one real shell command that types itself out, and when\u2026",
+    "sourceUrl": "https://wevi.ai/templates/single-command-line",
+    "videoPath": "video-reference/feature/single-command-line.mp4",
+    "bytes": 2623486
+  },
+  {
+    "slug": "split-type",
+    "name": "Split & Type",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Split & Type is a five-second scene where a cursor clicks one real piece of your UI, which confirms with a soft lift and a blush of your brand color.",
+    "sourceUrl": "https://wevi.ai/templates/split-type",
+    "videoPath": "video-reference/feature/split-type.mp4",
+    "bytes": 418506
+  },
+  {
+    "slug": "stat-roll",
+    "name": "Stat Roll",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Stat Roll is a three-second scene where one line of copy builds word by word and a figure inside it rolls up like an odometer and lands.",
+    "sourceUrl": "https://wevi.ai/templates/stat-roll",
+    "videoPath": "video-reference/feature/stat-roll.mp4",
+    "bytes": 253665
+  },
+  {
+    "slug": "status-reveal",
+    "name": "Status Reveal",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Status Reveal is a five-second scene where a status line shimmers inside a selection frame while your product works on something by itself.",
+    "sourceUrl": "https://wevi.ai/templates/status-reveal",
+    "videoPath": "video-reference/feature/status-reveal.mp4",
+    "bytes": 692574
+  },
+  {
+    "slug": "switch-on",
+    "name": "Switch On",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Switch On is a toggle switch animation: a settings row shows your logo on an app icon tile, your product name and a switch that is off, and a cursor\u2026",
+    "sourceUrl": "https://wevi.ai/templates/switch-on",
+    "videoPath": "video-reference/feature/switch-on.mp4",
+    "bytes": 3556849
+  },
+  {
+    "slug": "team-wall",
+    "name": "Team Wall",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Team Wall is a meet the team scene: sixteen profile cards float in 3D, each with a face, a name, a role and two short lines of detail, and the camera\u2026",
+    "sourceUrl": "https://wevi.ai/templates/team-wall",
+    "videoPath": "video-reference/feature/team-wall.mp4",
+    "bytes": 5587076
+  },
+  {
+    "slug": "text-glow-loading-state",
+    "name": "Text Glow Loading State",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Text Glow Loading State is a loading text animation: one short status line glows and pulses on a quiet background, filling the wait between an action\u2026",
+    "sourceUrl": "https://wevi.ai/templates/text-glow-loading-state",
+    "videoPath": "video-reference/feature/text-glow-loading-state.mp4",
+    "bytes": 293224
+  },
+  {
+    "slug": "text-highlight",
+    "name": "Text Highlight",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Text Highlight is a text highlight animation on your real product page: the scene opens on the page, moves in on a block of text, and a cursor drags\u2026",
+    "sourceUrl": "https://wevi.ai/templates/text-highlight",
+    "videoPath": "video-reference/feature/text-highlight.mp4",
+    "bytes": 3063941
+  },
+  {
+    "slug": "triptych-wall",
+    "name": "Triptych Wall",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Triptych Wall is a four-second scene where three big photo cards open out of a tinted duotone and one word lands on each, so the three read as one\u2026",
+    "sourceUrl": "https://wevi.ai/templates/triptych-wall",
+    "videoPath": "video-reference/feature/triptych-wall.mp4",
+    "bytes": 3716660
+  },
+  {
+    "slug": "turn-and-type",
+    "name": "Turn & Type",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Turn & Type is a card flip reveal animation: one real component from your product turns a quarter turn, empties into a clean outlined box, and a\u2026",
+    "sourceUrl": "https://wevi.ai/templates/turn-and-type",
+    "videoPath": "video-reference/feature/turn-and-type.mp4",
+    "bytes": 7383446
+  },
+  {
+    "slug": "ui-unfold",
+    "name": "UI Unfold",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "UI Unfold is a UI card animation that lays out up to twelve whole cards and panels from your real product, unfolding them flat row after row with no\u2026",
+    "sourceUrl": "https://wevi.ai/templates/ui-unfold",
+    "videoPath": "video-reference/feature/ui-unfold.mp4",
+    "bytes": 7477292
+  },
+  {
+    "slug": "user-connection",
+    "name": "User Connection",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "User Connection is a team collaboration animation: your real product page sits in a window while four people appear around it as avatars with moving\u2026",
+    "sourceUrl": "https://wevi.ai/templates/user-connection",
+    "videoPath": "video-reference/feature/user-connection.mp4",
+    "bytes": 2412162
+  },
+  {
+    "slug": "vertical-label-pop-in",
+    "name": "Vertical Label Pop-In",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Vertical Label Pop-In is an animated text label scene: a short sentence appears, three colored one word tags pop in beneath it, then the tags vanish\u2026",
+    "sourceUrl": "https://wevi.ai/templates/vertical-label-pop-in",
+    "videoPath": "video-reference/feature/vertical-label-pop-in.mp4",
+    "bytes": 2195802
+  },
+  {
+    "slug": "welcome-ring",
+    "name": "Welcome Ring",
+    "role": "Feature",
+    "usesUi": false,
+    "summary": "Welcome Ring is a four-second scene where a ring of square photos of people turns slowly around one short headline.",
+    "sourceUrl": "https://wevi.ai/templates/welcome-ring",
+    "videoPath": "video-reference/feature/welcome-ring.mp4",
+    "bytes": 700910
+  },
+  {
+    "slug": "window-rise",
+    "name": "Window Rise",
+    "role": "Feature",
+    "usesUi": true,
+    "summary": "Window Rise is an app window animation where one real card, panel or chat window from your product floats alone and fills itself in.",
+    "sourceUrl": "https://wevi.ai/templates/window-rise",
+    "videoPath": "video-reference/feature/window-rise.mp4",
+    "bytes": 5949778
+  },
+  {
+    "slug": "logo-toggle",
+    "name": "Logo Toggle",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Logo Toggle is a settings toggle animation: a small card rises with your logo, a name and a switch, the switch clicks on, and then the card folds\u2026",
+    "sourceUrl": "https://wevi.ai/templates/logo-toggle",
+    "videoPath": "video-reference/transition/logo-toggle.mp4",
+    "bytes": 1571284
+  },
+  {
+    "slug": "tilted-type-in",
+    "name": "Tilted Type-In",
+    "role": "Transition",
+    "usesUi": true,
+    "summary": "Tilted Type-In is a 3D typing animation: your real product screen lies tilted back and the camera glides along one line as it types itself into a\u2026",
+    "sourceUrl": "https://wevi.ai/templates/tilted-type-in",
+    "videoPath": "video-reference/transition/tilted-type-in.mp4",
+    "bytes": 5186661
+  },
+  {
+    "slug": "typecast",
+    "name": "Typecast",
+    "role": "Transition",
+    "usesUi": true,
+    "summary": "Typecast is a text to UI animation: a short headline appears, then up to three of its words are swapped for the real interface pieces they name, and\u2026",
+    "sourceUrl": "https://wevi.ai/templates/typecast",
+    "videoPath": "video-reference/transition/typecast.mp4",
+    "bytes": 9391672
+  },
+  {
+    "slug": "typed-motion-title",
+    "name": "Typed Motion Title",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Typed Motion Title is a smooth text animation: one short line glides into view from behind an invisible edge and holds.",
+    "sourceUrl": "https://wevi.ai/templates/typed-motion-title",
+    "videoPath": "video-reference/transition/typed-motion-title.mp4",
+    "bytes": 68795
+  },
+  {
+    "slug": "word-to-sentence-typing",
+    "name": "Word to Sentence Typing",
+    "role": "Transition",
+    "usesUi": false,
+    "summary": "Word to Sentence Typing is a typewriter text animation for the turning point of a video: one word rises alone and hangs for a moment, then becomes\u2026",
+    "sourceUrl": "https://wevi.ai/templates/word-to-sentence-typing",
+    "videoPath": "video-reference/transition/word-to-sentence-typing.mp4",
+    "bytes": 1867310
+  }
+]
