@@ -35,4 +35,4 @@
 - [ ] Preview GIF rendered at exact `672x378` and visually checked
 - [ ] `README.md` updated with full-width preview section (no table)
 - [ ] One commit per file using `<type>: <short message>` (no multi-line body)
-- [ ] `AGENTS.md`, `next-env.d.ts`, and `tsconfig.tsbuildinfo` not committed
+- [ ] `next-env.d.ts` and `tsconfig.tsbuildinfo` not committed
