@@ -11,7 +11,7 @@
 
 ## Reference Video
 - **Reference link (URL):** https://wevi.ai/templates/
-- **Reference video (attach `.mp4` or include local path):** `wevi-templates/<Role>/<slug>.mp4`
+- **Reference video (attach `.mp4` or include local path):** `video-reference/<role>/<slug>.mp4`
 
 ## Screenshots & Preview GIF
 <!-- Attach peak frame screenshot(s) and/or the rendered 672x378 GIF from docs/previews/<slug>.gif -->
