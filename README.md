@@ -348,6 +348,7 @@ Brand lockup with a rounded button that a cursor moves onto and clicks.
 - `src/components/` — Landing page sections, each grouped with its own `.tsx`, `.module.css`, and `.interface.ts`
 - `src/remotion/videos/` — Modular Remotion videos, each with its own sub-components, hook, interface, and CSS modules
 - `docs/` — SVG banner and animated GIF previews
+- `video-reference/` — Organized Wevi reference library (`INDEX.md`, `catalog.json`, and clips by role)
 
 ---
 
