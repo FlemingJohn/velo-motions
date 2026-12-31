@@ -1,0 +1,35 @@
+.anchor {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--hub-scale));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glow {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 56px;
+  background-color: var(--hub-glow-color);
+  opacity: var(--hub-glow-opacity);
+  filter: blur(42px);
+  pointer-events: none;
+}
+
+.tile {
+  position: relative;
+  width: 176px;
+  height: 176px;
+  border-radius: 36px;
+  background-color: var(--hub-card-color);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow:
+    0 26px 56px rgba(15, 23, 42, 0.12),
+    0 6px 18px rgba(15, 23, 42, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
