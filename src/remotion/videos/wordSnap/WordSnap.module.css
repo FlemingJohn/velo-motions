@@ -1,0 +1,58 @@
+.screen {
+  background-color: var(--bg-color);
+  background-image: radial-gradient(
+      circle at 18% 16%,
+      #ffffff 0%,
+      var(--bg-color) 86%
+    ),
+    linear-gradient(135deg, #f8f9fb 0%, var(--bg-color) 100%);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svgDefs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.row {
+  position: absolute;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.28em;
+  font-size: 76px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+.compact {
+  font-size: 60px;
+}
+
+.afterRow {
+  transform: translateX(var(--exit-x));
+  opacity: var(--exit-opacity);
+  will-change: transform, opacity;
+}
+
+.afterExitBlur {
+  filter: url(#word-snap-exit-blur);
+}
