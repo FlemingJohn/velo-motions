@@ -1,0 +1,11 @@
+.ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--ring-size);
+  height: var(--ring-size);
+  border-radius: 999px;
+  border: 1.5px solid rgba(15, 23, 42, var(--ring-opacity));
+  transform: translate(-50%, -50%) scale(var(--ring-scale));
+  pointer-events: none;
+}
