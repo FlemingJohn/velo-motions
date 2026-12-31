@@ -1,0 +1,22 @@
+.text {
+  display: inline-block;
+  flex-shrink: 0;
+  font-size: 68px;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.026em;
+  color: var(--headline-color);
+  white-space: nowrap;
+  opacity: var(--headline-opacity);
+  transform: translateX(var(--headline-x));
+  filter: blur(var(--headline-blur));
+  will-change: transform, opacity, filter;
+}
+
+.right {
+  text-align: right;
+}
+
+.left {
+  text-align: left;
+}
