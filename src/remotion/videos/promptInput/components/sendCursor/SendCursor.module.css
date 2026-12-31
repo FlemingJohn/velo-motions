@@ -1,0 +1,13 @@
+.cursorWrap {
+  position: absolute;
+  top: calc(50% - 7px);
+  left: calc(50% + 556px - 12.25px);
+  transform-origin: 12.25px 7px;
+  transform: translate3d(var(--cursor-x), var(--cursor-y), 0)
+    scale(var(--cursor-scale));
+  opacity: var(--cursor-opacity);
+  filter: drop-shadow(0 8px 16px rgba(15, 23, 42, 0.2));
+  pointer-events: none;
+  z-index: 4;
+  will-change: transform, opacity;
+}
