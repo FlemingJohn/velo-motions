@@ -32,6 +32,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/opener/hero-showcase.mp4",
   },
   {
+    id: "prompt-input",
+    name: "Prompt Input",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 157,
+    summary:
+      "AI sparkle mark opens into a pill prompt box with macro typing, spinning ending wheel, and send click.",
+    referenceVideo: "video-reference/opener/prompt-input.mp4",
+  },
+  {
     id: "word-pulse",
     name: "Word Pulse",
     category: "Opener",
@@ -40,6 +50,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Punchy single words cut in rapidly with a left-to-right ink sweep and soft blur transitions.",
     referenceVideo: "video-reference/opener/word-pulse.mp4",
+  },
+  {
+    id: "word-snap",
+    name: "Word Snap",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 150,
+    summary:
+      "Opening sentence types in, shatters into hopping blurred words, and snaps into a transformed line.",
+    referenceVideo: "video-reference/opener/word-snap.mp4",
   },
   {
     id: "word-wheel",
@@ -162,6 +182,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/feature/feature-wall.mp4",
   },
   {
+    id: "integration-orbit",
+    name: "Integration Orbit",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 140,
+    summary:
+      "Ten circular integration nodes rotate along four concentric rings around your centered brand hub.",
+    referenceVideo: "video-reference/feature/integration-orbit.mp4",
+  },
+  {
     id: "decode-drop",
     name: "Decode Drop",
     category: "Feature",
@@ -210,6 +240,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Overlapping vector avatars sit above a social-proof line that pulls back to reveal the full claim.",
     referenceVideo: "video-reference/feature/avatar-stat-line.mp4",
+  },
+  {
+    id: "drum-roll",
+    name: "Drum Roll",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 136,
+    summary:
+      "Split headline opens around a 3D rotating card drum that locks on the hero card and whip-blurs out.",
+    referenceVideo: "video-reference/feature/drum-roll.mp4",
   },
   {
     id: "echo-word",
