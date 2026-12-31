@@ -1,0 +1,27 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+  font-size: 76px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  white-space: nowrap;
+  filter: blur(var(--typing-blur));
+  will-change: filter;
+}
+
+.compact {
+  font-size: 60px;
+}
+
+.measure {
+  visibility: hidden;
+  display: block;
+}
+
+.visible {
+  position: absolute;
+  inset: 0;
+  display: block;
+  color: var(--text-color);
+}
