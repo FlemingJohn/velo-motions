@@ -19,19 +19,23 @@ import {
   decodeDropPropsSchema,
   dialInPropsSchema,
   dockLiftPropsSchema,
+  drumRollPropsSchema,
   echoWordPropsSchema,
   featureWallPropsSchema,
   fullStopPropsSchema,
   heroShowcasePropsSchema,
+  integrationOrbitPropsSchema,
   letterSnapPropsSchema,
   logoTogglePropsSchema,
   logoUnfoldPropsSchema,
   notificationPopPropsSchema,
+  promptInputPropsSchema,
   singleCommandLinePropsSchema,
   statRollPropsSchema,
   uiHover3DPropsSchema,
   verticalLabelPopInPropsSchema,
   wordPulsePropsSchema,
+  wordSnapPropsSchema,
   wordToSentenceTypingPropsSchema,
   wordWheelPropsSchema,
 } from "@/shared/types/project";
@@ -46,25 +50,31 @@ import { CloseTheTabs } from "./videos/closeTheTabs/CloseTheTabs";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
 import { DialIn } from "./videos/dialIn/DialIn";
 import { DockLift } from "./videos/dockLift/DockLift";
+import { DrumRoll } from "./videos/drumRoll/DrumRoll";
 import { EchoWord } from "./videos/echoWord/EchoWord";
 import { FeatureWall } from "./videos/featureWall/FeatureWall";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { IntegrationOrbit } from "./videos/integrationOrbit/IntegrationOrbit";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
+import { PromptInput } from "./videos/promptInput/PromptInput";
 import { SingleCommandLine } from "./videos/singleCommandLine/SingleCommandLine";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
 import { WordPulse } from "./videos/wordPulse/WordPulse";
+import { WordSnap } from "./videos/wordSnap/WordSnap";
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
 import { WordWheel } from "./videos/wordWheel/WordWheel";
 
 type LogoUnfoldCompositionProps = z.infer<typeof logoUnfoldPropsSchema>;
 type HeroShowcaseCompositionProps = z.infer<typeof heroShowcasePropsSchema>;
+type PromptInputCompositionProps = z.infer<typeof promptInputPropsSchema>;
 type WordPulseCompositionProps = z.infer<typeof wordPulsePropsSchema>;
+type WordSnapCompositionProps = z.infer<typeof wordSnapPropsSchema>;
 type WordWheelCompositionProps = z.infer<typeof wordWheelPropsSchema>;
 type ButtonWordCompositionProps = z.infer<typeof buttonWordPropsSchema>;
 type UiHover3DCompositionProps = z.infer<typeof uiHover3DPropsSchema>;
@@ -85,6 +95,9 @@ type ChatConversationCompositionProps = z.infer<
   typeof chatConversationPropsSchema
 >;
 type FeatureWallCompositionProps = z.infer<typeof featureWallPropsSchema>;
+type IntegrationOrbitCompositionProps = z.infer<
+  typeof integrationOrbitPropsSchema
+>;
 type DecodeDropCompositionProps = z.infer<typeof decodeDropPropsSchema>;
 type LetterSnapCompositionProps = z.infer<typeof letterSnapPropsSchema>;
 type StatRollCompositionProps = z.infer<typeof statRollPropsSchema>;
@@ -92,6 +105,7 @@ type DialInCompositionProps = z.infer<typeof dialInPropsSchema>;
 type AvatarStatLineCompositionProps = z.infer<
   typeof avatarStatLinePropsSchema
 >;
+type DrumRollCompositionProps = z.infer<typeof drumRollPropsSchema>;
 type EchoWordCompositionProps = z.infer<typeof echoWordPropsSchema>;
 type NotificationPopCompositionProps = z.infer<
   typeof notificationPopPropsSchema
@@ -109,8 +123,16 @@ const HeroShowcaseEntry: React.FC<HeroShowcaseCompositionProps> = (props) => {
   return <HeroShowcase {...props} />;
 };
 
+const PromptInputEntry: React.FC<PromptInputCompositionProps> = (props) => {
+  return <PromptInput {...props} />;
+};
+
 const WordPulseEntry: React.FC<WordPulseCompositionProps> = (props) => {
   return <WordPulse {...props} />;
+};
+
+const WordSnapEntry: React.FC<WordSnapCompositionProps> = (props) => {
+  return <WordSnap {...props} />;
 };
 
 const WordWheelEntry: React.FC<WordWheelCompositionProps> = (props) => {
@@ -169,6 +191,12 @@ const FeatureWallEntry: React.FC<FeatureWallCompositionProps> = (props) => {
   return <FeatureWall {...props} />;
 };
 
+const IntegrationOrbitEntry: React.FC<IntegrationOrbitCompositionProps> = (
+  props,
+) => {
+  return <IntegrationOrbit {...props} />;
+};
+
 const DecodeDropEntry: React.FC<DecodeDropCompositionProps> = (props) => {
   return <DecodeDrop {...props} />;
 };
@@ -189,6 +217,10 @@ const AvatarStatLineEntry: React.FC<AvatarStatLineCompositionProps> = (
   props,
 ) => {
   return <AvatarStatLine {...props} />;
+};
+
+const DrumRollEntry: React.FC<DrumRollCompositionProps> = (props) => {
+  return <DrumRoll {...props} />;
 };
 
 const EchoWordEntry: React.FC<EchoWordCompositionProps> = (props) => {
@@ -250,6 +282,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="PromptInput"
+        component={PromptInputEntry}
+        schema={promptInputPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          promptPrefix: "Build a launch",
+          endingWords: ["video", "teaser", "demo", "reel", "showcase", "trailer"],
+        }}
+        durationInFrames={157}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="WordPulse"
         component={WordPulseEntry}
         schema={wordPulsePropsSchema}
@@ -258,6 +305,21 @@ export const RemotionRoot: React.FC = () => {
           words: ["Build", "faster", "launch", "sharper", "today"],
         }}
         durationInFrames={135}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="WordSnap"
+        component={WordSnapEntry}
+        schema={wordSnapPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          beforeSentence: "Rough ideas take days to edit",
+          afterSentence: "Rough ideas become launch videos fast",
+        }}
+        durationInFrames={150}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -545,6 +607,19 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="IntegrationOrbit"
+        component={IntegrationOrbitEntry}
+        schema={integrationOrbitPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+        }}
+        durationInFrames={140}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="DecodeDrop"
         component={DecodeDropEntry}
         schema={decodeDropPropsSchema}
@@ -623,6 +698,29 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="DrumRoll"
+        component={DrumRollEntry}
+        schema={drumRollPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          leftText: "Built for",
+          rightText: "every team",
+          items: [
+            { tag: "Founders", title: "Demo-day pitches" },
+            { tag: "Design", title: "Motion systems" },
+            { tag: "Product", title: "Launch videos" },
+            { tag: "Engineering", title: "CLI walkthroughs" },
+            { tag: "Growth", title: "Social teasers" },
+          ],
+          selectedIndex: 2,
+        }}
+        durationInFrames={136}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="EchoWord"
         component={EchoWordEntry}
         schema={echoWordPropsSchema}
@@ -645,7 +743,7 @@ export const RemotionRoot: React.FC = () => {
           brand: defaultBrand,
           badgeCount: 3,
           title: "Launch video ready to ship",
-          body: "All 26 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+          body: "All 30 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
           timeLabel: "Now",
         }}
         durationInFrames={135}
