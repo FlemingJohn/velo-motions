@@ -1,0 +1,7 @@
+.word {
+  display: inline-block;
+  transform: translate(var(--word-x), var(--word-y));
+  opacity: var(--word-opacity);
+  filter: blur(var(--word-blur));
+  will-change: transform, opacity, filter;
+}
