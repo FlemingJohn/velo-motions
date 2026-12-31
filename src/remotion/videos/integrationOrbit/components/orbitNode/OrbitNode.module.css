@@ -1,0 +1,33 @@
+.node {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 112px;
+  height: 112px;
+  border-radius: 999px;
+  background-color: var(--node-bg);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow:
+    0 14px 32px rgba(15, 23, 42, 0.09),
+    0 3px 8px rgba(15, 23, 42, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--node-text);
+  opacity: var(--node-opacity);
+  transform: translate(calc(-50% + var(--node-x)), calc(-50% + var(--node-y)))
+    scale(var(--node-scale));
+}
+
+.icon {
+  width: 44px;
+  height: 44px;
+  color: #3f434a;
+}
+
+.monogram {
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #3f434a;
+}
