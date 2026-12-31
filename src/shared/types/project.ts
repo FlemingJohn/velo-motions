@@ -22,8 +22,19 @@ export const heroShowcaseDataSchema = z.object({
   screenshotUrl: z.string().optional(),
 });
 
+export const promptInputDataSchema = z.object({
+  promptPrefix: z.string(),
+  endingWords: z.array(z.string()).min(1),
+  selectedIndex: z.number().int().nonnegative().optional(),
+});
+
 export const wordPulseDataSchema = z.object({
   words: z.array(z.string()).min(1),
+});
+
+export const wordSnapDataSchema = z.object({
+  beforeSentence: z.string(),
+  afterSentence: z.string(),
 });
 
 export const wordWheelDataSchema = z.object({
@@ -103,6 +114,15 @@ export const featureWallDataSchema = z.object({
   features: z.array(z.string()).min(1),
 });
 
+export const integrationNodeSchema = z.object({
+  label: z.string(),
+  icon: z.string().optional(),
+});
+
+export const integrationOrbitDataSchema = z.object({
+  nodes: z.array(integrationNodeSchema).optional(),
+});
+
 export const decodeDropDataSchema = z.object({
   sentence: z.string(),
   focusWord: z.string(),
@@ -130,6 +150,18 @@ export const dialInDataSchema = z.object({
 export const avatarStatLineDataSchema = z.object({
   statLine: z.string(),
   avatarCount: z.number().int().positive().optional(),
+});
+
+export const drumCardItemSchema = z.object({
+  tag: z.string(),
+  title: z.string(),
+});
+
+export const drumRollDataSchema = z.object({
+  leftText: z.string(),
+  rightText: z.string(),
+  items: z.array(drumCardItemSchema).min(1),
+  selectedIndex: z.number().int().nonnegative().optional(),
 });
 
 export const echoWordDataSchema = z.object({
@@ -169,7 +201,15 @@ export const heroShowcasePropsSchema = heroShowcaseDataSchema.extend({
   brand: brandSchema,
 });
 
+export const promptInputPropsSchema = promptInputDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const wordPulsePropsSchema = wordPulseDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const wordSnapPropsSchema = wordSnapDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -223,6 +263,10 @@ export const featureWallPropsSchema = featureWallDataSchema.extend({
   brand: brandSchema,
 });
 
+export const integrationOrbitPropsSchema = integrationOrbitDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const decodeDropPropsSchema = decodeDropDataSchema.extend({
   brand: brandSchema,
 });
@@ -240,6 +284,10 @@ export const dialInPropsSchema = dialInDataSchema.extend({
 });
 
 export const avatarStatLinePropsSchema = avatarStatLineDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const drumRollPropsSchema = drumRollDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -270,7 +318,9 @@ export const callToActionPropsSchema = callToActionDataSchema.extend({
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
+export type PromptInputData = z.infer<typeof promptInputDataSchema>;
 export type WordPulseData = z.infer<typeof wordPulseDataSchema>;
+export type WordSnapData = z.infer<typeof wordSnapDataSchema>;
 export type WordWheelData = z.infer<typeof wordWheelDataSchema>;
 export type ButtonWordData = z.infer<typeof buttonWordDataSchema>;
 export type UiHover3DData = z.infer<typeof uiHover3DDataSchema>;
@@ -287,11 +337,13 @@ export type VerticalLabelPopInData = z.infer<
 export type AiChatReplyData = z.infer<typeof aiChatReplyDataSchema>;
 export type ChatConversationData = z.infer<typeof chatConversationDataSchema>;
 export type FeatureWallData = z.infer<typeof featureWallDataSchema>;
+export type IntegrationOrbitData = z.infer<typeof integrationOrbitDataSchema>;
 export type DecodeDropData = z.infer<typeof decodeDropDataSchema>;
 export type LetterSnapData = z.infer<typeof letterSnapDataSchema>;
 export type StatRollData = z.infer<typeof statRollDataSchema>;
 export type DialInData = z.infer<typeof dialInDataSchema>;
 export type AvatarStatLineData = z.infer<typeof avatarStatLineDataSchema>;
+export type DrumRollData = z.infer<typeof drumRollDataSchema>;
 export type EchoWordData = z.infer<typeof echoWordDataSchema>;
 export type NotificationPopData = z.infer<typeof notificationPopDataSchema>;
 export type DockLiftData = z.infer<typeof dockLiftDataSchema>;
