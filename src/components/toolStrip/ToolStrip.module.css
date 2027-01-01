@@ -9,9 +9,12 @@
 }
 
 .item {
-  padding: 26px 16px;
-  text-align: center;
-  font-size: 15px;
+  padding: 24px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
   font-weight: 400;
   letter-spacing: -0.01em;
   color: var(--color-text-muted);
@@ -20,6 +23,13 @@
 
 .item:last-child {
   border-right: none;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: block;
 }
 
 @media (max-width: 720px) {
