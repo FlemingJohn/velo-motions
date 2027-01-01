@@ -1,7 +1,7 @@
 {
   "name": "velo-motions",
   "version": "0.1.0",
-  "description": "Fast, modular hackathon demo video studio built with Next.js and Remotion.",
+  "description": "Modular 1080p product demo motion scenes for hackathons, built with Next.js and Remotion.",
   "license": "MIT",
   "keywords": [
     "remotion",
