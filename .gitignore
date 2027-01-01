@@ -5,3 +5,4 @@ out
 .DS_Store
 .env*.local
 video-reference/**/*.mp4
+public/previews/*.gif
