@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 import type { AnnouncementBarProps } from "./AnnouncementBar.interface";
 import styles from "./AnnouncementBar.module.css";
@@ -9,10 +10,11 @@ export const AnnouncementBar: React.FC<AnnouncementBarProps> = ({
 }) => {
   return (
     <div className={styles.bar}>
+      <span className={styles.dot} aria-hidden="true" />
       <span>{text}</span>
-      <a href={href} className={styles.link}>
-        {linkLabel}
-      </a>
+      <Link href={href} className={styles.link}>
+        {linkLabel} &rarr;
+      </Link>
     </div>
   );
 };
