@@ -1,12 +1,18 @@
 .bar {
   padding: 16px 24px;
   display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.topRow {
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  border-bottom: 1px solid var(--color-border);
-  background-color: var(--color-surface);
+  gap: 12px;
 }
 
 .roleList {
@@ -54,6 +60,28 @@
   opacity: 0.72;
 }
 
+.controlsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.select {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.select:focus {
+  border-color: var(--color-green-mid);
+}
+
 .searchWrap {
   width: 280px;
   max-width: 100%;
@@ -82,5 +110,13 @@
 
   .searchWrap {
     width: 100%;
+  }
+
+  .controlsRow {
+    width: 100%;
+  }
+
+  .select {
+    flex: 1;
   }
 }
