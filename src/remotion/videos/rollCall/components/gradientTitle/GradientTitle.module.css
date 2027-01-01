@@ -1,0 +1,27 @@
+.title {
+  margin: 0;
+  padding: 0.08em 0.12em;
+  font-size: 74px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  text-align: center;
+  white-space: nowrap;
+  max-width: 1560px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background-image: linear-gradient(
+    90deg,
+    var(--muted-color) 0%,
+    var(--muted-color) 28%,
+    var(--primary-color) 44%,
+    var(--ink-color) 52%,
+    var(--muted-color) 68%,
+    var(--muted-color) 100%
+  );
+  background-size: 240% 100%;
+  background-position: var(--gradient-pos) 0%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
