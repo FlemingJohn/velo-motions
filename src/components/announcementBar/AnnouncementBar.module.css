@@ -1,3 +1,13 @@
+@keyframes statusPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .bar {
   width: 100%;
   background: linear-gradient(
@@ -7,20 +17,41 @@
     var(--color-announcement-deep)
   );
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 9px 16px;
-  text-align: center;
+  padding: 8px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   font-size: 12px;
   color: #e5e7eb;
 }
 
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--color-green-bright);
+  animation: statusPulse 2.2s ease-in-out infinite;
+}
+
 .link {
-  margin-left: 8px;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 11px;
   color: var(--color-green-bright);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background-color: rgba(24, 24, 24, 0.45);
+  border: 1px solid rgba(157, 205, 143, 0.42);
 }
 
 .link:hover {
   color: #ffffff;
+  border-color: var(--color-green-bright);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot {
+    animation: none;
+  }
 }
