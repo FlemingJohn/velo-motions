@@ -1,0 +1,50 @@
+.pill {
+  position: absolute;
+  left: var(--pill-x);
+  top: var(--pill-y);
+  z-index: var(--pill-z);
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  height: 112px;
+  padding: 0 38px 0 18px;
+  background-color: var(--card-color);
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  box-shadow: 0 20px 44px -16px rgba(15, 23, 42, 0.16),
+    0 5px 14px -4px rgba(15, 23, 42, 0.08);
+  transform: translate(-50%, -50%) scale(var(--pill-scale));
+  transform-origin: center center;
+  opacity: var(--pill-opacity);
+  filter: var(--pill-blur);
+  will-change: transform, opacity;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 78px;
+  height: 78px;
+  border-radius: 999px;
+  background-color: var(--avatar-bg);
+  overflow: hidden;
+}
+
+.silhouette {
+  width: 78px;
+  height: 78px;
+  display: block;
+}
+
+.silhouetteBody {
+  fill: var(--avatar-ink);
+}
+
+.name {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--name-color);
+  white-space: nowrap;
+}
