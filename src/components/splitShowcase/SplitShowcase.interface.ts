@@ -10,6 +10,6 @@ export interface SplitShowcaseProps {
   buttonLabel: string;
   buttonHref: string;
   points: ShowcasePoint[];
-  previewLabel: string;
+  visualKind: "timeline" | "code";
   flipped: boolean;
 }
