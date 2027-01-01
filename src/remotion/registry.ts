@@ -72,6 +72,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/opener/word-wheel.mp4",
   },
   {
+    id: "platform-roll",
+    name: "Platform Roll",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 89,
+    summary:
+      "Fixed headline beside a vertical rolling column of expanding icon-badge platform pills.",
+    referenceVideo: "video-reference/opener/platform-roll.mp4",
+  },
+  {
     id: "button-word",
     name: "Button Word",
     category: "Opener",
@@ -90,6 +100,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.",
     referenceVideo: "video-reference/problem/3d-ui-hover.mp4",
+  },
+  {
+    id: "chat-bubble",
+    name: "Chat Bubble",
+    category: "Problem",
+    usesProductUi: false,
+    defaultDurationInFrames: 115,
+    summary:
+      "Typing indicator expands into a message bubble beside a vector avatar with timestamp and Seen label.",
+    referenceVideo: "video-reference/problem/chat-bubble.mp4",
   },
   {
     id: "close-the-tabs",
@@ -240,6 +260,26 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Overlapping vector avatars sit above a social-proof line that pulls back to reveal the full claim.",
     referenceVideo: "video-reference/feature/avatar-stat-line.mp4",
+  },
+  {
+    id: "leads-fly-by",
+    name: "Leads Fly By",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Multi-plane shallow-DOF cloud of avatar name pills flies past a centered headline with whip-blur exit.",
+    referenceVideo: "video-reference/feature/leads-fly-by.mp4",
+  },
+  {
+    id: "roll-call",
+    name: "Roll Call",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 149,
+    summary:
+      "Horizontal spotlight avatar carousel between a headline and gradient title collapsing into a card deck.",
+    referenceVideo: "video-reference/feature/roll-call.mp4",
   },
   {
     id: "drum-roll",
