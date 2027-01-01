@@ -8,8 +8,14 @@ export const TemplateModal: React.FC<TemplateModalProps> = ({
   template,
   compositionId,
   renderCommand,
-  copied,
-  onCopy,
+  sourceUrl,
+  hasPrev,
+  hasNext,
+  copiedField,
+  onCopyCommand,
+  onCopyId,
+  onPrev,
+  onNext,
   onClose,
 }) => {
   const seconds = (template.defaultDurationInFrames / 30).toFixed(1);
@@ -30,13 +36,33 @@ export const TemplateModal: React.FC<TemplateModalProps> = ({
             <h2 className={styles.title}>{template.name}</h2>
             <span className={styles.metaChip}>{compositionId}</span>
           </div>
-          <button
-            type="button"
-            className={styles.closeButton}
-            onClick={onClose}
-          >
-            Close
-          </button>
+          <div className={styles.headerActions}>
+            <button
+              type="button"
+              className={styles.navButton}
+              disabled={!hasPrev}
+              onClick={onPrev}
+              aria-label="Previous template"
+            >
+              &larr;
+            </button>
+            <button
+              type="button"
+              className={styles.navButton}
+              disabled={!hasNext}
+              onClick={onNext}
+              aria-label="Next template"
+            >
+              &rarr;
+            </button>
+            <button
+              type="button"
+              className={styles.closeButton}
+              onClick={onClose}
+            >
+              Esc · Close
+            </button>
+          </div>
         </div>
 
         <div className={styles.previewWrap}>
@@ -70,14 +96,33 @@ export const TemplateModal: React.FC<TemplateModalProps> = ({
           </div>
 
           <div className={styles.bottomRow}>
-            <span className={styles.refPath}>{template.referenceVideo}</span>
-            <button
-              type="button"
-              className={styles.copyButton}
-              onClick={onCopy}
-            >
-              {copied ? "Copied" : "Copy command"}
-            </button>
+            <div className={styles.refGroup}>
+              <span className={styles.refPath}>{template.referenceVideo}</span>
+              <a
+                href={sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+                className={styles.sourceLink}
+              >
+                Reference on wevi.ai &rarr;
+              </a>
+            </div>
+            <div className={styles.buttonGroup}>
+              <button
+                type="button"
+                className={styles.copyIdButton}
+                onClick={onCopyId}
+              >
+                {copiedField === "id" ? "ID copied" : "Copy ID"}
+              </button>
+              <button
+                type="button"
+                className={styles.copyButton}
+                onClick={onCopyCommand}
+              >
+                {copiedField === "command" ? "Copied" : "Copy command"}
+              </button>
+            </div>
           </div>
         </div>
       </div>
