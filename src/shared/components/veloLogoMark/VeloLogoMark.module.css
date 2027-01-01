@@ -1,0 +1,34 @@
+@keyframes logoPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.mark {
+  display: block;
+  flex-shrink: 0;
+}
+
+.small {
+  width: 26px;
+  height: 26px;
+}
+
+.medium {
+  width: 34px;
+  height: 34px;
+}
+
+.dot {
+  animation: logoPulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot {
+    animation: none;
+  }
+}
