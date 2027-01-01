@@ -43,6 +43,17 @@ export const wordWheelDataSchema = z.object({
   selectedIndex: z.number().int().nonnegative().optional(),
 });
 
+export const platformItemSchema = z.object({
+  name: z.string(),
+  icon: z.string().optional(),
+});
+
+export const platformRollDataSchema = z.object({
+  headline: z.string(),
+  platforms: z.array(platformItemSchema).min(1),
+  selectedIndex: z.number().int().nonnegative().optional(),
+});
+
 export const buttonWordDataSchema = z.object({
   beforeWord: z.string(),
   buttonWord: z.string(),
@@ -51,6 +62,13 @@ export const buttonWordDataSchema = z.object({
 
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
+});
+
+export const chatBubbleDataSchema = z.object({
+  senderName: z.string(),
+  timeLabel: z.string(),
+  message: z.string(),
+  statusLabel: z.string().optional(),
 });
 
 export const closeTheTabsDataSchema = z.object({
@@ -152,6 +170,17 @@ export const avatarStatLineDataSchema = z.object({
   avatarCount: z.number().int().positive().optional(),
 });
 
+export const leadsFlyByDataSchema = z.object({
+  headline: z.string(),
+  names: z.array(z.string()).min(1),
+});
+
+export const rollCallDataSchema = z.object({
+  topHeadline: z.string(),
+  bottomTitle: z.string(),
+  memberCount: z.number().int().positive().optional(),
+});
+
 export const drumCardItemSchema = z.object({
   tag: z.string(),
   title: z.string(),
@@ -217,11 +246,19 @@ export const wordWheelPropsSchema = wordWheelDataSchema.extend({
   brand: brandSchema,
 });
 
+export const platformRollPropsSchema = platformRollDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const buttonWordPropsSchema = buttonWordDataSchema.extend({
   brand: brandSchema,
 });
 
 export const uiHover3DPropsSchema = uiHover3DDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const chatBubblePropsSchema = chatBubbleDataSchema.extend({
   brand: brandSchema,
 });
 
@@ -287,6 +324,14 @@ export const avatarStatLinePropsSchema = avatarStatLineDataSchema.extend({
   brand: brandSchema,
 });
 
+export const leadsFlyByPropsSchema = leadsFlyByDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const rollCallPropsSchema = rollCallDataSchema.extend({
+  brand: brandSchema,
+});
+
 export const drumRollPropsSchema = drumRollDataSchema.extend({
   brand: brandSchema,
 });
@@ -322,8 +367,10 @@ export type PromptInputData = z.infer<typeof promptInputDataSchema>;
 export type WordPulseData = z.infer<typeof wordPulseDataSchema>;
 export type WordSnapData = z.infer<typeof wordSnapDataSchema>;
 export type WordWheelData = z.infer<typeof wordWheelDataSchema>;
+export type PlatformRollData = z.infer<typeof platformRollDataSchema>;
 export type ButtonWordData = z.infer<typeof buttonWordDataSchema>;
 export type UiHover3DData = z.infer<typeof uiHover3DDataSchema>;
+export type ChatBubbleData = z.infer<typeof chatBubbleDataSchema>;
 export type CloseTheTabsData = z.infer<typeof closeTheTabsDataSchema>;
 export type WordToSentenceTypingData = z.infer<
   typeof wordToSentenceTypingDataSchema
@@ -343,6 +390,8 @@ export type LetterSnapData = z.infer<typeof letterSnapDataSchema>;
 export type StatRollData = z.infer<typeof statRollDataSchema>;
 export type DialInData = z.infer<typeof dialInDataSchema>;
 export type AvatarStatLineData = z.infer<typeof avatarStatLineDataSchema>;
+export type LeadsFlyByData = z.infer<typeof leadsFlyByDataSchema>;
+export type RollCallData = z.infer<typeof rollCallDataSchema>;
 export type DrumRollData = z.infer<typeof drumRollDataSchema>;
 export type EchoWordData = z.infer<typeof echoWordDataSchema>;
 export type NotificationPopData = z.infer<typeof notificationPopDataSchema>;
