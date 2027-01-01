@@ -2,20 +2,20 @@ export const landingContent = {
   announcement: {
     text: "Introducing Velo Motions: Turn hackathon apps into launch videos.",
     linkLabel: "Learn more",
-    href: "#templates",
+    href: "/templates",
   },
   navbar: {
     brandName: "Velo Motions",
     links: [
-      { label: "Features", href: "#features" },
-      { label: "Workflow", href: "#workflow" },
-      { label: "Speed", href: "#speed" },
-      { label: "Templates", href: "#templates" },
+      { label: "Features", href: "/#features" },
+      { label: "Workflow", href: "/#workflow" },
+      { label: "Speed", href: "/#speed" },
+      { label: "Templates", href: "/templates" },
     ],
     secondaryAction: "CLI Docs",
-    secondaryHref: "#workflow",
+    secondaryHref: "/#workflow",
     primaryAction: "Get started",
-    primaryHref: "#templates",
+    primaryHref: "/templates",
   },
   hero: {
     eyebrow: "REMOTION MOTION ENGINE",
@@ -24,9 +24,9 @@ export const landingContent = {
     subtitle:
       "Turn any hackathon project into clean, modular product motion videos without touching a timeline.",
     primaryLabel: "Explore templates",
-    primaryHref: "#templates",
+    primaryHref: "/templates",
     secondaryLabel: "How it works",
-    secondaryHref: "#workflow",
+    secondaryHref: "/#workflow",
     promptPlaceholder: "Drop your project link or pick a scene template...",
     promptChips: [
       "30 Openers",
@@ -69,7 +69,7 @@ export const landingContent = {
       description:
         "Combine short 2 to 7 second scenes into a tight pitch reel instead of recording messy screen captures.",
       buttonLabel: "See scene list",
-      buttonHref: "#templates",
+      buttonHref: "/templates",
       points: [
         {
           title: "Opening hooks",
@@ -119,7 +119,7 @@ export const landingContent = {
     description:
       "Replace hours of keyframing in video editors with reusable Remotion scenes driven by one JSON project.",
     buttonLabel: "View templates",
-    buttonHref: "#templates",
+    buttonHref: "/templates",
     statValue: "10x",
     statLabel: "Faster than manual editing",
     points: [
