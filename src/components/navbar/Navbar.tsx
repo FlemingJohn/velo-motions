@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 import type { NavbarProps } from "./Navbar.interface";
 import styles from "./Navbar.module.css";
@@ -13,26 +14,26 @@ export const Navbar: React.FC<NavbarProps> = ({
   return (
     <header className={styles.nav}>
       <div className={styles.inner}>
-        <a href="#" className={styles.brand}>
+        <Link href="/" className={styles.brand}>
           <span className={styles.brandMark}>V</span>
           <span>{brandName}</span>
-        </a>
+        </Link>
 
         <nav className={styles.links}>
           {links.map((item) => (
-            <a key={item.label} href={item.href} className={styles.link}>
+            <Link key={item.label} href={item.href} className={styles.link}>
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
         <div className={styles.actions}>
-          <a href={secondaryHref} className={styles.secondaryButton}>
+          <Link href={secondaryHref} className={styles.secondaryButton}>
             {secondaryAction}
-          </a>
-          <a href={primaryHref} className={styles.primaryButton}>
+          </Link>
+          <Link href={primaryHref} className={styles.primaryButton}>
             {primaryAction}
-          </a>
+          </Link>
         </div>
       </div>
     </header>
