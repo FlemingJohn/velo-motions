@@ -16,8 +16,18 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://velo-motions.vercel.app"),
   title: "Velo Motions",
-  description: "Fast, modular hackathon demo videos built with Remotion.",
+  description:
+    "Modular 1080p product demo motion scenes for hackathons, built with Next.js and Remotion.",
+  openGraph: {
+    title: "Velo Motions",
+    description:
+      "34 standalone 1080p 30fps Remotion motion scenes ready for hackathon demo day.",
+    url: "https://velo-motions.vercel.app",
+    siteName: "Velo Motions",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
