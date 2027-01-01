@@ -1,0 +1,76 @@
+name: Contributor Card Email
+
+on:
+  pull_request:
+    types: [closed]
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: Recipient email for test card (blank sends to SMTP_USER)
+        required: false
+        type: string
+      test_name:
+        description: Sample contributor name
+        required: false
+        default: Fleming John
+        type: string
+      test_handle:
+        description: Sample GitHub handle
+        required: false
+        default: FlemingJohn
+        type: string
+      test_scene:
+        description: Sample scene name
+        required: false
+        default: LogoUnfold
+        type: string
+      test_role:
+        description: Sample role badge
+        required: false
+        default: OPENER
+        type: string
+      test_pr_number:
+        description: Sample PR number
+        required: false
+        default: "1"
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  send-card:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install mailer and SVG renderer
+        run: npm install --no-save nodemailer @resvg/resvg-js
+
+      - name: Generate card, comment PR, and send email
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          TEST_EMAIL: ${{ inputs.test_email }}
+          TEST_NAME: ${{ inputs.test_name }}
+          TEST_HANDLE: ${{ inputs.test_handle }}
+          TEST_SCENE: ${{ inputs.test_scene }}
+          TEST_ROLE: ${{ inputs.test_role }}
+          TEST_PR_NUMBER: ${{ inputs.test_pr_number }}
+        run: node scripts/send-contributor-card.mjs
+
+      - name: Upload card artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: contributor-card-${{ github.run_id }}
+          path: out-card/
+          retention-days: 30
