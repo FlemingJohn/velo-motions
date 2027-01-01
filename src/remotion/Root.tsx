@@ -14,6 +14,7 @@ import {
   avatarStatLinePropsSchema,
   buttonWordPropsSchema,
   callToActionPropsSchema,
+  chatBubblePropsSchema,
   chatConversationPropsSchema,
   closeTheTabsPropsSchema,
   decodeDropPropsSchema,
@@ -25,11 +26,14 @@ import {
   fullStopPropsSchema,
   heroShowcasePropsSchema,
   integrationOrbitPropsSchema,
+  leadsFlyByPropsSchema,
   letterSnapPropsSchema,
   logoTogglePropsSchema,
   logoUnfoldPropsSchema,
   notificationPopPropsSchema,
+  platformRollPropsSchema,
   promptInputPropsSchema,
+  rollCallPropsSchema,
   singleCommandLinePropsSchema,
   statRollPropsSchema,
   uiHover3DPropsSchema,
@@ -45,6 +49,7 @@ import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
 import { AvatarStatLine } from "./videos/avatarStatLine/AvatarStatLine";
 import { ButtonWord } from "./videos/buttonWord/ButtonWord";
 import { CallToAction } from "./videos/callToAction/CallToAction";
+import { ChatBubble } from "./videos/chatBubble/ChatBubble";
 import { ChatConversation } from "./videos/chatConversation/ChatConversation";
 import { CloseTheTabs } from "./videos/closeTheTabs/CloseTheTabs";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
@@ -56,11 +61,14 @@ import { FeatureWall } from "./videos/featureWall/FeatureWall";
 import { FullStop } from "./videos/fullStop/FullStop";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
 import { IntegrationOrbit } from "./videos/integrationOrbit/IntegrationOrbit";
+import { LeadsFlyBy } from "./videos/leadsFlyBy/LeadsFlyBy";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
+import { PlatformRoll } from "./videos/platformRoll/PlatformRoll";
 import { PromptInput } from "./videos/promptInput/PromptInput";
+import { RollCall } from "./videos/rollCall/RollCall";
 import { SingleCommandLine } from "./videos/singleCommandLine/SingleCommandLine";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
@@ -76,8 +84,10 @@ type PromptInputCompositionProps = z.infer<typeof promptInputPropsSchema>;
 type WordPulseCompositionProps = z.infer<typeof wordPulsePropsSchema>;
 type WordSnapCompositionProps = z.infer<typeof wordSnapPropsSchema>;
 type WordWheelCompositionProps = z.infer<typeof wordWheelPropsSchema>;
+type PlatformRollCompositionProps = z.infer<typeof platformRollPropsSchema>;
 type ButtonWordCompositionProps = z.infer<typeof buttonWordPropsSchema>;
 type UiHover3DCompositionProps = z.infer<typeof uiHover3DPropsSchema>;
+type ChatBubbleCompositionProps = z.infer<typeof chatBubblePropsSchema>;
 type CloseTheTabsCompositionProps = z.infer<typeof closeTheTabsPropsSchema>;
 type WordToSentenceTypingCompositionProps = z.infer<
   typeof wordToSentenceTypingPropsSchema
@@ -105,6 +115,8 @@ type DialInCompositionProps = z.infer<typeof dialInPropsSchema>;
 type AvatarStatLineCompositionProps = z.infer<
   typeof avatarStatLinePropsSchema
 >;
+type LeadsFlyByCompositionProps = z.infer<typeof leadsFlyByPropsSchema>;
+type RollCallCompositionProps = z.infer<typeof rollCallPropsSchema>;
 type DrumRollCompositionProps = z.infer<typeof drumRollPropsSchema>;
 type EchoWordCompositionProps = z.infer<typeof echoWordPropsSchema>;
 type NotificationPopCompositionProps = z.infer<
@@ -139,12 +151,20 @@ const WordWheelEntry: React.FC<WordWheelCompositionProps> = (props) => {
   return <WordWheel {...props} />;
 };
 
+const PlatformRollEntry: React.FC<PlatformRollCompositionProps> = (props) => {
+  return <PlatformRoll {...props} />;
+};
+
 const ButtonWordEntry: React.FC<ButtonWordCompositionProps> = (props) => {
   return <ButtonWord {...props} />;
 };
 
 const UiHover3DEntry: React.FC<UiHover3DCompositionProps> = (props) => {
   return <UiHover3D {...props} />;
+};
+
+const ChatBubbleEntry: React.FC<ChatBubbleCompositionProps> = (props) => {
+  return <ChatBubble {...props} />;
 };
 
 const CloseTheTabsEntry: React.FC<CloseTheTabsCompositionProps> = (props) => {
@@ -217,6 +237,14 @@ const AvatarStatLineEntry: React.FC<AvatarStatLineCompositionProps> = (
   props,
 ) => {
   return <AvatarStatLine {...props} />;
+};
+
+const LeadsFlyByEntry: React.FC<LeadsFlyByCompositionProps> = (props) => {
+  return <LeadsFlyBy {...props} />;
+};
+
+const RollCallEntry: React.FC<RollCallCompositionProps> = (props) => {
+  return <RollCall {...props} />;
 };
 
 const DrumRollEntry: React.FC<DrumRollCompositionProps> = (props) => {
@@ -352,6 +380,27 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="PlatformRoll"
+        component={PlatformRollEntry}
+        schema={platformRollPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          headline: "Ships smoothly to",
+          platforms: [
+            { name: "Web", icon: "globe" },
+            { name: "macOS", icon: "laptop" },
+            { name: "GitHub", icon: "git" },
+            { name: "Slack", icon: "chat" },
+            { name: "Linear", icon: "layers" },
+          ],
+        }}
+        durationInFrames={89}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="ButtonWord"
         component={ButtonWordEntry}
         schema={buttonWordPropsSchema}
@@ -376,6 +425,24 @@ export const RemotionRoot: React.FC = () => {
           windowLabel: "Velo Motions Workspace",
         }}
         durationInFrames={180}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="ChatBubble"
+        component={ChatBubbleEntry}
+        schema={chatBubblePropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          senderName: "Maya Patel",
+          timeLabel: "6:42 PM",
+          message:
+            "Why does it still take days to turn a product update into a demo video?",
+          statusLabel: "Seen",
+        }}
+        durationInFrames={115}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -698,6 +765,48 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="LeadsFlyBy"
+        component={LeadsFlyByEntry}
+        schema={leadsFlyByPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          headline: "Trusted by teams everywhere",
+          names: [
+            "Maya Lin",
+            "Alex Rivera",
+            "Priya Nair",
+            "Jordan Kim",
+            "Samira Patel",
+            "Liam Brooks",
+            "Noah Chen",
+            "Elena Ortiz",
+            "Devon Park",
+            "Chloe Reed",
+          ],
+        }}
+        durationInFrames={105}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="RollCall"
+        component={RollCallEntry}
+        schema={rollCallPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          topHeadline: "Built by teams who ship",
+          bottomTitle: "Design Product Engineering",
+          memberCount: 8,
+        }}
+        durationInFrames={149}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="DrumRoll"
         component={DrumRollEntry}
         schema={drumRollPropsSchema}
@@ -743,7 +852,7 @@ export const RemotionRoot: React.FC = () => {
           brand: defaultBrand,
           badgeCount: 3,
           title: "Launch video ready to ship",
-          body: "All 30 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
+          body: "All 34 scenes rendered at 1080p.\nBrand colors and pacing verified.\nReady to share with your team.",
           timeLabel: "Now",
         }}
         durationInFrames={135}
