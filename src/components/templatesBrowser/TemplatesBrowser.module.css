@@ -1,0 +1,69 @@
+.section {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  border-left: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+}
+
+.statusBar {
+  padding: 10px 24px;
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-background);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.accent {
+  color: var(--color-green-bright);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid > button:nth-child(3n) {
+  border-right: none;
+}
+
+.empty {
+  padding: 64px 24px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid > button:nth-child(3n) {
+    border-right: 1px solid var(--color-border);
+  }
+
+  .grid > button:nth-child(2n) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid > button:nth-child(n) {
+    border-right: none;
+  }
+
+  .statusBar {
+    padding: 10px 16px;
+  }
+}
