@@ -4,9 +4,17 @@
 
 Modular 1080p product demo motion scenes for hackathons, built with **Next.js** and **Remotion**.
 
-[Live Site](https://velo-motions.vercel.app) · [Templates Gallery](https://velo-motions.vercel.app/templates) · [Contributing](./CONTRIBUTING.md) · [MIT License](./LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-velo--motions.vercel.app-56a065?style=flat-square&logo=vercel&logoColor=white&labelColor=181818)](https://velo-motions.vercel.app)
+[![Templates](https://img.shields.io/badge/Templates-34_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
+[![Resolution](https://img.shields.io/badge/Output-1080p_30fps-56a065?style=flat-square&labelColor=181818)](#commands--local-setup)
+[![Next.js](https://img.shields.io/badge/Next.js-16-f5f5f5?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=181818)](https://nextjs.org)
+[![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=61dafb&labelColor=181818)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=3178c6&labelColor=181818)](https://www.typescriptlang.org)
+[![Remotion](https://img.shields.io/badge/Remotion-4-56a065?style=flat-square&labelColor=181818)](https://www.remotion.dev)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-9dcd8f?style=flat-square&labelColor=181818)](./CONTRIBUTING.md)
+[![License](https://img.shields.io/badge/License-MIT-9ca3af?style=flat-square&labelColor=181818)](./LICENSE)
 
-`remotion` · `nextjs` · `react` · `typescript` · `motion-graphics` · `product-demo` · `hackathon` · `MIT`
+[Live Site](https://velo-motions.vercel.app) · [Templates Gallery](https://velo-motions.vercel.app/templates) · [Contributing](./CONTRIBUTING.md) · [MIT License](./LICENSE)
 
 ---
 
@@ -24,7 +32,7 @@ Modular 1080p product demo motion scenes for hackathons, built with **Next.js** 
 
 ## Motion Previews
 
-Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions):
+Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions, each with its own render command):
 
 [Openers (8)](#openers-8) · [Problem Beats (2)](#problem-beats-2) · [Transitions (6)](#transitions-6) · [Feature Scenes (17)](#feature-scenes-17) · [Endings (1)](#endings-1)
 
@@ -45,6 +53,10 @@ Brand mark settles dead-center, glides aside, and unfolds the product wordmark l
 - **Folder:** `src/remotion/videos/logoUnfold/`
 - **Sub-components:** `LogoTile`, `UnfoldWordmark`
 
+```bash
+npm run render -- LogoUnfold out/logo-unfold.mp4
+```
+
 ---
 
 #### 2. Hero Showcase
@@ -57,6 +69,10 @@ Logo in the center, two headlines that switch smoothly, and a rising product win
 - **Duration:** `135 frames` (`4.5s`)
 - **Folder:** `src/remotion/videos/heroShowcase/`
 - **Sub-components:** `BrandHeader`, `HeadlineSwitch`, `ProductWindow`, `DashboardGrid`
+
+```bash
+npm run render -- HeroShowcase out/hero-showcase.mp4
+```
 
 ---
 
@@ -71,6 +87,10 @@ Rapid editorial single-word cuts punch in with a left-to-right gradient ink swee
 - **Folder:** `src/remotion/videos/wordPulse/`
 - **Sub-components:** `WordStage`, `PulseWord`
 
+```bash
+npm run render -- WordPulse out/word-pulse.mp4
+```
+
 ---
 
 #### 4. Word Snap
@@ -83,6 +103,10 @@ Opening sentence types in cleanly, shatters into scattered hopping words with ve
 - **Duration:** `150 frames` (`5.0s`)
 - **Folder:** `src/remotion/videos/wordSnap/`
 - **Sub-components:** `TypingSentence`, `SnapWordItem`
+
+```bash
+npm run render -- WordSnap out/word-snap.mp4
+```
 
 ---
 
@@ -97,6 +121,10 @@ Fixed prefix stays locked while a vertical picker wheel spins through words and 
 - **Folder:** `src/remotion/videos/wordWheel/`
 - **Sub-components:** `FixedLabel`, `WheelColumn`
 
+```bash
+npm run render -- WordWheel out/word-wheel.mp4
+```
+
 ---
 
 #### 6. Platform Roll
@@ -109,6 +137,10 @@ Fixed left headline holds steady while an accordion-expanding column of monochro
 - **Duration:** `89 frames` (`3.0s`)
 - **Folder:** `src/remotion/videos/platformRoll/`
 - **Sub-components:** `PlatformColumn`, `PlatformPill`
+
+```bash
+npm run render -- PlatformRoll out/platform-roll.mp4
+```
 
 ---
 
@@ -123,6 +155,10 @@ Wide sentence introduces an inline pill button, the camera punches in tightly, a
 - **Folder:** `src/remotion/videos/buttonWord/`
 - **Sub-components:** `SentenceLine`, `ButtonCursor`
 
+```bash
+npm run render -- ButtonWord out/button-word.mp4
+```
+
 ---
 
 #### 8. Prompt Input
@@ -136,13 +172,17 @@ Sparkle mark expands into a pill prompt box with macro typing pan, an inline spi
 - **Folder:** `src/remotion/videos/promptInput/`
 - **Sub-components:** `SparkleMark`, `PromptBar`, `SendCursor`
 
+```bash
+npm run render -- PromptInput out/prompt-input.mp4
+```
+
 ---
 
 ### Problem Beats (2)
 
 Frame the pain point clearly before introducing your solution.
 
-#### 9. 3D UI Hover
+#### 1. 3D UI Hover
 
 Dashboard tilts into 3D perspective while each card lifts off in sequence and settles back.
 
@@ -153,9 +193,13 @@ Dashboard tilts into 3D perspective while each card lifts off in sequence and se
 - **Folder:** `src/remotion/videos/uiHover3D/`
 - **Sub-components:** `SideNav`, `FloatingCard`, `DashboardBoard`
 
+```bash
+npm run render -- UiHover3D out/3d-ui-hover.mp4
+```
+
 ---
 
-#### 10. Chat Bubble
+#### 2. Chat Bubble
 
 Compact typing-dots card blooms open beside a vector avatar to type out a full question and reveal a crisp `Seen` status.
 
@@ -166,13 +210,17 @@ Compact typing-dots card blooms open beside a vector avatar to type out a full q
 - **Folder:** `src/remotion/videos/chatBubble/`
 - **Sub-components:** `MessageAvatar`, `TypingDots`
 
+```bash
+npm run render -- ChatBubble out/chat-bubble.mp4
+```
+
 ---
 
 ### Transitions (6)
 
 Bridge story beats smoothly with kinetic text snaps, dials, docks, and toggles.
 
-#### 11. Word to Sentence Typing
+#### 1. Word to Sentence Typing
 
 Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and expands into a typed sentence with follow-camera pan.
 
@@ -183,9 +231,13 @@ Single lead word rises with bouncing ellipsis dots, sweeps into a caret, and exp
 - **Folder:** `src/remotion/videos/wordToSentenceTyping/`
 - **Sub-components:** `LeadWord`, `HighlightSweep`, `TypingSentence`
 
+```bash
+npm run render -- WordToSentenceTyping out/word-to-sentence-typing.mp4
+```
+
 ---
 
-#### 12. Letter Snap
+#### 2. Letter Snap
 
 Deterministic scattered letters tumble into baseline kerning as the final keystone letter drops straight down with vertical motion blur.
 
@@ -196,9 +248,13 @@ Deterministic scattered letters tumble into baseline kerning as the final keysto
 - **Folder:** `src/remotion/videos/letterSnap/`
 - **Sub-components:** `SnapWord`, `SnapLetter`
 
+```bash
+npm run render -- LetterSnap out/letter-snap.mp4
+```
+
 ---
 
-#### 13. Dial In
+#### 3. Dial In
 
 Curved arc dial and pivoting needle sweep cleanly onto the target stat before morphing inline into the surrounding caption.
 
@@ -209,9 +265,13 @@ Curved arc dial and pivoting needle sweep cleanly onto the target stat before mo
 - **Folder:** `src/remotion/videos/dialIn/`
 - **Sub-components:** `DialWheel`, `DialCaption`
 
+```bash
+npm run render -- DialIn out/dial-in.mp4
+```
+
 ---
 
-#### 14. Dock Lift
+#### 4. Dock Lift
 
 Frosted 5-icon app dock collapses smoothly as the center brand tile lifts upward with a soft glow and optional caption.
 
@@ -222,9 +282,13 @@ Frosted 5-icon app dock collapses smoothly as the center brand tile lifts upward
 - **Folder:** `src/remotion/videos/dockLift/`
 - **Sub-components:** `DockShelf`, `DockTile`
 
+```bash
+npm run render -- DockLift out/dock-lift.mp4
+```
+
 ---
 
-#### 15. Logo Toggle
+#### 5. Logo Toggle
 
 Floating pill card with logo tile and label clicks a toggle switch ON, holds, then folds cleanly into the logo.
 
@@ -235,9 +299,13 @@ Floating pill card with logo tile and label clicks a toggle switch ON, holds, th
 - **Folder:** `src/remotion/videos/logoToggle/`
 - **Sub-components:** `ToggleCard`, `ToggleSwitch`
 
+```bash
+npm run render -- LogoToggle out/logo-toggle.mp4
+```
+
 ---
 
-#### 16. Full Stop
+#### 6. Full Stop
 
 Pill-bar dot launches upward, collapses into a period anchor, and reveals the statement right-to-left from blur to sharp.
 
@@ -248,13 +316,17 @@ Pill-bar dot launches upward, collapses into a period anchor, and reveals the st
 - **Folder:** `src/remotion/videos/fullStop/`
 - **Sub-components:** `InputBar`, `MorphDot`, `RevealText`
 
+```bash
+npm run render -- FullStop out/full-stop.mp4
+```
+
 ---
 
 ### Feature Scenes (17)
 
 Showcase AI chat flows, CLI output, integrations, metrics, and social proof.
 
-#### 17. Close the Tabs
+#### 1. Close the Tabs
 
 Crowded browser tab strip pans left as competing tabs drop away one by one, leaving only the active brand tab.
 
@@ -265,9 +337,13 @@ Crowded browser tab strip pans left as competing tabs drop away one by one, leav
 - **Folder:** `src/remotion/videos/closeTheTabs/`
 - **Sub-components:** `TabStrip`, `BrowserTab`
 
+```bash
+npm run render -- CloseTheTabs out/close-the-tabs.mp4
+```
+
 ---
 
-#### 18. Single Command Line
+#### 2. Single Command Line
 
 Punchy setup headline with a whip-blurred monospace install command typing out inside a clean shell box and brand underline sweep.
 
@@ -278,9 +354,13 @@ Punchy setup headline with a whip-blurred monospace install command typing out i
 - **Folder:** `src/remotion/videos/singleCommandLine/`
 - **Sub-components:** `CommandHeadline`, `CommandBox`
 
+```bash
+npm run render -- SingleCommandLine out/single-command-line.mp4
+```
+
 ---
 
-#### 19. Agent Terminal
+#### 3. Agent Terminal
 
 Clean CLI window types a monospace command, streams multi-line output, and scrolls to the final lines.
 
@@ -291,9 +371,13 @@ Clean CLI window types a monospace command, streams multi-line output, and scrol
 - **Folder:** `src/remotion/videos/agentTerminal/`
 - **Sub-components:** `WindowChrome`, `StatusHeader`, `TerminalBody`
 
+```bash
+npm run render -- AgentTerminal out/agent-terminal.mp4
+```
+
 ---
 
-#### 20. AI Checklist
+#### 4. AI Checklist
 
 Logo and header anchor a connected vertical timeline of animated check rows that collapses into a centered summary.
 
@@ -304,9 +388,13 @@ Logo and header anchor a connected vertical timeline of animated check rows that
 - **Folder:** `src/remotion/videos/aiChecklist/`
 - **Sub-components:** `ChecklistRow`, `ChecklistSummary`
 
+```bash
+npm run render -- AiChecklist out/ai-checklist.mp4
+```
+
 ---
 
-#### 21. Vertical Label Pop In
+#### 5. Vertical Label Pop In
 
 Inline headline builds word by word while a 3-pill vertical tag stack splits open beside it, holds, and collapses back cleanly.
 
@@ -317,9 +405,13 @@ Inline headline builds word by word while a 3-pill vertical tag stack splits ope
 - **Folder:** `src/remotion/videos/verticalLabelPopIn/`
 - **Sub-components:** `HeadlineRow`, `LabelStack`
 
+```bash
+npm run render -- VerticalLabelPopIn out/vertical-label-pop-in.mp4
+```
+
 ---
 
-#### 22. AI Chat Reply
+#### 6. AI Chat Reply
 
 User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up reply.
 
@@ -330,9 +422,13 @@ User prompt bubble, streamed AI title and bullets, smooth scroll, and follow-up 
 - **Folder:** `src/remotion/videos/aiChatReply/`
 - **Sub-components:** `UserBubble`, `ReplyStream`
 
+```bash
+npm run render -- AiChatReply out/ai-chat-reply.mp4
+```
+
 ---
 
-#### 23. Chat Conversation
+#### 7. Chat Conversation
 
 Five depth-layered chat bubbles weave along a curving S-path with rack-focus pullback, vector avatars, and brand replies.
 
@@ -343,9 +439,13 @@ Five depth-layered chat bubbles weave along a curving S-path with rack-focus pul
 - **Folder:** `src/remotion/videos/chatConversation/`
 - **Sub-components:** `MessageBubble`, `SenderAvatar`
 
+```bash
+npm run render -- ChatConversation out/chat-conversation.mp4
+```
+
 ---
 
-#### 24. Feature Wall
+#### 8. Feature Wall
 
 Centered brand logo anchors a 5-row staggered wall of outlined pills typing out distinct features before pushing forward.
 
@@ -356,9 +456,13 @@ Centered brand logo anchors a 5-row staggered wall of outlined pills typing out 
 - **Folder:** `src/remotion/videos/featureWall/`
 - **Sub-components:** `PillRow`, `CenterLogo`
 
+```bash
+npm run render -- FeatureWall out/feature-wall.mp4
+```
+
 ---
 
-#### 25. Integration Orbit
+#### 9. Integration Orbit
 
 Elevated brand hub sits inside four concentric hairline orbit rings with ten upright monochrome integration nodes drifting around it.
 
@@ -369,9 +473,13 @@ Elevated brand hub sits inside four concentric hairline orbit rings with ten upr
 - **Folder:** `src/remotion/videos/integrationOrbit/`
 - **Sub-components:** `OrbitRing`, `OrbitNode`, `HubTile`
 
+```bash
+npm run render -- IntegrationOrbit out/integration-orbit.mp4
+```
+
 ---
 
-#### 26. Decode Drop
+#### 10. Decode Drop
 
 Blurred cipher rows unscramble into a crisp sentence, isolate a single focus word, and whip-blur off screen.
 
@@ -382,9 +490,13 @@ Blurred cipher rows unscramble into a crisp sentence, isolate a single focus wor
 - **Folder:** `src/remotion/videos/decodeDrop/`
 - **Sub-components:** `ScrambleRow`, `FocusWord`
 
+```bash
+npm run render -- DecodeDrop out/decode-drop.mp4
+```
+
 ---
 
-#### 27. Stat Roll
+#### 11. Stat Roll
 
 Centered metric sentence with a vertical motion-blurred odometer rolling smoothly into the target stat.
 
@@ -395,9 +507,13 @@ Centered metric sentence with a vertical motion-blurred odometer rolling smoothl
 - **Folder:** `src/remotion/videos/statRoll/`
 - **Sub-components:** `HeadlineText`, `OdometerDigit`
 
+```bash
+npm run render -- StatRoll out/stat-roll.mp4
+```
+
 ---
 
-#### 28. Drum Roll
+#### 12. Drum Roll
 
 Split headline halves open around a 3D cylindrical rotating drum of rounded vector-avatar cards that locks on the hero card and whip-blurs right.
 
@@ -408,9 +524,13 @@ Split headline halves open around a 3D cylindrical rotating drum of rounded vect
 - **Folder:** `src/remotion/videos/drumRoll/`
 - **Sub-components:** `DrumCard`, `HeadlineHalf`
 
+```bash
+npm run render -- DrumRoll out/drum-roll.mp4
+```
+
 ---
 
-#### 29. Avatar Stat Line
+#### 13. Avatar Stat Line
 
 Overlapping vector avatar stack slides in alongside a bold social-proof claim line that pulls back and types out completely.
 
@@ -421,9 +541,13 @@ Overlapping vector avatar stack slides in alongside a bold social-proof claim li
 - **Folder:** `src/remotion/videos/avatarStatLine/`
 - **Sub-components:** `AvatarStack`, `StatClaim`
 
+```bash
+npm run render -- AvatarStatLine out/avatar-stat-line.mp4
+```
+
 ---
 
-#### 30. Leads Fly By
+#### 14. Leads Fly By
 
 Dead-center headline floats inside a clear lane while 18 deterministic vector-avatar pill cards stream past across four shallow-DOF parallax planes.
 
@@ -434,9 +558,13 @@ Dead-center headline floats inside a clear lane while 18 deterministic vector-av
 - **Folder:** `src/remotion/videos/leadsFlyBy/`
 - **Sub-components:** `HeadlineCenter`, `LeadPill`
 
+```bash
+npm run render -- LeadsFlyBy out/leads-fly-by.mp4
+```
+
 ---
 
-#### 31. Roll Call
+#### 15. Roll Call
 
 Horizontal conveyor of circular vector avatars zooms through a center spotlight above a gradient-swept title before collapsing into an overlapping card deck.
 
@@ -447,9 +575,13 @@ Horizontal conveyor of circular vector avatars zooms through a center spotlight 
 - **Folder:** `src/remotion/videos/rollCall/`
 - **Sub-components:** `AvatarCarousel`, `GradientTitle`
 
+```bash
+npm run render -- RollCall out/roll-call.mp4
+```
+
 ---
 
-#### 32. Echo Word
+#### 16. Echo Word
 
 Macro pill zooms out into a staggered repeating grid wall and collapses into a spinning-ring status pill.
 
@@ -460,9 +592,13 @@ Macro pill zooms out into a staggered repeating grid wall and collapses into a s
 - **Folder:** `src/remotion/videos/echoWord/`
 - **Sub-components:** `EchoPillGrid`, `StatusLoaderPill`
 
+```bash
+npm run render -- EchoWord out/echo-word.mp4
+```
+
 ---
 
-#### 33. Notification Pop
+#### 17. Notification Pop
 
 App icon tile with unread badge nudges left and expands into a full notification banner before blurring out.
 
@@ -473,13 +609,17 @@ App icon tile with unread badge nudges left and expands into a full notification
 - **Folder:** `src/remotion/videos/notificationPop/`
 - **Sub-components:** `AppBadgeIcon`, `NotificationBanner`
 
+```bash
+npm run render -- NotificationPop out/notification-pop.mp4
+```
+
 ---
 
 ### Endings (1)
 
 Close your demo video with a crisp brand lockup and call to action.
 
-#### 34. Call to Action
+#### 1. Call to Action
 
 Brand lockup with a rounded button that a cursor moves onto and clicks.
 
@@ -490,60 +630,8 @@ Brand lockup with a rounded button that a cursor moves onto and clicks.
 - **Folder:** `src/remotion/videos/callToAction/`
 - **Sub-components:** `ActionButton`, `ClickCursor`
 
----
-
-## Project Structure
-
-```text
-velo-motions/
-├── src/
-│   ├── app/
-│   │   ├── page.tsx                  # Static landing page (/)
-│   │   ├── templates/                # Static templates gallery (/templates)
-│   │   ├── layout.tsx                # Fonts and Open Graph metadata
-│   │   └── icon.svg                  # Geometric SVG favicon
-│   ├── components/
-│   │   ├── announcementBar/          # Top announcement bar
-│   │   ├── navbar/                   # Sticky header navigation
-│   │   ├── heroSection/              # Hero copy and prompt box
-│   │   ├── toolStrip/                # Monochrome stack strip
-│   │   ├── featureCards/             # Animated SVG feature grid
-│   │   ├── splitShowcase/            # Timeline and code preview sections
-│   │   ├── speedSection/             # Speed comparison chart
-│   │   ├── useCaseGrid/              # Role cards with mini scene SVGs
-│   │   ├── templatesBrowser/         # Search, filters, sort, cards, and modal
-│   │   └── footer/                   # Logo, links, and MIT footer
-│   ├── remotion/
-│   │   ├── index.ts                  # Remotion entry point
-│   │   ├── Root.tsx                  # All 34 standalone compositions
-│   │   ├── registry.ts               # Scene catalog metadata and roles
-│   │   └── videos/                   # One folder per motion scene
-│   │       └── <sceneName>/
-│   │           ├── <SceneName>.tsx
-│   │           ├── <SceneName>.interface.ts
-│   │           ├── <SceneName>.module.css
-│   │           ├── use<SceneName>.ts
-│   │           └── components/       # Isolated sub-components
-│   ├── shared/
-│   │   ├── components/               # BrandLogo, CursorArrow, VeloLogoMark
-│   │   ├── hooks/                    # useCssVariables
-│   │   └── types/                    # project.ts, template.ts, css.d.ts
-│   ├── data/
-│   │   ├── defaultProject.ts         # Default brand tokens and video settings
-│   │   └── landingContent.ts         # Landing page copy and links
-│   └── styles/
-│       ├── theme.css                 # Color, font, and layout tokens
-│       └── globals.css               # Base resets and global styles
-├── scripts/
-│   └── sync-previews.mjs             # Copies docs/previews/*.gif to public/previews/
-├── docs/
-│   ├── banner.svg                    # Pure SVG repository banner
-│   └── previews/                     # 672x378 looping GIF previews (all 34 scenes)
-├── video-reference/                  # Organized Wevi reference catalog (MP4s gitignored)
-├── .github/
-│   └── pull_request_template.md      # PR checklist and screenshot template
-├── CONTRIBUTING.md                   # Code rules, structure, and commit format
-└── remotion.config.ts                # Remotion webpack alias and render config
+```bash
+npm run render -- CallToAction out/call-to-action.mp4
 ```
 
 ---
