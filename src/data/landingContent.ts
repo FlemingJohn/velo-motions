@@ -1,7 +1,12 @@
+import { VIDEO_TEMPLATES } from "@/remotion/registry";
+
+const GITHUB_URL = "https://github.com/FlemingJohn/velo-motions";
+const SCENE_COUNT = String(VIDEO_TEMPLATES.length);
+
 export const landingContent = {
   announcement: {
-    text: "Introducing Velo Motions: Turn hackathon apps into launch videos.",
-    linkLabel: "Learn more",
+    text: `${SCENE_COUNT} standalone 1080p motion scenes ready for hackathon demos`,
+    linkLabel: "Browse",
     href: "/templates",
   },
   navbar: {
@@ -10,11 +15,10 @@ export const landingContent = {
       { label: "Features", href: "/#features" },
       { label: "Workflow", href: "/#workflow" },
       { label: "Speed", href: "/#speed" },
-      { label: "Templates", href: "/templates" },
+      { label: "Templates", href: "/templates", badge: SCENE_COUNT },
     ],
-    secondaryAction: "CLI Docs",
-    secondaryHref: "/#workflow",
-    primaryAction: "Get started",
+    githubUrl: GITHUB_URL,
+    primaryAction: "Explore",
     primaryHref: "/templates",
   },
   hero: {
@@ -35,7 +39,13 @@ export const landingContent = {
       "1080p Export",
     ],
   },
-  tools: ["Remotion", "Next.js", "React", "TypeScript", "Hackathons"],
+  tools: [
+    { label: "Remotion", icon: "remotion" as const },
+    { label: "Next.js", icon: "nextjs" as const },
+    { label: "React", icon: "react" as const },
+    { label: "TypeScript", icon: "typescript" as const },
+    { label: "Hackathons", icon: "hackathons" as const },
+  ],
   features: {
     heading: "Built for builders, ready for judges",
     items: [
@@ -67,7 +77,7 @@ export const landingContent = {
       id: "workflow",
       heading: "For every beat of your demo video",
       description:
-        "Combine short 2 to 7 second scenes into a tight pitch reel instead of recording messy screen captures.",
+        "Use short 2 to 7 second standalone scenes instead of recording messy screen captures.",
       buttonLabel: "See scene list",
       buttonHref: "/templates",
       points: [
@@ -84,8 +94,7 @@ export const landingContent = {
           detail: "Brand lockup with a cursor-clicked call to action button.",
         },
       ],
-      previewLabel:
-        "Hero Showcase, AI Chat Reply, Agent Terminal, and Call to Action ready to chain in sequence.",
+      visualKind: "timeline" as const,
       flipped: false,
     },
     {
@@ -94,7 +103,7 @@ export const landingContent = {
       description:
         "Every scene is plain React and separate CSS modules with predictable frame timing and zero timeline drift.",
       buttonLabel: "Check speed",
-      buttonHref: "#speed",
+      buttonHref: "/#speed",
       points: [
         {
           title: "Zero inline styles",
@@ -109,15 +118,14 @@ export const landingContent = {
           detail: "Readable folders so teammates can edit scenes in minutes.",
         },
       ],
-      previewLabel:
-        "npm run studio opens your scene library. npm run render -- <Scene> out/<name>.mp4 exports any clip.",
+      visualKind: "code" as const,
       flipped: true,
     },
   ],
   speed: {
     heading: "Demo day quality at hackathon speed",
     description:
-      "Replace hours of keyframing in video editors with reusable Remotion scenes driven by one JSON project.",
+      "Replace hours of keyframing in video editors with reusable Remotion scenes driven by clean typed props.",
     buttonLabel: "View templates",
     buttonHref: "/templates",
     statValue: "10x",
@@ -140,68 +148,96 @@ export const landingContent = {
   useCases: {
     heading: "Every scene role powered by modular motion",
     subtitle:
-      "Start with our starter scenes and expand directly from the 103 downloaded template blueprints.",
+      "Jump straight into any category in the template gallery or expand from the 103 reference blueprints.",
     items: [
       {
         title: "Openers",
-        description: "30 clips for hooks, logo reveals, and search bar intros.",
+        description: "Hooks, word wheels & logo reveals.",
         tone: "green" as const,
+        visual: "opener" as const,
+        href: "/templates?role=Opener",
       },
       {
         title: "Feature Scenes",
-        description: "57 clips for product UI, charts, cards, and highlights.",
+        description: "Orbits, stats, walls & UI beats.",
         tone: "blue" as const,
+        visual: "feature" as const,
+        href: "/templates?role=Feature",
       },
       {
         title: "Problem Beats",
-        description: "3 clips for 3D page hovers, app stacks, and chat cues.",
+        description: "3D tilted UI & question cues.",
         tone: "red" as const,
+        visual: "problem" as const,
+        href: "/templates?role=Problem",
       },
       {
         title: "Transitions",
-        description: "12 clips for counters, loading states, and whip cuts.",
+        description: "Dials, toggles, docks & snaps.",
         tone: "purple" as const,
+        visual: "transition" as const,
+        href: "/templates?role=Transition",
       },
       {
         title: "AI Chat & Agents",
-        description: "Streamed replies, checklists, and terminal sequences.",
+        description: "Streamed replies, checklists & CLI.",
         tone: "teal" as const,
+        visual: "chat" as const,
+        href: "/templates?role=Feature",
       },
       {
         title: "Ending CTA",
-        description: "Brand mark and cursor-clicked button to close your pitch.",
+        description: "Brand mark & cursor-clicked outro.",
         tone: "amber" as const,
+        visual: "ending" as const,
+        href: "/templates?role=Ending",
       },
     ],
   },
   footer: {
     brandName: "Velo Motions",
     tagline: "Fast, modular hackathon demo videos built with Remotion.",
+    githubUrl: GITHUB_URL,
     columns: [
       {
-        heading: "Product",
+        heading: "Explore",
         links: [
-          { label: "Features", href: "#features" },
-          { label: "Workflow", href: "#workflow" },
-          { label: "Speed", href: "#speed" },
-          { label: "Templates", href: "#templates" },
+          { label: "Home", href: "/" },
+          { label: "Templates", href: "/templates" },
+          { label: "Features", href: "/#features" },
+          { label: "Workflow", href: "/#workflow" },
+          { label: "Speed", href: "/#speed" },
         ],
       },
       {
-        heading: "Engine",
+        heading: "Categories",
         links: [
-          { label: "Hero Showcase", href: "#templates" },
-          { label: "Call to Action", href: "#templates" },
-          { label: "Remotion Studio", href: "#workflow" },
-          { label: "MP4 Render", href: "#speed" },
+          { label: "Openers", href: "/templates?role=Opener" },
+          { label: "Problems", href: "/templates?role=Problem" },
+          { label: "Transitions", href: "/templates?role=Transition" },
+          { label: "Features", href: "/templates?role=Feature" },
+          { label: "Endings", href: "/templates?role=Ending" },
         ],
       },
       {
         heading: "Project",
         links: [
-          { label: "Open Source", href: "#features" },
-          { label: "Hackathon Kit", href: "#workflow" },
-          { label: "Documentation", href: "#quality" },
+          { label: "GitHub", href: GITHUB_URL, external: true },
+          {
+            label: "Contributing",
+            href: `${GITHUB_URL}/blob/main/CONTRIBUTING.md`,
+            external: true,
+          },
+          {
+            label: "README",
+            href: `${GITHUB_URL}/blob/main/README.md`,
+            external: true,
+          },
+          {
+            label: "MIT License",
+            href: `${GITHUB_URL}/blob/main/LICENSE`,
+            external: true,
+          },
         ],
       },
     ],
