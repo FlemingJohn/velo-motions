@@ -23,5 +23,5 @@
     -apple-system, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo,
     Consolas, monospace;
-  --container-width: 1180px;
+  --container-width: 100%;
 }
