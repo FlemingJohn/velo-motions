@@ -1,0 +1,150 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131313" />
+      <stop offset="55%" stop-color="#181818" />
+      <stop offset="100%" stop-color="#162018" />
+    </linearGradient>
+    <radialGradient id="glowRight" cx="980" cy="300" r="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#56a065" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#3e7e4a" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#181818" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowTop" cx="220" cy="80" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9dcd8f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#181818" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="barMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9dcd8f" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#3e7e4a" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="barMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#56a065" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#223726" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="barDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3e7e4a" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#18211a" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="curveGrad" x1="780" y1="410" x2="1172" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3e7e4a" stop-opacity="0.35" />
+      <stop offset="48%" stop-color="#9dcd8f" stop-opacity="1" />
+      <stop offset="100%" stop-color="#9dcd8f" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="curveFill" x1="976" y1="210" x2="976" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9dcd8f" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3e7e4a" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#262626" stroke-width="0.8" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <rect width="1280" height="720" fill="url(#grid)" opacity="0.7" />
+  <rect width="1280" height="720" fill="url(#glowRight)" />
+  <rect width="1280" height="720" fill="url(#glowTop)" />
+
+  <rect x="32" y="32" width="1216" height="656" rx="16" stroke="#2c2c2c" stroke-width="1.2" />
+  <line x1="32" y1="112" x2="1248" y2="112" stroke="#2c2c2c" stroke-width="1" />
+  <line x1="32" y1="604" x2="1248" y2="604" stroke="#2c2c2c" stroke-width="1" />
+  <line x1="726" y1="112" x2="726" y2="604" stroke="#262626" stroke-width="1" />
+
+  <g stroke="#56a065" stroke-width="1.5" opacity="0.7">
+    <path d="M56 64V52H68" />
+    <path d="M1224 64V52H1212" />
+    <path d="M56 656V668H68" />
+    <path d="M1224 656V668H1212" />
+  </g>
+
+  <g transform="translate(56, 56)">
+    <rect x="0" y="0" width="36" height="32" rx="8" fill="#181818" stroke="#52525b" stroke-width="1.5" />
+    <path d="M6 22C11.5 22 13.5 9.5 18 9.5C22.5 9.5 24.5 22 30 12.5" stroke="#9dcd8f" stroke-width="2" stroke-linecap="round" />
+    <circle cx="30" cy="12.5" r="2.4" fill="#9dcd8f" />
+    <text x="50" y="22" fill="#f5f5f5" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400">Velo Motions</text>
+  </g>
+
+  <g transform="translate(954, 56)">
+    <rect x="0" y="0" width="270" height="32" rx="16" fill="#202520" stroke="#334535" stroke-width="1.2" />
+    <circle cx="20" cy="16" r="4.2" fill="#9dcd8f" />
+    <text x="34" y="21" fill="#9dcd8f" font-family="DejaVu Sans Mono, monospace" font-size="12.5" letter-spacing="1.2">VERIFIED CONTRIBUTOR</text>
+  </g>
+
+  <text x="56" y="182" fill="#9dcd8f" font-family="DejaVu Sans Mono, monospace" font-size="13" letter-spacing="2.2">MERGED PULL REQUEST · #1</text>
+
+  <clipPath id="avatarClip"><circle cx="96" cy="284" r="40" /></clipPath>
+    <circle cx="96" cy="284" r="43" fill="#181818" stroke="#56a065" stroke-width="1.8" />
+    <image href="data:image/jpeg;base64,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" x="56" y="244" width="80" height="80" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice" />
+
+  <text x="160" y="282" fill="#f5f5f5" font-family="DejaVu Sans, Arial, sans-serif" font-size="46" font-weight="400">Fleming John</text>
+  <text x="160" y="315" fill="#9ca3af" font-family="DejaVu Sans Mono, monospace" font-size="17">@FlemingJohn</text>
+
+  <text x="56" y="394" fill="#9ca3af" font-family="DejaVu Sans, Arial, sans-serif" font-size="19">Contributed a standalone 1080p motion scene</text>
+  <text x="56" y="422" fill="#9ca3af" font-family="DejaVu Sans, Arial, sans-serif" font-size="19">to the open-source hackathon video library.</text>
+
+  <g>
+    <rect x="56" y="472" width="250" height="52" rx="10" fill="#1e221e" stroke="#2f3a30" stroke-width="1.2" />
+    <text x="76" y="503" fill="#6b7280" font-family="DejaVu Sans Mono, monospace" font-size="12.5">SCENE</text>
+    <text x="132" y="504" fill="#9dcd8f" font-family="DejaVu Sans Mono, monospace" font-size="15.5">LogoUnfold</text>
+
+    <rect x="320" y="472" width="156" height="52" rx="10" fill="#1e221e" stroke="#2f3a30" stroke-width="1.2" />
+    <text x="398" y="503" text-anchor="middle" fill="#f5f5f5" font-family="DejaVu Sans Mono, monospace" font-size="13.5" letter-spacing="0.8">OPENER</text>
+  </g>
+
+  <text x="56" y="562" fill="#6b7280" font-family="DejaVu Sans Mono, monospace" font-size="12.5" letter-spacing="0.8">1080P · 30FPS · REMOTION · NEXT.JS</text>
+
+  <g>
+    <rect x="814" y="152" width="388" height="236" rx="14" fill="#1b201b" stroke="#2d3a2f" stroke-width="1.2" transform="rotate(-4 1008 270)" />
+    <rect x="794" y="176" width="388" height="236" rx="14" fill="#1a1f1a" stroke="#364a39" stroke-width="1.2" transform="rotate(2 988 294)" />
+    <rect x="774" y="196" width="406" height="246" rx="14" fill="#161916" stroke="#56a065" stroke-width="1.4" />
+
+    <rect x="774" y="196" width="406" height="36" rx="14" fill="#1d231e" />
+    <rect x="774" y="218" width="406" height="14" fill="#1d231e" />
+    <line x1="774" y1="232" x2="1180" y2="232" stroke="#2b382d" stroke-width="1" />
+    <circle cx="798" cy="214" r="4.5" fill="#3e7e4a" />
+    <circle cx="815" cy="214" r="4.5" fill="#56a065" />
+    <circle cx="832" cy="214" r="4.5" fill="#9dcd8f" />
+    <text x="1158" y="219" text-anchor="end" fill="#9dcd8f" font-family="DejaVu Sans Mono, monospace" font-size="11.5">LogoUnfold.tsx</text>
+
+    <path d="M 800 398 C 858 398, 882 328, 944 330 C 1006 332, 1028 266, 1154 260 L 1154 406 L 800 406 Z" fill="url(#curveFill)" />
+    <path d="M 800 398 C 858 398, 882 328, 944 330 C 1006 332, 1028 266, 1154 260" stroke="url(#curveGrad)" stroke-width="2.6" stroke-linecap="round" fill="none" />
+
+    <line x1="888" y1="329" x2="1002" y2="331" stroke="#9dcd8f" stroke-width="1.1" stroke-dasharray="4 4" opacity="0.55" />
+    <circle cx="888" cy="329" r="3.5" fill="#56a065" />
+    <circle cx="1002" cy="331" r="3.5" fill="#56a065" />
+
+    <circle cx="944" cy="330" r="14" stroke="#9dcd8f" stroke-opacity="0.28" stroke-width="1.2" />
+    <rect x="938" y="324" width="12" height="12" rx="2" fill="#9dcd8f" transform="rotate(45 944 330)" />
+    <rect x="1086" y="266" width="10" height="10" rx="2" fill="#56a065" transform="rotate(45 1091 271)" />
+    <circle cx="800" cy="398" r="4.5" fill="#3e7e4a" />
+    <circle cx="1154" cy="260" r="5" fill="#9dcd8f" />
+
+    <g stroke="#29342a" stroke-width="1">
+      <line x1="800" y1="414" x2="1154" y2="414" />
+      <line x1="800" y1="409" x2="800" y2="419" />
+      <line x1="888" y1="410" x2="888" y2="418" />
+      <line x1="977" y1="408" x2="977" y2="420" stroke="#9dcd8f" />
+      <line x1="1065" y1="410" x2="1065" y2="418" />
+      <line x1="1154" y1="409" x2="1154" y2="419" />
+    </g>
+
+    <g transform="translate(774, 466)">
+      <rect x="0" y="54" width="24" height="46" rx="4" fill="url(#barDeep)" />
+      <rect x="34" y="28" width="24" height="72" rx="4" fill="url(#barMid)" />
+      <rect x="68" y="6" width="24" height="94" rx="4" fill="url(#barMint)" />
+      <rect x="102" y="38" width="24" height="62" rx="4" fill="url(#barDeep)" />
+      <rect x="136" y="18" width="24" height="82" rx="4" fill="url(#barMid)" />
+      <rect x="170" y="48" width="24" height="52" rx="4" fill="url(#barDeep)" />
+      <rect x="204" y="10" width="24" height="90" rx="4" fill="url(#barMint)" />
+      <rect x="238" y="32" width="24" height="68" rx="4" fill="url(#barMid)" />
+      <rect x="272" y="52" width="24" height="48" rx="4" fill="url(#barDeep)" />
+      <rect x="306" y="20" width="24" height="80" rx="4" fill="url(#barMint)" />
+      <rect x="340" y="40" width="24" height="60" rx="4" fill="url(#barMid)" />
+      <rect x="374" y="60" width="24" height="40" rx="4" fill="url(#barDeep)" />
+    </g>
+  </g>
+
+  <text x="56" y="652" fill="#9ca3af" font-family="DejaVu Sans Mono, monospace" font-size="13" letter-spacing="1.2">MERGED 2027-01-01</text>
+  <text x="640" y="652" text-anchor="middle" fill="#6b7280" font-family="DejaVu Sans Mono, monospace" font-size="13" letter-spacing="1">OPEN-SOURCE MOTION LIBRARY</text>
+  <text x="1224" y="652" text-anchor="end" fill="#9dcd8f" font-family="DejaVu Sans Mono, monospace" font-size="13">velo-motions.vercel.app</text>
+</svg>
