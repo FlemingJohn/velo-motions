@@ -19,8 +19,12 @@ export const TemplatesBrowser: React.FC<TemplatesBrowserProps> = ({
         roles={ROLE_FILTERS}
         activeRole={browser.activeRole}
         counts={browser.counts}
+        assetFilter={browser.assetFilter}
+        sortBy={browser.sortBy}
         searchText={browser.searchText}
-        onSelectRole={browser.setActiveRole}
+        onSelectRole={browser.selectRole}
+        onAssetFilterChange={browser.setAssetFilter}
+        onSortChange={browser.setSortBy}
         onSearchChange={browser.setSearchText}
       />
 
@@ -46,7 +50,16 @@ export const TemplatesBrowser: React.FC<TemplatesBrowserProps> = ({
           ))}
         </div>
       ) : (
-        <div className={styles.empty}>No matching scenes found.</div>
+        <div className={styles.empty}>
+          <span>No matching scenes found.</span>
+          <button
+            type="button"
+            className={styles.resetButton}
+            onClick={browser.resetFilters}
+          >
+            Reset filters
+          </button>
+        </div>
       )}
 
       {browser.selectedTemplate ? (
@@ -54,8 +67,14 @@ export const TemplatesBrowser: React.FC<TemplatesBrowserProps> = ({
           template={browser.selectedTemplate}
           compositionId={browser.compositionId}
           renderCommand={browser.renderCommand}
-          copied={browser.copied}
-          onCopy={browser.copyCommand}
+          sourceUrl={browser.sourceUrl}
+          hasPrev={browser.hasPrev}
+          hasNext={browser.hasNext}
+          copiedField={browser.copiedField}
+          onCopyCommand={browser.copyCommand}
+          onCopyId={browser.copyId}
+          onPrev={browser.goPrev}
+          onNext={browser.goNext}
           onClose={browser.closeModal}
         />
       ) : null}
