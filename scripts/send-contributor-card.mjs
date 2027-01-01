@@ -286,7 +286,17 @@ const buildCardSvg = ({
 </svg>`;
 };
 
-const buildEmailHtml = ({ firstName, handle, scene, role, prNumber, prUrl, filename }) => {
+const buildEmailHtml = ({
+  firstName,
+  handle,
+  scene,
+  role,
+  prNumber,
+  prUrl,
+  filename,
+  pngUrl,
+  svgUrl,
+}) => {
   const safeFirstName = escapeXml(firstName);
   const safeHandle = escapeXml(handle.replace(/^@/, ""));
   const safeScene = escapeXml(scene);
@@ -294,6 +304,8 @@ const buildEmailHtml = ({ firstName, handle, scene, role, prNumber, prUrl, filen
   const safePr = escapeXml(String(prNumber).replace(/^#/, ""));
   const safePrUrl = escapeXml(prUrl);
   const safeFilename = escapeXml(filename);
+  const safePngUrl = escapeXml(pngUrl);
+  const safeSvgUrl = escapeXml(svgUrl);
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -354,11 +366,21 @@ const buildEmailHtml = ({ firstName, handle, scene, role, prNumber, prUrl, filen
                 </tr>
               </table>
 
-              <div style="padding:16px 18px;background-color:#151815;border:1px dashed #3e7e4a;border-radius:10px;">
-                <p style="margin:0 0 6px;font-family:monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#9dcd8f;">Attached Separately</p>
-                <p style="margin:0;font-size:13px;line-height:1.6;color:#9ca3af;">
-                  Your personalized <strong style="color:#f5f5f5;">1280×720 contributor card</strong> is attached below as <code style="color:#f5f5f5;">${safeFilename}</code>. Download it anytime to share on LinkedIn, X, your resume, or your portfolio.
+              <div style="padding:18px 20px;background-color:#151815;border:1px dashed #3e7e4a;border-radius:10px;">
+                <p style="margin:0 0 6px;font-family:monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#9dcd8f;">Your Contributor Card</p>
+                <p style="margin:0 0 14px;font-size:13px;line-height:1.6;color:#9ca3af;">
+                  Your personalized <strong style="color:#f5f5f5;">1280×720</strong> card is attached as <code style="color:#f5f5f5;">${safeFilename}</code> and also available via direct download below for LinkedIn, X, your resume, or your portfolio.
                 </p>
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td style="padding-right:10px;">
+                      <a href="${safePngUrl}" download="${safeFilename}" style="display:inline-block;padding:9px 18px;border-radius:999px;background-color:#56a065;color:#111611;font-size:12px;font-weight:700;text-decoration:none;">Download PNG Card</a>
+                    </td>
+                    <td>
+                      <a href="${safeSvgUrl}" download style="display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid #3e7e4a;color:#9dcd8f;font-size:12px;font-weight:600;text-decoration:none;">Download SVG</a>
+                    </td>
+                  </tr>
+                </table>
               </div>
 
               <p style="margin:24px 0 0;font-size:14px;line-height:1.6;color:#c7cbd1;">
@@ -382,6 +404,7 @@ const buildEmailHtml = ({ firstName, handle, scene, role, prNumber, prUrl, filen
 };
 
 const run = async () => {
+  const mode = process.env.MODE || "all";
   const eventName = process.env.GITHUB_EVENT_NAME || "workflow_dispatch";
   const eventPath = process.env.GITHUB_EVENT_PATH;
   const repo = process.env.GITHUB_REPOSITORY || "FlemingJohn/velo-motions";
@@ -468,30 +491,39 @@ const run = async () => {
     }
   }
 
-  const avatarDataUri = await fetchAvatarDataUri(avatarUrl);
-  const dateLabel = new Date().toISOString().slice(0, 10);
-  const svg = buildCardSvg({
-    name,
-    handle,
-    scene,
-    role,
-    prNumber,
-    dateLabel,
-    avatarDataUri,
-  });
-
   const outDir = path.resolve("out-card");
   mkdirSync(outDir, { recursive: true });
 
-  const filename = `velo-motions-${handle}-pr-${prNumber}.png`;
-  const svgPath = path.join(outDir, `velo-motions-${handle}-pr-${prNumber}.svg`);
+  const baseName = `velo-motions-${handle}-pr-${prNumber}`;
+  const filename = `${baseName}.png`;
+  const svgFilename = `${baseName}.svg`;
+  const svgPath = path.join(outDir, svgFilename);
   const pngPath = path.join(outDir, filename);
+  const pngUrl = `https://raw.githubusercontent.com/${repo}/contributor-cards/cards/${filename}`;
+  const svgUrl = `https://raw.githubusercontent.com/${repo}/contributor-cards/cards/${svgFilename}`;
 
-  writeFileSync(svgPath, svg, "utf8");
-  const resvg = new Resvg(svg, { fitTo: { mode: "width", value: 1280 } });
-  const pngBuffer = resvg.render().asPng();
-  writeFileSync(pngPath, pngBuffer);
-  console.log(`Generated card files: ${svgPath} and ${pngPath}`);
+  let pngBuffer;
+  if (mode === "generate" || mode === "all") {
+    const avatarDataUri = await fetchAvatarDataUri(avatarUrl);
+    const dateLabel = new Date().toISOString().slice(0, 10);
+    const svg = buildCardSvg({
+      name,
+      handle,
+      scene,
+      role,
+      prNumber,
+      dateLabel,
+      avatarDataUri,
+    });
+    writeFileSync(svgPath, svg, "utf8");
+    const resvg = new Resvg(svg, { fitTo: { mode: "width", value: 1280 } });
+    pngBuffer = resvg.render().asPng();
+    writeFileSync(pngPath, pngBuffer);
+    console.log(`Generated card files: ${svgPath} and ${pngPath}`);
+    if (mode === "generate") return;
+  } else {
+    pngBuffer = readFileSync(pngPath);
+  }
 
   if (!isManualTest && token && eventData.pull_request) {
     const commentBody = [
@@ -499,10 +531,17 @@ const run = async () => {
       "",
       `Your PR **#${prNumber}** (**${scene}** · \`${role}\`) is now merged into \`main\`.`,
       "",
-      `- Live templates: https://velo-motions.vercel.app/templates`,
-      `- Merged PR: ${prUrl}`,
+      `![Velo Motions Contributor Card](${pngUrl})`,
       "",
-      "If a public email is attached to your GitHub profile or commits, your thank-you message and standalone `1280×720` contributor card PNG have been sent separately to your inbox.",
+      `- **Download card:** [PNG (1280×720)](${pngUrl}) · [SVG](${svgUrl})`,
+      `- **Live templates:** https://velo-motions.vercel.app/templates`,
+      `- **Merged PR:** ${prUrl}`,
+      "",
+      "Add it to your GitHub profile `README.md` or portfolio:",
+      "",
+      "```md",
+      `[![Velo Motions Contributor](${svgUrl})](${prUrl})`,
+      "```",
     ].join("\n");
 
     try {
@@ -553,6 +592,8 @@ const run = async () => {
       prNumber,
       prUrl,
       filename,
+      pngUrl,
+      svgUrl,
     }),
     attachments: [
       {
