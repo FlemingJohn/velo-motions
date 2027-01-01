@@ -2,7 +2,9 @@
 
 # Velo Motions
 
-Fast, modular hackathon demo video studio built with **Next.js** and **Remotion**.
+Modular 1080p product demo motion scenes for hackathons, built with **Next.js** and **Remotion**.
+
+[Live Site](https://velo-motions.vercel.app) · [Templates Gallery](https://velo-motions.vercel.app/templates) · [Contributing](./CONTRIBUTING.md) · [MIT License](./LICENSE)
 
 `remotion` · `nextjs` · `react` · `typescript` · `motion-graphics` · `product-demo` · `hackathon` · `MIT`
 
@@ -10,11 +12,12 @@ Fast, modular hackathon demo video studio built with **Next.js** and **Remotion*
 
 ## About
 
-**Velo Motions** turns product ideas into crisp, repeatable **1080p 30fps** demo videos without dragging clips on a timeline.
+**Velo Motions** turns hackathon projects into crisp, repeatable **1080p 30fps** demo video scenes without touching a timeline.
 
+- **Browse live:** Explore all **34 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
 - **Modular by design:** Every video scene lives in its own folder with its component, sub-components, motion hook, interface, and CSS modules.
 - **Brand-driven:** Change the product name, logo, colors, and copy once in `src/data/defaultProject.ts` and every scene updates together.
-- **Fast landing page:** The marketing homepage (`/`) renders pure static HTML with zero video player overhead.
+- **Fast static site:** Both `/` and `/templates` prerender as pure static HTML with zero video player overhead.
 - **Zero clutter:** No inline CSS, no comments, simple readable names across every file.
 
 ---
@@ -437,11 +440,11 @@ Brand lockup with a rounded button that a cursor moves onto and clicks.
 
 ## Project Structure
 
-- `src/app/` — Fast landing page (`/`), zero video player loaded
+- `src/app/` — Static landing page (`/`), templates gallery (`/templates`), and geometric SVG favicon (`icon.svg`)
 - `src/styles/` — Theme tokens (`theme.css`) and base styles (`globals.css`)
 - `src/data/` — Landing copy and default brand data (`defaultBrand`)
-- `src/shared/` — Code reused by 2+ folders (`BrandLogo`, `CursorArrow`, `useCssVariables`, project types)
-- `src/components/` — Landing page sections, each grouped with its own `.tsx`, `.module.css`, and `.interface.ts`
+- `src/shared/` — Code reused by 2+ folders (`BrandLogo`, `VeloLogoMark`, `CursorArrow`, `useCssVariables`, project types)
+- `src/components/` — Landing page and `/templates` UI sections, each grouped with its own `.tsx`, `.module.css`, and `.interface.ts`
 - `src/remotion/videos/` — Modular Remotion videos, each with its own sub-components, hook, interface, and CSS modules
 - `docs/` — SVG banner and animated GIF previews
 - `video-reference/` — Organized Wevi reference library (`INDEX.md`, `catalog.json`, and clips by role)
