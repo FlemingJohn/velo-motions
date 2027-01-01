@@ -30,6 +30,18 @@ Modular 1080p product demo motion scenes for hackathons, built with **Next.js** 
 
 ---
 
+## Contributor Card
+
+Every merged pull request automatically generates a personalized **Verified Contributor Card** (`1280×720` PNG + SVG) with your GitHub avatar, handle, PR number, and shipped scene — ready for your portfolio, LinkedIn, resume, or GitHub profile `README.md`.
+
+![Velo Motions Contributor Card](https://raw.githubusercontent.com/FlemingJohn/velo-motions/contributor-cards/cards/velo-motions-FlemingJohn-pr-1.png)
+
+- **Posted automatically** as a thank-you comment on your merged PR with direct **PNG & SVG download links** and a copy-paste profile badge.
+- **Sent by email** as a standalone downloadable PNG attachment whenever a public (non-`noreply`) email is linked to your GitHub profile or commits.
+- **Get yours:** Pick any reference clip, follow [CONTRIBUTING.md](./CONTRIBUTING.md), and open a PR.
+
+---
+
 ## Motion Previews
 
 Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions, each with its own render command):
