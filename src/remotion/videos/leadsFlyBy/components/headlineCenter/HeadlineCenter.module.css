@@ -1,0 +1,21 @@
+.wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.headline {
+  font-size: 68px;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.026em;
+  color: var(--headline-color);
+  white-space: nowrap;
+  transform: translateX(var(--headline-x));
+  opacity: var(--headline-opacity);
+  will-change: transform, opacity;
+}
