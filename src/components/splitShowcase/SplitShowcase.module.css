@@ -1,3 +1,59 @@
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes playheadSlide {
+  0% {
+    transform: translateX(-160px);
+  }
+  100% {
+    transform: translateX(200px);
+  }
+}
+
+@keyframes pulseDot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@keyframes blinkCaret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.15;
+  }
+}
+
+@keyframes floatCard {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes progressGrow {
+  0% {
+    width: 18px;
+  }
+  75%,
+  100% {
+    width: 160px;
+  }
+}
+
 .section {
   max-width: var(--container-width);
   margin: 0 auto;
@@ -84,9 +140,9 @@
   justify-content: center;
   background-image: linear-gradient(
       145deg,
-      rgba(62, 126, 74, 0.92),
-      rgba(86, 160, 101, 0.88),
-      rgba(157, 205, 143, 0.8)
+      rgba(62, 126, 74, 0.9),
+      rgba(86, 160, 101, 0.8),
+      rgba(157, 205, 143, 0.68)
     ),
     repeating-linear-gradient(
       90deg,
@@ -97,19 +153,47 @@
     );
 }
 
-.previewCard {
+.svg {
   width: 100%;
-  max-width: 360px;
-  min-height: 220px;
-  padding: 28px;
-  background-color: rgba(24, 24, 24, 0.92);
-  border: 1px solid var(--color-border-strong);
-  display: flex;
-  align-items: center;
-  font-size: 20px;
-  line-height: 1.4;
-  letter-spacing: -0.02em;
-  color: var(--color-text);
+  max-width: 520px;
+  height: auto;
+  display: block;
+}
+
+.animDash {
+  stroke-dasharray: 4 4;
+  animation: dashFlow 1.4s linear infinite;
+}
+
+.animPlayhead {
+  animation: playheadSlide 6s linear infinite;
+}
+
+.animPulse {
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+.animBlink {
+  animation: blinkCaret 1s steps(1) infinite;
+}
+
+.animFloat {
+  animation: floatCard 3.6s ease-in-out infinite;
+}
+
+.animProgress {
+  animation: progressGrow 3.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animDash,
+  .animPlayhead,
+  .animPulse,
+  .animBlink,
+  .animFloat,
+  .animProgress {
+    animation: none;
+  }
 }
 
 @media (max-width: 820px) {
@@ -130,6 +214,6 @@
   }
 
   .visualColumn {
-    padding: 32px 24px;
+    padding: 28px 20px;
   }
 }
