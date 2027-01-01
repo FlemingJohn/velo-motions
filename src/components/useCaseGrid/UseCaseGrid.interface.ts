@@ -6,10 +6,20 @@ export type UseCaseTone =
   | "teal"
   | "amber";
 
+export type UseCaseVisual =
+  | "opener"
+  | "feature"
+  | "problem"
+  | "transition"
+  | "chat"
+  | "ending";
+
 export interface UseCaseItem {
   title: string;
   description: string;
   tone: UseCaseTone;
+  visual: UseCaseVisual;
+  href: string;
 }
 
 export interface UseCaseGridProps {
