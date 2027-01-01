@@ -1,0 +1,62 @@
+.pill {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--pill-width);
+  height: var(--pill-height);
+  border-radius: var(--pill-radius);
+  background-color: #d8dbe0;
+  border: 2px solid var(--pill-border);
+  box-shadow: var(--pill-shadow);
+  opacity: var(--pill-opacity);
+  transform: translate3d(-50%, calc(-50% + var(--pill-y)), 0);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: var(--pill-pad);
+  padding-right: var(--pill-pad);
+  gap: 24px;
+  box-sizing: border-box;
+  overflow: hidden;
+  will-change: transform, opacity, width;
+}
+
+.iconTile {
+  position: relative;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  border-radius: 18px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: var(--icon-center-shift);
+}
+
+.glyphSvg {
+  width: 56%;
+  height: 56%;
+  display: block;
+}
+
+.monogram {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--glyph-color);
+}
+
+.label {
+  flex: 1;
+  text-align: center;
+  font-size: 40px;
+  font-weight: var(--label-weight);
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+  color: var(--label-color);
+  opacity: var(--label-opacity);
+  white-space: nowrap;
+  padding-right: 32px;
+}
