@@ -36,7 +36,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
 
 jobs:
@@ -55,7 +55,45 @@ jobs:
       - name: Install mailer and SVG renderer
         run: npm install --no-save nodemailer @resvg/resvg-js
 
-      - name: Generate card, comment PR, and send email
+      - name: Generate card files
+        id: card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TEST_EMAIL: ${{ inputs.test_email }}
+          TEST_NAME: ${{ inputs.test_name }}
+          TEST_HANDLE: ${{ inputs.test_handle }}
+          TEST_SCENE: ${{ inputs.test_scene }}
+          TEST_ROLE: ${{ inputs.test_role }}
+          TEST_PR_NUMBER: ${{ inputs.test_pr_number }}
+          MODE: generate
+        run: node scripts/send-contributor-card.mjs
+
+      - name: Publish card to contributor-cards branch
+        run: |
+          PREV_REF=$(git rev-parse HEAD)
+          CARD_DIR=$(mktemp -d)
+          cp out-card/* "$CARD_DIR/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin contributor-cards > /dev/null 2>&1; then
+            git fetch origin contributor-cards
+            git checkout -B contributor-cards origin/contributor-cards
+          else
+            git checkout --orphan contributor-cards
+            git rm -rf . > /dev/null 2>&1 || true
+          fi
+          mkdir -p cards
+          cp "$CARD_DIR"/* cards/
+          git add cards/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: publish contributor card"
+            git push origin contributor-cards
+          fi
+          git checkout --force "$PREV_REF"
+          mkdir -p out-card
+          cp "$CARD_DIR"/* out-card/
+
+      - name: Comment PR and send email with download links
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -66,6 +104,7 @@ jobs:
           TEST_SCENE: ${{ inputs.test_scene }}
           TEST_ROLE: ${{ inputs.test_role }}
           TEST_PR_NUMBER: ${{ inputs.test_pr_number }}
+          MODE: notify
         run: node scripts/send-contributor-card.mjs
 
       - name: Upload card artifact
