@@ -1,0 +1,141 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0;
+  text-align: left;
+  color: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.card:hover {
+  background-color: var(--color-surface-raised);
+}
+
+.previewWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #20221f;
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.previewImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.roleBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background-color: rgba(24, 24, 24, 0.88);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text);
+}
+
+.roleOpener {
+  color: var(--color-green-bright);
+  border-color: rgba(86, 160, 101, 0.5);
+}
+
+.roleProblem {
+  color: #fca5a5;
+  border-color: rgba(248, 113, 113, 0.5);
+}
+
+.roleTransition {
+  color: #c4b5fd;
+  border-color: rgba(167, 139, 250, 0.5);
+}
+
+.roleFeature {
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.5);
+}
+
+.roleEnding {
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.5);
+}
+
+.durationBadge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background-color: rgba(24, 24, 24, 0.88);
+  border: 1px solid var(--color-border);
+  color: #d4d4d8;
+}
+
+.body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.typeLabel {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+.summary {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+  flex: 1;
+}
+
+.footerRow {
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.frameCount {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+.actionLabel {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-green-bright);
+}
