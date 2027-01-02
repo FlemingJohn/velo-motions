@@ -5,7 +5,7 @@
 Modular 1080p product demo motion scenes for hackathons, built with **Next.js** and **Remotion**.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-velo--motions.vercel.app-56a065?style=flat-square&logo=vercel&logoColor=white&labelColor=181818)](https://velo-motions.vercel.app)
-[![Templates](https://img.shields.io/badge/Templates-46_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
+[![Templates](https://img.shields.io/badge/Templates-50_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
 [![Resolution](https://img.shields.io/badge/Output-1080p_30fps-56a065?style=flat-square&labelColor=181818)](#commands--local-setup)
 [![Next.js](https://img.shields.io/badge/Next.js-16-f5f5f5?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=181818)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=61dafb&labelColor=181818)](https://react.dev)
@@ -22,7 +22,7 @@ Modular 1080p product demo motion scenes for hackathons, built with **Next.js** 
 
 **Velo Motions** turns hackathon projects into crisp, repeatable **1080p 30fps** demo video scenes without touching a timeline.
 
-- **Browse live:** Explore all **46 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
+- **Browse live:** Explore all **50 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
 - **Modular by design:** Every video scene lives in its own folder with its component, sub-components, motion hook, interface, and CSS modules.
 - **Brand-driven:** Change the product name, logo, colors, and copy once in `src/data/defaultProject.ts` and every scene updates together.
 - **Fast static site:** Both `/` and `/templates` prerender as pure static HTML with zero video player overhead.
@@ -46,11 +46,11 @@ Every merged pull request automatically generates a personalized **Verified Cont
 
 Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions, each with its own render command):
 
-[Openers (16)](#openers-16) · [Problem Beats (2)](#problem-beats-2) · [Transitions (8)](#transitions-8) · [Feature Scenes (19)](#feature-scenes-19) · [Endings (1)](#endings-1)
+[Openers (17)](#openers-17) · [Problem Beats (3)](#problem-beats-3) · [Transitions (9)](#transitions-9) · [Feature Scenes (20)](#feature-scenes-20) · [Endings (1)](#endings-1)
 
 ---
 
-### Openers (16)
+### Openers (17)
 
 Hook viewers in the first 2 to 5 seconds with logo reveals, typing prompt bars, and kinetic word beats.
 
@@ -326,7 +326,24 @@ npm run render -- LogoNudge out/logo-nudge.mp4
 
 ---
 
-### Problem Beats (2)
+#### 17. Circle Intro
+
+Circular brand emblem glides left and scales up as two crisp headline statements swap beside it.
+
+![CircleIntro](./docs/previews/circle-intro.gif)
+
+- **ID:** `CircleIntro`
+- **Duration:** `220 frames` (`7.3s`)
+- **Folder:** `src/remotion/videos/circleIntro/`
+- **Sub-components:** `CircleBadge`
+
+```bash
+npm run render -- CircleIntro out/circle-intro.mp4
+```
+
+---
+
+### Problem Beats (3)
 
 Frame the pain point clearly before introducing your solution.
 
@@ -364,7 +381,24 @@ npm run render -- ChatBubble out/chat-bubble.mp4
 
 ---
 
-### Transitions (8)
+#### 3. App Stack Fly-In
+
+Macro-zoomed typing line snaps back as three monochrome app icon tiles fly in on the right.
+
+![AppStackFlyIn](./docs/previews/app-stack-fly-in.gif)
+
+- **ID:** `AppStackFlyIn`
+- **Duration:** `71 frames` (`2.4s`)
+- **Folder:** `src/remotion/videos/appStackFlyIn/`
+- **Sub-components:** `AppTile`
+
+```bash
+npm run render -- AppStackFlyIn out/app-stack-fly-in.mp4
+```
+
+---
+
+### Transitions (9)
 
 Bridge story beats smoothly with kinetic text snaps, dials, docks, and toggles.
 
@@ -504,7 +538,24 @@ npm run render -- LoadingDots out/loading-dots.mp4
 
 ---
 
-### Feature Scenes (19)
+#### 9. Image Ring
+
+Ten rounded vector icon tiles spin into a tight 3D circular crest beside a revealing headline.
+
+![ImageRing](./docs/previews/image-ring.gif)
+
+- **ID:** `ImageRing`
+- **Duration:** `103 frames` (`3.4s`)
+- **Folder:** `src/remotion/videos/imageRing/`
+- **Sub-components:** `RingTile`
+
+```bash
+npm run render -- ImageRing out/image-ring.mp4
+```
+
+---
+
+### Feature Scenes (20)
 
 Showcase AI chat flows, CLI output, integrations, metrics, and social proof.
 
@@ -827,6 +878,23 @@ Settings row with logo and label flips a toggle switch on as a cursor clicks wit
 
 ```bash
 npm run render -- SwitchOn out/switch-on.mp4
+```
+
+---
+
+#### 20. Logo Spiral
+
+Ten elevated monochrome icon tiles spiral around a centered dual-tone headline.
+
+![LogoSpiral](./docs/previews/logo-spiral.gif)
+
+- **ID:** `LogoSpiral`
+- **Duration:** `105 frames` (`3.5s`)
+- **Folder:** `src/remotion/videos/logoSpiral/`
+- **Sub-components:** `SpiralTile`
+
+```bash
+npm run render -- LogoSpiral out/logo-spiral.mp4
 ```
 
 ---
