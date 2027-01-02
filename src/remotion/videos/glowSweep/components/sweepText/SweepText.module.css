@@ -1,0 +1,72 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  transform: scale(var(--text-scale));
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.layerBase {
+  display: inline-block;
+  padding: 0.45em 0.55em;
+  font-size: var(--font-size);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.inkLayer {
+  position: relative;
+  z-index: 1;
+  color: var(--ink-color);
+  opacity: var(--ink-opacity);
+  -webkit-mask-image: var(--ink-mask);
+  mask-image: var(--ink-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  will-change: opacity;
+}
+
+.bloomLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  color: var(--bloom-color);
+  filter: blur(14px);
+  opacity: var(--bloom-opacity);
+  -webkit-mask-image: var(--crest-mask);
+  mask-image: var(--crest-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.crestLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  color: var(--crest-color);
+  -webkit-text-stroke: 1.25px var(--crest-edge);
+  text-shadow:
+    0 0 14px var(--glow-inner),
+    0 0 34px var(--glow-outer);
+  opacity: var(--crest-opacity);
+  -webkit-mask-image: var(--crest-mask);
+  mask-image: var(--crest-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  pointer-events: none;
+  will-change: opacity;
+}
