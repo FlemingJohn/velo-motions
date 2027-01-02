@@ -49,10 +49,13 @@ import {
   spotlightTextBlockPropsSchema,
   statRollPropsSchema,
   switchOnPropsSchema,
+  teamWallPropsSchema,
   textGlowLoadingStatePropsSchema,
+  triptychWallPropsSchema,
   typedMotionTitlePropsSchema,
   uiHover3DPropsSchema,
   verticalLabelPopInPropsSchema,
+  welcomeRingPropsSchema,
   wordPulsePropsSchema,
   wordSnapPropsSchema,
   wordToSentenceTypingPropsSchema,
@@ -100,10 +103,13 @@ import { SnapExpand } from "./videos/snapExpand/SnapExpand";
 import { SpotlightTextBlock } from "./videos/spotlightTextBlock/SpotlightTextBlock";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { SwitchOn } from "./videos/switchOn/SwitchOn";
+import { TeamWall } from "./videos/teamWall/TeamWall";
 import { TextGlowLoadingState } from "./videos/textGlowLoadingState/TextGlowLoadingState";
+import { TriptychWall } from "./videos/triptychWall/TriptychWall";
 import { TypedMotionTitle } from "./videos/typedMotionTitle/TypedMotionTitle";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
+import { WelcomeRing } from "./videos/welcomeRing/WelcomeRing";
 import { WordPulse } from "./videos/wordPulse/WordPulse";
 import { WordSnap } from "./videos/wordSnap/WordSnap";
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
@@ -182,6 +188,21 @@ type AppStackFlyInCompositionProps = z.infer<typeof appStackFlyInPropsSchema>;
 type CircleIntroCompositionProps = z.infer<typeof circleIntroPropsSchema>;
 type ImageRingCompositionProps = z.infer<typeof imageRingPropsSchema>;
 type LogoSpiralCompositionProps = z.infer<typeof logoSpiralPropsSchema>;
+type TeamWallCompositionProps = z.infer<typeof teamWallPropsSchema>;
+type TriptychWallCompositionProps = z.infer<typeof triptychWallPropsSchema>;
+type WelcomeRingCompositionProps = z.infer<typeof welcomeRingPropsSchema>;
+
+const TeamWallEntry: React.FC<TeamWallCompositionProps> = (props) => {
+  return <TeamWall {...props} />;
+};
+
+const TriptychWallEntry: React.FC<TriptychWallCompositionProps> = (props) => {
+  return <TriptychWall {...props} />;
+};
+
+const WelcomeRingEntry: React.FC<WelcomeRingCompositionProps> = (props) => {
+  return <WelcomeRing {...props} />;
+};
 
 const AppStackFlyInEntry: React.FC<AppStackFlyInCompositionProps> = (props) => {
   return <AppStackFlyIn {...props} />;
@@ -1255,6 +1276,48 @@ export const RemotionRoot: React.FC = () => {
           brand: defaultBrand,
           leadWord: "Connect",
           restText: "your entire stack",
+        }}
+        durationInFrames={105}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="TeamWall"
+        component={TeamWallEntry}
+        schema={teamWallPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+        }}
+        durationInFrames={89}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="TriptychWall"
+        component={TriptychWallEntry}
+        schema={triptychWallPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          labels: ["Design", "Code", "Export"],
+        }}
+        durationInFrames={105}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="WelcomeRing"
+        component={WelcomeRingEntry}
+        schema={welcomeRingPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          headline: "Welcome to Velo Motions",
+          avatarCount: 18,
         }}
         durationInFrames={105}
         fps={VIDEO_FPS}
