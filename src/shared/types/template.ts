@@ -47,4 +47,8 @@ export type TemplateName =
   | "dock-lift"
   | "logo-toggle"
   | "full-stop"
+  | "typed-motion-title"
+  | "loading-dots"
+  | "text-glow-loading-state"
+  | "switch-on"
   | "call-to-action";
