@@ -172,6 +172,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/opener/logo-nudge.mp4",
   },
   {
+    id: "circle-intro",
+    name: "Circle Intro",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 220,
+    summary:
+      "Circular brand emblem glides left and scales up as two crisp headline statements swap beside it.",
+    referenceVideo: "video-reference/opener/circle-intro.mp4",
+  },
+  {
     id: "3d-ui-hover",
     name: "3D UI Hover",
     category: "Problem",
@@ -190,6 +200,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Typing indicator expands into a message bubble beside a vector avatar with timestamp and Seen label.",
     referenceVideo: "video-reference/problem/chat-bubble.mp4",
+  },
+  {
+    id: "app-stack-fly-in",
+    name: "App Stack Fly-In",
+    category: "Problem",
+    usesProductUi: false,
+    defaultDurationInFrames: 71,
+    summary:
+      "Macro-zoomed typing line snaps back as three monochrome app icon tiles fly in on the right.",
+    referenceVideo: "video-reference/problem/app-stack-fly-in.mp4",
   },
   {
     id: "close-the-tabs",
@@ -442,6 +462,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/transition/loading-dots.mp4",
   },
   {
+    id: "image-ring",
+    name: "Image Ring",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 103,
+    summary:
+      "Ten rounded vector icon tiles spin into a tight 3D circular crest beside a revealing headline.",
+    referenceVideo: "video-reference/transition/image-ring.mp4",
+  },
+  {
     id: "text-glow-loading-state",
     name: "Text Glow Loading State",
     category: "Feature",
@@ -460,6 +490,16 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     summary:
       "Settings row with logo and label flips a toggle switch on as a cursor clicks with a soft halo.",
     referenceVideo: "video-reference/feature/switch-on.mp4",
+  },
+  {
+    id: "logo-spiral",
+    name: "Logo Spiral",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Ten elevated monochrome icon tiles spiral around a centered dual-tone headline.",
+    referenceVideo: "video-reference/feature/logo-spiral.mp4",
   },
   {
     id: "call-to-action",
