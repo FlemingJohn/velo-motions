@@ -1,0 +1,35 @@
+.lockup {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lockup-gap);
+  transform: translateX(var(--lockup-x));
+  will-change: transform;
+}
+
+.wordmark {
+  display: inline-block;
+  font-size: var(--word-font-size);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.028em;
+  color: var(--word-color);
+  white-space: nowrap;
+  transform: translateY(var(--word-y));
+  opacity: var(--word-opacity);
+  filter: blur(var(--word-blur));
+  will-change: transform, opacity, filter;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transform-origin: center center;
+  transform: translateX(var(--badge-x)) translateY(var(--badge-y))
+    scale(var(--badge-scale));
+  opacity: var(--badge-opacity);
+  filter: blur(var(--badge-blur));
+  will-change: transform, opacity, filter;
+}
