@@ -5,7 +5,7 @@
 Modular 1080p product demo motion scenes for hackathons, built with **Next.js** and **Remotion**.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-velo--motions.vercel.app-56a065?style=flat-square&logo=vercel&logoColor=white&labelColor=181818)](https://velo-motions.vercel.app)
-[![Templates](https://img.shields.io/badge/Templates-50_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
+[![Templates](https://img.shields.io/badge/Templates-53_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
 [![Resolution](https://img.shields.io/badge/Output-1080p_30fps-56a065?style=flat-square&labelColor=181818)](#commands--local-setup)
 [![Next.js](https://img.shields.io/badge/Next.js-16-f5f5f5?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=181818)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=61dafb&labelColor=181818)](https://react.dev)
@@ -22,7 +22,7 @@ Modular 1080p product demo motion scenes for hackathons, built with **Next.js** 
 
 **Velo Motions** turns hackathon projects into crisp, repeatable **1080p 30fps** demo video scenes without touching a timeline.
 
-- **Browse live:** Explore all **50 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
+- **Browse live:** Explore all **53 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
 - **Modular by design:** Every video scene lives in its own folder with its component, sub-components, motion hook, interface, and CSS modules.
 - **Brand-driven:** Change the product name, logo, colors, and copy once in `src/data/defaultProject.ts` and every scene updates together.
 - **Fast static site:** Both `/` and `/templates` prerender as pure static HTML with zero video player overhead.
@@ -46,7 +46,7 @@ Every merged pull request automatically generates a personalized **Verified Cont
 
 Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions, each with its own render command):
 
-[Openers (17)](#openers-17) · [Problem Beats (3)](#problem-beats-3) · [Transitions (9)](#transitions-9) · [Feature Scenes (20)](#feature-scenes-20) · [Endings (1)](#endings-1)
+[Openers (17)](#openers-17) · [Problem Beats (3)](#problem-beats-3) · [Transitions (9)](#transitions-9) · [Feature Scenes (23)](#feature-scenes-23) · [Endings (1)](#endings-1)
 
 ---
 
@@ -555,7 +555,7 @@ npm run render -- ImageRing out/image-ring.mp4
 
 ---
 
-### Feature Scenes (20)
+### Feature Scenes (23)
 
 Showcase AI chat flows, CLI output, integrations, metrics, and social proof.
 
@@ -895,6 +895,57 @@ Ten elevated monochrome icon tiles spiral around a centered dual-tone headline.
 
 ```bash
 npm run render -- LogoSpiral out/logo-spiral.mp4
+```
+
+---
+
+#### 21. Team Wall
+
+Sixteen depth-layered vector-avatar profile cards glide softly in a diagonal masonry wall.
+
+![TeamWall](./docs/previews/team-wall.gif)
+
+- **ID:** `TeamWall`
+- **Duration:** `89 frames` (`3.0s`)
+- **Folder:** `src/remotion/videos/teamWall/`
+- **Sub-components:** `MemberCard`
+
+```bash
+npm run render -- TeamWall out/team-wall.mp4
+```
+
+---
+
+#### 22. Triptych Wall
+
+Three tall editorial panels reveal labels and split into a scrolling three-column masonry wall.
+
+![TriptychWall](./docs/previews/triptych-wall.gif)
+
+- **ID:** `TriptychWall`
+- **Duration:** `105 frames` (`3.5s`)
+- **Folder:** `src/remotion/videos/triptychWall/`
+- **Sub-components:** `WallPanel`
+
+```bash
+npm run render -- TriptychWall out/triptych-wall.mp4
+```
+
+---
+
+#### 23. Welcome Ring
+
+Eighteen rounded vector-avatar tiles rotate gently around a centered welcoming headline.
+
+![WelcomeRing](./docs/previews/welcome-ring.gif)
+
+- **ID:** `WelcomeRing`
+- **Duration:** `105 frames` (`3.5s`)
+- **Folder:** `src/remotion/videos/welcomeRing/`
+- **Sub-components:** `AvatarTile`
+
+```bash
+npm run render -- WelcomeRing out/welcome-ring.mp4
 ```
 
 ---
