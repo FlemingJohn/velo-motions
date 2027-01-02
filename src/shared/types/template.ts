@@ -55,4 +55,7 @@ export type TemplateName =
   | "text-glow-loading-state"
   | "switch-on"
   | "logo-spiral"
+  | "team-wall"
+  | "triptych-wall"
+  | "welcome-ring"
   | "call-to-action";
