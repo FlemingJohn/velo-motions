@@ -1,0 +1,46 @@
+.line {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: var(--line-font-size);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  color: var(--text-color);
+  transform: translateX(var(--line-shift-x));
+  will-change: transform;
+}
+
+.leadWord {
+  display: inline-flex;
+  align-items: baseline;
+  flex-shrink: 0;
+  transform: scale(var(--lead-scale));
+  transform-origin: center center;
+  clip-path: inset(-0.18em var(--lead-clip-right) -0.22em -0.08em);
+  will-change: transform, clip-path;
+}
+
+.leadChar {
+  display: inline-block;
+  color: var(--char-color);
+}
+
+.restGroup {
+  display: inline-flex;
+  align-items: baseline;
+  flex-shrink: 0;
+  transform: translateX(var(--rest-shift-x));
+  will-change: transform;
+}
+
+.restWord {
+  display: inline-block;
+  margin-left: 0.25em;
+  color: var(--word-color);
+  opacity: var(--word-opacity);
+  clip-path: inset(-0.18em var(--word-clip-right) -0.22em -0.08em);
+  transform: translateX(var(--word-offset-x));
+  will-change: transform, opacity, clip-path;
+}
