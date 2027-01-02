@@ -422,6 +422,46 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/transition/full-stop.mp4",
   },
   {
+    id: "typed-motion-title",
+    name: "Typed Motion Title",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 59,
+    summary:
+      "Clean single line types out letter by letter while gliding smoothly into exact center.",
+    referenceVideo: "video-reference/transition/typed-motion-title.mp4",
+  },
+  {
+    id: "loading-dots",
+    name: "Loading Dots",
+    category: "Transition",
+    usesProductUi: false,
+    defaultDurationInFrames: 152,
+    summary:
+      "Three minimalist circular dots pulse smoothly in a rhythmic wave on a quiet studio frame.",
+    referenceVideo: "video-reference/transition/loading-dots.mp4",
+  },
+  {
+    id: "text-glow-loading-state",
+    name: "Text Glow Loading State",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 96,
+    summary:
+      "Status label glows as a soft luminous shimmer sweeps continuously left to right.",
+    referenceVideo: "video-reference/feature/text-glow-loading-state.mp4",
+  },
+  {
+    id: "switch-on",
+    name: "Switch On",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 56,
+    summary:
+      "Settings row with logo and label flips a toggle switch on as a cursor clicks with a soft halo.",
+    referenceVideo: "video-reference/feature/switch-on.mp4",
+  },
+  {
     id: "call-to-action",
     name: "Call to Action",
     category: "Ending",
