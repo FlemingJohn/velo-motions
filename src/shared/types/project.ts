@@ -79,6 +79,23 @@ export const snapExpandDataSchema = z.object({
   restText: z.string(),
 });
 
+export const spotlightTextBlockDataSchema = z.object({
+  leadText: z.string(),
+  highlightWord: z.string(),
+});
+
+export const wordZipperDataSchema = z.object({
+  text: z.string(),
+});
+
+export const logoGlintDataSchema = z.object({
+  wordmark: z.string().optional(),
+});
+
+export const logoNudgeDataSchema = z.object({
+  wordmark: z.string().optional(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -395,6 +412,23 @@ export const snapExpandPropsSchema = snapExpandDataSchema.extend({
   brand: brandSchema,
 });
 
+export const spotlightTextBlockPropsSchema =
+  spotlightTextBlockDataSchema.extend({
+    brand: brandSchema,
+  });
+
+export const wordZipperPropsSchema = wordZipperDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const logoGlintPropsSchema = logoGlintDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const logoNudgePropsSchema = logoNudgeDataSchema.extend({
+  brand: brandSchema,
+});
+
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
@@ -438,3 +472,9 @@ export type DualColorTitleData = z.infer<typeof dualColorTitleDataSchema>;
 export type GlowSweepData = z.infer<typeof glowSweepDataSchema>;
 export type HookTextPopData = z.infer<typeof hookTextPopDataSchema>;
 export type SnapExpandData = z.infer<typeof snapExpandDataSchema>;
+export type SpotlightTextBlockData = z.infer<
+  typeof spotlightTextBlockDataSchema
+>;
+export type WordZipperData = z.infer<typeof wordZipperDataSchema>;
+export type LogoGlintData = z.infer<typeof logoGlintDataSchema>;
+export type LogoNudgeData = z.infer<typeof logoNudgeDataSchema>;
