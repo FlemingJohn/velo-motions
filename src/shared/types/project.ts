@@ -60,6 +60,25 @@ export const buttonWordDataSchema = z.object({
   afterWord: z.string().optional(),
 });
 
+export const dualColorTitleDataSchema = z.object({
+  leadText: z.string(),
+  accentText: z.string(),
+});
+
+export const glowSweepDataSchema = z.object({
+  text: z.string(),
+});
+
+export const hookTextPopDataSchema = z.object({
+  leadText: z.string(),
+  tailText: z.string(),
+});
+
+export const snapExpandDataSchema = z.object({
+  leadWord: z.string(),
+  restText: z.string(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -360,6 +379,22 @@ export const callToActionPropsSchema = callToActionDataSchema.extend({
   brand: brandSchema,
 });
 
+export const dualColorTitlePropsSchema = dualColorTitleDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const glowSweepPropsSchema = glowSweepDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const hookTextPopPropsSchema = hookTextPopDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const snapExpandPropsSchema = snapExpandDataSchema.extend({
+  brand: brandSchema,
+});
+
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
@@ -399,3 +434,7 @@ export type DockLiftData = z.infer<typeof dockLiftDataSchema>;
 export type LogoToggleData = z.infer<typeof logoToggleDataSchema>;
 export type FullStopData = z.infer<typeof fullStopDataSchema>;
 export type CallToActionData = z.infer<typeof callToActionDataSchema>;
+export type DualColorTitleData = z.infer<typeof dualColorTitleDataSchema>;
+export type GlowSweepData = z.infer<typeof glowSweepDataSchema>;
+export type HookTextPopData = z.infer<typeof hookTextPopDataSchema>;
+export type SnapExpandData = z.infer<typeof snapExpandDataSchema>;
