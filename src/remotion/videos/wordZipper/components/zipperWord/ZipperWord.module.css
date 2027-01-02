@@ -1,0 +1,12 @@
+.word {
+  display: inline-block;
+  transform: translate3d(var(--word-x), var(--word-y), 0);
+  opacity: var(--word-opacity);
+  color: color-mix(
+    in srgb,
+    var(--text-color) var(--word-ink-mix),
+    var(--bg-color)
+  );
+  white-space: nowrap;
+  will-change: transform, opacity, color;
+}
