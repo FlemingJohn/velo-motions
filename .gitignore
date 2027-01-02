@@ -6,3 +6,8 @@ out
 .env*.local
 video-reference/**/*.mp4
 public/previews/*.gif
+.vercel
+.env*
+src/remotion/videos/linkedInPromo/
+public/audio/
+public/promo/
