@@ -132,6 +132,26 @@ export const logoSpiralDataSchema = z.object({
   restText: z.string(),
 });
 
+export const teamMemberItemSchema = z.object({
+  name: z.string(),
+  role: z.string(),
+  handle: z.string(),
+  email: z.string(),
+});
+
+export const teamWallDataSchema = z.object({
+  members: z.array(teamMemberItemSchema).optional(),
+});
+
+export const triptychWallDataSchema = z.object({
+  labels: z.array(z.string()).min(1),
+});
+
+export const welcomeRingDataSchema = z.object({
+  headline: z.string(),
+  avatarCount: z.number().int().positive().optional(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -498,6 +518,18 @@ export const logoSpiralPropsSchema = logoSpiralDataSchema.extend({
   brand: brandSchema,
 });
 
+export const teamWallPropsSchema = teamWallDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const triptychWallPropsSchema = triptychWallDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const welcomeRingPropsSchema = welcomeRingDataSchema.extend({
+  brand: brandSchema,
+});
+
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
@@ -557,3 +589,6 @@ export type AppStackFlyInData = z.infer<typeof appStackFlyInDataSchema>;
 export type CircleIntroData = z.infer<typeof circleIntroDataSchema>;
 export type ImageRingData = z.infer<typeof imageRingDataSchema>;
 export type LogoSpiralData = z.infer<typeof logoSpiralDataSchema>;
+export type TeamWallData = z.infer<typeof teamWallDataSchema>;
+export type TriptychWallData = z.infer<typeof triptychWallDataSchema>;
+export type WelcomeRingData = z.infer<typeof welcomeRingDataSchema>;
