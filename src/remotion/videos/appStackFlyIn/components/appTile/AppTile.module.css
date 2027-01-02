@@ -1,0 +1,31 @@
+.tile {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 172px;
+  height: 172px;
+  margin-left: -86px;
+  margin-top: -86px;
+  border-radius: 30px;
+  background-color: #ffffff;
+  color: var(--tile-icon-color);
+  opacity: var(--tile-opacity);
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.045),
+    0 20px 44px rgba(15, 23, 42, 0.085),
+    0 6px 14px rgba(15, 23, 42, 0.04);
+  transform: translate3d(var(--tile-x), var(--tile-y), 0px)
+    rotate(var(--tile-rotate))
+    scale(var(--tile-scale));
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.icon {
+  width: 66px;
+  height: 66px;
+  opacity: 0.72;
+}
