@@ -5,7 +5,7 @@
 Modular 1080p product demo motion scenes for hackathons, built with **Next.js** and **Remotion**.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-velo--motions.vercel.app-56a065?style=flat-square&logo=vercel&logoColor=white&labelColor=181818)](https://velo-motions.vercel.app)
-[![Templates](https://img.shields.io/badge/Templates-34_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
+[![Templates](https://img.shields.io/badge/Templates-38_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
 [![Resolution](https://img.shields.io/badge/Output-1080p_30fps-56a065?style=flat-square&labelColor=181818)](#commands--local-setup)
 [![Next.js](https://img.shields.io/badge/Next.js-16-f5f5f5?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=181818)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=61dafb&labelColor=181818)](https://react.dev)
@@ -22,7 +22,7 @@ Modular 1080p product demo motion scenes for hackathons, built with **Next.js** 
 
 **Velo Motions** turns hackathon projects into crisp, repeatable **1080p 30fps** demo video scenes without touching a timeline.
 
-- **Browse live:** Explore all **34 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
+- **Browse live:** Explore all **38 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
 - **Modular by design:** Every video scene lives in its own folder with its component, sub-components, motion hook, interface, and CSS modules.
 - **Brand-driven:** Change the product name, logo, colors, and copy once in `src/data/defaultProject.ts` and every scene updates together.
 - **Fast static site:** Both `/` and `/templates` prerender as pure static HTML with zero video player overhead.
@@ -46,11 +46,11 @@ Every merged pull request automatically generates a personalized **Verified Cont
 
 Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions, each with its own render command):
 
-[Openers (8)](#openers-8) · [Problem Beats (2)](#problem-beats-2) · [Transitions (6)](#transitions-6) · [Feature Scenes (17)](#feature-scenes-17) · [Endings (1)](#endings-1)
+[Openers (12)](#openers-12) · [Problem Beats (2)](#problem-beats-2) · [Transitions (6)](#transitions-6) · [Feature Scenes (17)](#feature-scenes-17) · [Endings (1)](#endings-1)
 
 ---
 
-### Openers (8)
+### Openers (12)
 
 Hook viewers in the first 2 to 5 seconds with logo reveals, typing prompt bars, and kinetic word beats.
 
@@ -186,6 +186,74 @@ Sparkle mark expands into a pill prompt box with macro typing pan, an inline spi
 
 ```bash
 npm run render -- PromptInput out/prompt-input.mp4
+```
+
+---
+
+#### 9. Dual Color Title
+
+Lead words settle cleanly on the baseline while trailing words drop in from muted tone to crisp ink.
+
+![DualColorTitle](./docs/previews/dual-color-title.gif)
+
+- **ID:** `DualColorTitle`
+- **Duration:** `55 frames` (`1.8s`)
+- **Folder:** `src/remotion/videos/dualColorTitle/`
+- **Sub-components:** `TitleWord`
+
+```bash
+npm run render -- DualColorTitle out/dual-color-title.mp4
+```
+
+---
+
+#### 10. Glow Sweep
+
+Luminous highlight crest draws the title left-to-right before sweeping cleanly away.
+
+![GlowSweep](./docs/previews/glow-sweep.gif)
+
+- **ID:** `GlowSweep`
+- **Duration:** `83 frames` (`2.8s`)
+- **Folder:** `src/remotion/videos/glowSweep/`
+- **Sub-components:** `SweepText`
+
+```bash
+npm run render -- GlowSweep out/glow-sweep.mp4
+```
+
+---
+
+#### 11. Hook Text Pop
+
+Opening words reveal briskly while trailing words pop in muted tone as the line re-centers smoothly.
+
+![HookTextPop](./docs/previews/hook-text-pop.gif)
+
+- **ID:** `HookTextPop`
+- **Duration:** `58 frames` (`1.9s`)
+- **Folder:** `src/remotion/videos/hookTextPop/`
+- **Sub-components:** `PopPhrase`
+
+```bash
+npm run render -- HookTextPop out/hook-text-pop.mp4
+```
+
+---
+
+#### 12. Snap Expand
+
+Oversized serif lead word snaps rapidly to headline scale as the remaining phrase expands beside it.
+
+![SnapExpand](./docs/previews/snap-expand.gif)
+
+- **ID:** `SnapExpand`
+- **Duration:** `66 frames` (`2.2s`)
+- **Folder:** `src/remotion/videos/snapExpand/`
+- **Sub-components:** `ExpandLine`
+
+```bash
+npm run render -- SnapExpand out/snap-expand.mp4
 ```
 
 ---
