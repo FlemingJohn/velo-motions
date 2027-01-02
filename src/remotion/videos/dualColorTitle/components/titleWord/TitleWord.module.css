@@ -1,0 +1,20 @@
+.word {
+  display: inline-block;
+  padding: 0.08em 0;
+  transform: translateY(var(--word-y));
+  opacity: var(--word-opacity);
+  color: color-mix(
+    in srgb,
+    var(--text-color) var(--word-mix),
+    var(--secondary-color)
+  );
+  will-change: transform, opacity, color;
+}
+
+.lead {
+  font-weight: 400;
+}
+
+.accent {
+  font-weight: 500;
+}
