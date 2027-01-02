@@ -1,0 +1,126 @@
+.wrapper {
+  position: relative;
+  display: inline-grid;
+  align-items: center;
+  justify-items: center;
+  transform: translateY(var(--lockup-y)) scale(var(--lockup-scale));
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.layerRow {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  padding: 80px 104px;
+  box-sizing: border-box;
+}
+
+.ghostLayer {
+  opacity: var(--ghost-opacity);
+  filter: var(--ghost-filter);
+  pointer-events: none;
+  will-change: opacity, filter;
+}
+
+.crispLayer {
+  position: relative;
+  z-index: 1;
+  -webkit-mask-image: var(--crisp-mask);
+  mask-image: var(--crisp-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.wordmark {
+  display: inline-block;
+  font-size: var(--wordmark-size);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--wordmark-color);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.crestLayer {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+  opacity: var(--crest-opacity);
+  -webkit-mask-image: var(--crest-mask);
+  mask-image: var(--crest-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  will-change: opacity;
+}
+
+.logoSpacer {
+  width: 86px;
+  height: 86px;
+  flex-shrink: 0;
+}
+
+.crestWordmark {
+  display: inline-block;
+  font-size: var(--wordmark-size);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--crest-color);
+  text-shadow:
+    0 0 14px var(--crest-glow-inner),
+    0 0 32px var(--crest-glow-outer);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.glintOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: var(--glint-opacity);
+  -webkit-mask-image: radial-gradient(
+    ellipse 52% 48% at 50% 50%,
+    #000 58%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 52% 48% at 50% 50%,
+    #000 58%,
+    transparent 100%
+  );
+  will-change: opacity;
+}
+
+.glintBand {
+  position: absolute;
+  top: -30%;
+  bottom: -30%;
+  left: var(--glint-left);
+  width: 34%;
+  background-image: var(--glint-band-gradient);
+  transform: translateX(-50%) skewX(-22deg);
+  filter: blur(8px);
+  will-change: left;
+}
+
+.glintCore {
+  position: absolute;
+  top: -30%;
+  bottom: -30%;
+  left: var(--glint-left);
+  width: 8%;
+  background-image: var(--glint-core-gradient);
+  transform: translateX(-50%) skewX(-22deg);
+  filter: blur(3px);
+  will-change: left;
+}
