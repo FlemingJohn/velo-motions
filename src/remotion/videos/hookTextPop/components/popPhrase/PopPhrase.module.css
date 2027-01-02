@@ -1,0 +1,19 @@
+.phrase {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.24em;
+  color: var(--secondary-color);
+}
+
+.phraseAfterLead {
+  margin-left: 0.24em;
+}
+
+.word {
+  display: inline-block;
+  color: var(--secondary-color);
+  transform: translateY(var(--word-y)) scale(var(--word-scale));
+  transform-origin: center bottom;
+  opacity: var(--word-opacity);
+  will-change: transform, opacity;
+}
