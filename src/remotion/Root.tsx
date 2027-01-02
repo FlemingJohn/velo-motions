@@ -31,6 +31,8 @@ import {
   integrationOrbitPropsSchema,
   leadsFlyByPropsSchema,
   letterSnapPropsSchema,
+  logoGlintPropsSchema,
+  logoNudgePropsSchema,
   logoTogglePropsSchema,
   logoUnfoldPropsSchema,
   notificationPopPropsSchema,
@@ -39,6 +41,7 @@ import {
   rollCallPropsSchema,
   singleCommandLinePropsSchema,
   snapExpandPropsSchema,
+  spotlightTextBlockPropsSchema,
   statRollPropsSchema,
   uiHover3DPropsSchema,
   verticalLabelPopInPropsSchema,
@@ -46,6 +49,7 @@ import {
   wordSnapPropsSchema,
   wordToSentenceTypingPropsSchema,
   wordWheelPropsSchema,
+  wordZipperPropsSchema,
 } from "@/shared/types/project";
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
@@ -70,6 +74,8 @@ import { HookTextPop } from "./videos/hookTextPop/HookTextPop";
 import { IntegrationOrbit } from "./videos/integrationOrbit/IntegrationOrbit";
 import { LeadsFlyBy } from "./videos/leadsFlyBy/LeadsFlyBy";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
+import { LogoGlint } from "./videos/logoGlint/LogoGlint";
+import { LogoNudge } from "./videos/logoNudge/LogoNudge";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
@@ -78,6 +84,7 @@ import { PromptInput } from "./videos/promptInput/PromptInput";
 import { RollCall } from "./videos/rollCall/RollCall";
 import { SingleCommandLine } from "./videos/singleCommandLine/SingleCommandLine";
 import { SnapExpand } from "./videos/snapExpand/SnapExpand";
+import { SpotlightTextBlock } from "./videos/spotlightTextBlock/SpotlightTextBlock";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
@@ -85,6 +92,7 @@ import { WordPulse } from "./videos/wordPulse/WordPulse";
 import { WordSnap } from "./videos/wordSnap/WordSnap";
 import { WordToSentenceTyping } from "./videos/wordToSentenceTyping/WordToSentenceTyping";
 import { WordWheel } from "./videos/wordWheel/WordWheel";
+import { WordZipper } from "./videos/wordZipper/WordZipper";
 
 type LogoUnfoldCompositionProps = z.infer<typeof logoUnfoldPropsSchema>;
 type HeroShowcaseCompositionProps = z.infer<typeof heroShowcasePropsSchema>;
@@ -140,6 +148,30 @@ type DualColorTitleCompositionProps = z.infer<
 type GlowSweepCompositionProps = z.infer<typeof glowSweepPropsSchema>;
 type HookTextPopCompositionProps = z.infer<typeof hookTextPopPropsSchema>;
 type SnapExpandCompositionProps = z.infer<typeof snapExpandPropsSchema>;
+type SpotlightTextBlockCompositionProps = z.infer<
+  typeof spotlightTextBlockPropsSchema
+>;
+type WordZipperCompositionProps = z.infer<typeof wordZipperPropsSchema>;
+type LogoGlintCompositionProps = z.infer<typeof logoGlintPropsSchema>;
+type LogoNudgeCompositionProps = z.infer<typeof logoNudgePropsSchema>;
+
+const SpotlightTextBlockEntry: React.FC<SpotlightTextBlockCompositionProps> = (
+  props,
+) => {
+  return <SpotlightTextBlock {...props} />;
+};
+
+const WordZipperEntry: React.FC<WordZipperCompositionProps> = (props) => {
+  return <WordZipper {...props} />;
+};
+
+const LogoGlintEntry: React.FC<LogoGlintCompositionProps> = (props) => {
+  return <LogoGlint {...props} />;
+};
+
+const LogoNudgeEntry: React.FC<LogoNudgeCompositionProps> = (props) => {
+  return <LogoNudge {...props} />;
+};
 
 const DualColorTitleEntry: React.FC<DualColorTitleCompositionProps> = (
   props,
@@ -502,6 +534,63 @@ export const RemotionRoot: React.FC = () => {
           restText: "for hackathon demo day...",
         }}
         durationInFrames={66}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="SpotlightTextBlock"
+        component={SpotlightTextBlockEntry}
+        schema={spotlightTextBlockPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          leadText: "Build demo videos",
+          highlightWord: "faster",
+        }}
+        durationInFrames={79}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="WordZipper"
+        component={WordZipperEntry}
+        schema={wordZipperPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          text: "SHIP DEMO VIDEOS FAST",
+        }}
+        durationInFrames={86}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="LogoGlint"
+        component={LogoGlintEntry}
+        schema={logoGlintPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          wordmark: "Velo Motions",
+        }}
+        durationInFrames={90}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="LogoNudge"
+        component={LogoNudgeEntry}
+        schema={logoNudgePropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          wordmark: "Velo Motions",
+        }}
+        durationInFrames={88}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
