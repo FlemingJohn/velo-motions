@@ -502,6 +502,36 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/feature/logo-spiral.mp4",
   },
   {
+    id: "team-wall",
+    name: "Team Wall",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 89,
+    summary:
+      "Sixteen depth-layered vector-avatar profile cards glide softly in a diagonal masonry wall.",
+    referenceVideo: "video-reference/feature/team-wall.mp4",
+  },
+  {
+    id: "triptych-wall",
+    name: "Triptych Wall",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Three tall editorial panels reveal labels and split into a scrolling three-column masonry wall.",
+    referenceVideo: "video-reference/feature/triptych-wall.mp4",
+  },
+  {
+    id: "welcome-ring",
+    name: "Welcome Ring",
+    category: "Feature",
+    usesProductUi: false,
+    defaultDurationInFrames: 105,
+    summary:
+      "Eighteen rounded vector-avatar tiles rotate gently around a centered welcoming headline.",
+    referenceVideo: "video-reference/feature/welcome-ring.mp4",
+  },
+  {
     id: "call-to-action",
     name: "Call to Action",
     category: "Ending",
