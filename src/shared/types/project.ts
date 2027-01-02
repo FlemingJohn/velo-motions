@@ -96,6 +96,22 @@ export const logoNudgeDataSchema = z.object({
   wordmark: z.string().optional(),
 });
 
+export const typedMotionTitleDataSchema = z.object({
+  text: z.string(),
+});
+
+export const loadingDotsDataSchema = z.object({
+  label: z.string().optional(),
+});
+
+export const textGlowLoadingStateDataSchema = z.object({
+  statusText: z.string(),
+});
+
+export const switchOnDataSchema = z.object({
+  label: z.string().optional(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -429,6 +445,23 @@ export const logoNudgePropsSchema = logoNudgeDataSchema.extend({
   brand: brandSchema,
 });
 
+export const typedMotionTitlePropsSchema = typedMotionTitleDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const loadingDotsPropsSchema = loadingDotsDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const textGlowLoadingStatePropsSchema =
+  textGlowLoadingStateDataSchema.extend({
+    brand: brandSchema,
+  });
+
+export const switchOnPropsSchema = switchOnDataSchema.extend({
+  brand: brandSchema,
+});
+
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
@@ -478,3 +511,9 @@ export type SpotlightTextBlockData = z.infer<
 export type WordZipperData = z.infer<typeof wordZipperDataSchema>;
 export type LogoGlintData = z.infer<typeof logoGlintDataSchema>;
 export type LogoNudgeData = z.infer<typeof logoNudgeDataSchema>;
+export type TypedMotionTitleData = z.infer<typeof typedMotionTitleDataSchema>;
+export type LoadingDotsData = z.infer<typeof loadingDotsDataSchema>;
+export type TextGlowLoadingStateData = z.infer<
+  typeof textGlowLoadingStateDataSchema
+>;
+export type SwitchOnData = z.infer<typeof switchOnDataSchema>;
