@@ -5,7 +5,7 @@
 Modular 1080p product demo motion scenes for hackathons, built with **Next.js** and **Remotion**.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-velo--motions.vercel.app-56a065?style=flat-square&logo=vercel&logoColor=white&labelColor=181818)](https://velo-motions.vercel.app)
-[![Templates](https://img.shields.io/badge/Templates-38_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
+[![Templates](https://img.shields.io/badge/Templates-42_Scenes-9dcd8f?style=flat-square&labelColor=181818)](https://velo-motions.vercel.app/templates)
 [![Resolution](https://img.shields.io/badge/Output-1080p_30fps-56a065?style=flat-square&labelColor=181818)](#commands--local-setup)
 [![Next.js](https://img.shields.io/badge/Next.js-16-f5f5f5?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=181818)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=61dafb&labelColor=181818)](https://react.dev)
@@ -22,7 +22,7 @@ Modular 1080p product demo motion scenes for hackathons, built with **Next.js** 
 
 **Velo Motions** turns hackathon projects into crisp, repeatable **1080p 30fps** demo video scenes without touching a timeline.
 
-- **Browse live:** Explore all **38 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
+- **Browse live:** Explore all **42 standalone templates** with search, role filters, sorting, and copyable render commands at [velo-motions.vercel.app/templates](https://velo-motions.vercel.app/templates).
 - **Modular by design:** Every video scene lives in its own folder with its component, sub-components, motion hook, interface, and CSS modules.
 - **Brand-driven:** Change the product name, logo, colors, and copy once in `src/data/defaultProject.ts` and every scene updates together.
 - **Fast static site:** Both `/` and `/templates` prerender as pure static HTML with zero video player overhead.
@@ -46,11 +46,11 @@ Every merged pull request automatically generates a personalized **Verified Cont
 
 Browse previews grouped by story role (all **1080p · 30fps** standalone Remotion compositions, each with its own render command):
 
-[Openers (12)](#openers-12) · [Problem Beats (2)](#problem-beats-2) · [Transitions (6)](#transitions-6) · [Feature Scenes (17)](#feature-scenes-17) · [Endings (1)](#endings-1)
+[Openers (16)](#openers-16) · [Problem Beats (2)](#problem-beats-2) · [Transitions (6)](#transitions-6) · [Feature Scenes (17)](#feature-scenes-17) · [Endings (1)](#endings-1)
 
 ---
 
-### Openers (12)
+### Openers (16)
 
 Hook viewers in the first 2 to 5 seconds with logo reveals, typing prompt bars, and kinetic word beats.
 
@@ -254,6 +254,74 @@ Oversized serif lead word snaps rapidly to headline scale as the remaining phras
 
 ```bash
 npm run render -- SnapExpand out/snap-expand.mp4
+```
+
+---
+
+#### 13. Spotlight Text Block
+
+Lead words lift into place beside a rounded spotlight pill block snapping flush to the baseline.
+
+![SpotlightTextBlock](./docs/previews/spotlight-text-block.gif)
+
+- **ID:** `SpotlightTextBlock`
+- **Duration:** `79 frames` (`2.6s`)
+- **Folder:** `src/remotion/videos/spotlightTextBlock/`
+- **Sub-components:** `HighlightPill`
+
+```bash
+npm run render -- SpotlightTextBlock out/spotlight-text-block.mp4
+```
+
+---
+
+#### 14. Word Zipper
+
+Uppercase words zip alternately from above and below onto one crisp tracked baseline.
+
+![WordZipper](./docs/previews/word-zipper.gif)
+
+- **ID:** `WordZipper`
+- **Duration:** `86 frames` (`2.9s`)
+- **Folder:** `src/remotion/videos/wordZipper/`
+- **Sub-components:** `ZipperWord`
+
+```bash
+npm run render -- WordZipper out/word-zipper.mp4
+```
+
+---
+
+#### 15. Logo Glint
+
+Brand lockup emerges from a soft ghost frame as a diagonal glint sheen sweeps left to right.
+
+![LogoGlint](./docs/previews/logo-glint.gif)
+
+- **ID:** `LogoGlint`
+- **Duration:** `90 frames` (`3.0s`)
+- **Folder:** `src/remotion/videos/logoGlint/`
+- **Sub-components:** `GlintLockup`
+
+```bash
+npm run render -- LogoGlint out/logo-glint.mp4
+```
+
+---
+
+#### 16. Logo Nudge
+
+Wordmark rises dead-center, then nudges left as the brand mark pops cleanly onto its right.
+
+![LogoNudge](./docs/previews/logo-nudge.gif)
+
+- **ID:** `LogoNudge`
+- **Duration:** `88 frames` (`2.9s`)
+- **Folder:** `src/remotion/videos/logoNudge/`
+- **Sub-components:** `NudgeLockup`
+
+```bash
+npm run render -- LogoNudge out/logo-nudge.mp4
 ```
 
 ---
