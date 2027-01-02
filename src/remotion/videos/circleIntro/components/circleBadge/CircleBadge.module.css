@@ -1,0 +1,21 @@
+.badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.045);
+  box-shadow: 0 18px 46px -14px rgba(15, 23, 42, 0.11),
+    0 4px 14px -4px rgba(15, 23, 42, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  transform: translate(calc(-50% + var(--badge-x)), -50%)
+    scale(var(--badge-scale));
+  opacity: var(--badge-opacity);
+  filter: blur(var(--badge-blur));
+  will-change: transform, opacity, filter;
+}
