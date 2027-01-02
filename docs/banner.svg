@@ -119,7 +119,7 @@
   <g>
     <rect x="1014" y="46" width="214" height="28" rx="14" fill="#20221f" stroke="#2c2c2c" stroke-width="1" />
     <circle cx="1032" cy="60" r="3.2" fill="#9dcd8f" class="pulse" />
-    <text x="1044" y="64" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">50 SCENES · 1080P · 30FPS</text>
+    <text x="1044" y="64" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">53 SCENES · 1080P · 30FPS</text>
   </g>
 
   <text x="640" y="142" text-anchor="middle" fill="#9dcd8f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.6">REMOTION MOTION ENGINE</text>
