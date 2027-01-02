@@ -112,6 +112,26 @@ export const switchOnDataSchema = z.object({
   label: z.string().optional(),
 });
 
+export const appStackFlyInDataSchema = z.object({
+  text: z.string(),
+});
+
+export const circleIntroDataSchema = z.object({
+  introTitle: z.string(),
+  introSubtitle: z.string().optional(),
+  firstLine: z.string(),
+  secondLine: z.string(),
+});
+
+export const imageRingDataSchema = z.object({
+  text: z.string(),
+});
+
+export const logoSpiralDataSchema = z.object({
+  leadWord: z.string(),
+  restText: z.string(),
+});
+
 export const uiHover3DDataSchema = z.object({
   windowLabel: z.string().optional(),
 });
@@ -462,6 +482,22 @@ export const switchOnPropsSchema = switchOnDataSchema.extend({
   brand: brandSchema,
 });
 
+export const appStackFlyInPropsSchema = appStackFlyInDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const circleIntroPropsSchema = circleIntroDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const imageRingPropsSchema = imageRingDataSchema.extend({
+  brand: brandSchema,
+});
+
+export const logoSpiralPropsSchema = logoSpiralDataSchema.extend({
+  brand: brandSchema,
+});
+
 export type Brand = z.infer<typeof brandSchema>;
 export type LogoUnfoldData = z.infer<typeof logoUnfoldDataSchema>;
 export type HeroShowcaseData = z.infer<typeof heroShowcaseDataSchema>;
@@ -517,3 +553,7 @@ export type TextGlowLoadingStateData = z.infer<
   typeof textGlowLoadingStateDataSchema
 >;
 export type SwitchOnData = z.infer<typeof switchOnDataSchema>;
+export type AppStackFlyInData = z.infer<typeof appStackFlyInDataSchema>;
+export type CircleIntroData = z.infer<typeof circleIntroDataSchema>;
+export type ImageRingData = z.infer<typeof imageRingDataSchema>;
+export type LogoSpiralData = z.infer<typeof logoSpiralDataSchema>;
