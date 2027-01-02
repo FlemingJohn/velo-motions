@@ -132,6 +132,46 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/opener/snap-expand.mp4",
   },
   {
+    id: "spotlight-text-block",
+    name: "Spotlight Text Block",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 79,
+    summary:
+      "Lead words lift into place beside a rounded spotlight pill block snapping flush to the baseline.",
+    referenceVideo: "video-reference/opener/spotlight-text-block.mp4",
+  },
+  {
+    id: "word-zipper",
+    name: "Word Zipper",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 86,
+    summary:
+      "Uppercase words zip alternately from above and below onto one crisp tracked baseline.",
+    referenceVideo: "video-reference/opener/word-zipper.mp4",
+  },
+  {
+    id: "logo-glint",
+    name: "Logo Glint",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 90,
+    summary:
+      "Brand lockup emerges from a soft ghost frame as a diagonal glint sheen sweeps left to right.",
+    referenceVideo: "video-reference/opener/logo-glint.mp4",
+  },
+  {
+    id: "logo-nudge",
+    name: "Logo Nudge",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 88,
+    summary:
+      "Wordmark rises dead-center, then nudges left as the brand mark pops cleanly onto its right.",
+    referenceVideo: "video-reference/opener/logo-nudge.mp4",
+  },
+  {
     id: "3d-ui-hover",
     name: "3D UI Hover",
     category: "Problem",
