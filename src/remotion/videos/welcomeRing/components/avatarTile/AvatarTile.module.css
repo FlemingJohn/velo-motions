@@ -1,0 +1,51 @@
+.tile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 124px;
+  height: 124px;
+  border-radius: 26px;
+  border: 1px solid rgba(15, 23, 42, 0.055);
+  box-shadow:
+    0 18px 36px -12px rgba(15, 23, 42, 0.14),
+    0 4px 12px -2px rgba(15, 23, 42, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  opacity: var(--tile-opacity);
+  z-index: var(--tile-z-index);
+  filter: var(--tile-blur);
+  transform: translate(-50%, -50%)
+    translate3d(var(--tile-x), var(--tile-y), 0)
+    scale(var(--tile-scale));
+  overflow: hidden;
+  box-sizing: border-box;
+  will-change: transform, opacity, filter;
+}
+
+.toneCharcoal {
+  background-color: color-mix(in srgb, var(--tile-card) 94%, #ffffff);
+  color: #30343a;
+}
+
+.toneSlate {
+  background-color: color-mix(in srgb, var(--tile-card) 88%, #eef2f6);
+  color: #4b5563;
+}
+
+.toneDeep {
+  background-color: #ffffff;
+  color: #1f242b;
+}
+
+.toneEmerald {
+  background-color: color-mix(in srgb, var(--tile-card) 93%, #e9f6f0);
+  color: color-mix(in srgb, var(--tile-accent) 18%, #214d41);
+}
+
+.silhouette {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
