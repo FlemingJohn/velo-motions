@@ -92,6 +92,46 @@ export const VIDEO_TEMPLATES: VideoTemplateInfo[] = [
     referenceVideo: "video-reference/opener/button-word.mp4",
   },
   {
+    id: "dual-color-title",
+    name: "Dual Color Title",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 55,
+    summary:
+      "Lead words settle on the baseline while trailing words drop in from muted tone to crisp ink.",
+    referenceVideo: "video-reference/opener/dual-color-title.mp4",
+  },
+  {
+    id: "glow-sweep",
+    name: "Glow Sweep",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 83,
+    summary:
+      "Soft luminous highlight crest draws the title left-to-right before sweeping cleanly away.",
+    referenceVideo: "video-reference/opener/glow-sweep.mp4",
+  },
+  {
+    id: "hook-text-pop",
+    name: "Hook Text Pop",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 58,
+    summary:
+      "Opening words reveal briskly while trailing words pop in muted grey as the line re-centers.",
+    referenceVideo: "video-reference/opener/hook-text-pop.mp4",
+  },
+  {
+    id: "snap-expand",
+    name: "Snap Expand",
+    category: "Opener",
+    usesProductUi: false,
+    defaultDurationInFrames: 66,
+    summary:
+      "Oversized serif lead word snaps to headline scale as the remaining phrase expands beside it.",
+    referenceVideo: "video-reference/opener/snap-expand.mp4",
+  },
+  {
     id: "3d-ui-hover",
     name: "3D UI Hover",
     category: "Problem",
