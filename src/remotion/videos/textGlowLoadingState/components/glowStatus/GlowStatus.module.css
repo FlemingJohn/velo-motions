@@ -1,0 +1,52 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  opacity: var(--status-opacity);
+  transform: translate3d(0, var(--status-translate-y), 0)
+    scale(var(--status-scale));
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.layerBase {
+  display: inline-block;
+  padding: 0.25em 0.18em;
+  font-size: var(--status-font-size);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.shimmerText {
+  position: relative;
+  z-index: 2;
+  background-image: var(--shimmer-gradient);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.glowLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  color: var(--glow-color);
+  filter: blur(10px);
+  opacity: var(--glow-opacity);
+  -webkit-mask-image: var(--glow-mask);
+  mask-image: var(--glow-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  pointer-events: none;
+  will-change: opacity;
+}
