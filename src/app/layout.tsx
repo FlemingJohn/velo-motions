@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Velo Motions",
     description:
-      "50 standalone 1080p 30fps Remotion motion scenes ready for hackathon demo day.",
+      "53 standalone 1080p 30fps Remotion motion scenes ready for hackathon demo day.",
     url: "https://velo-motions.vercel.app",
     siteName: "Velo Motions",
     type: "website",
