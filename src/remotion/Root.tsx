@@ -11,11 +11,13 @@ import {
   agentTerminalPropsSchema,
   aiChatReplyPropsSchema,
   aiChecklistPropsSchema,
+  appStackFlyInPropsSchema,
   avatarStatLinePropsSchema,
   buttonWordPropsSchema,
   callToActionPropsSchema,
   chatBubblePropsSchema,
   chatConversationPropsSchema,
+  circleIntroPropsSchema,
   closeTheTabsPropsSchema,
   decodeDropPropsSchema,
   dialInPropsSchema,
@@ -28,12 +30,14 @@ import {
   glowSweepPropsSchema,
   heroShowcasePropsSchema,
   hookTextPopPropsSchema,
+  imageRingPropsSchema,
   integrationOrbitPropsSchema,
   leadsFlyByPropsSchema,
   letterSnapPropsSchema,
   loadingDotsPropsSchema,
   logoGlintPropsSchema,
   logoNudgePropsSchema,
+  logoSpiralPropsSchema,
   logoTogglePropsSchema,
   logoUnfoldPropsSchema,
   notificationPopPropsSchema,
@@ -58,11 +62,13 @@ import {
 import { AgentTerminal } from "./videos/agentTerminal/AgentTerminal";
 import { AiChatReply } from "./videos/aiChatReply/AiChatReply";
 import { AiChecklist } from "./videos/aiChecklist/AiChecklist";
+import { AppStackFlyIn } from "./videos/appStackFlyIn/AppStackFlyIn";
 import { AvatarStatLine } from "./videos/avatarStatLine/AvatarStatLine";
 import { ButtonWord } from "./videos/buttonWord/ButtonWord";
 import { CallToAction } from "./videos/callToAction/CallToAction";
 import { ChatBubble } from "./videos/chatBubble/ChatBubble";
 import { ChatConversation } from "./videos/chatConversation/ChatConversation";
+import { CircleIntro } from "./videos/circleIntro/CircleIntro";
 import { CloseTheTabs } from "./videos/closeTheTabs/CloseTheTabs";
 import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
 import { DialIn } from "./videos/dialIn/DialIn";
@@ -75,12 +81,14 @@ import { FullStop } from "./videos/fullStop/FullStop";
 import { GlowSweep } from "./videos/glowSweep/GlowSweep";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
 import { HookTextPop } from "./videos/hookTextPop/HookTextPop";
+import { ImageRing } from "./videos/imageRing/ImageRing";
 import { IntegrationOrbit } from "./videos/integrationOrbit/IntegrationOrbit";
 import { LeadsFlyBy } from "./videos/leadsFlyBy/LeadsFlyBy";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
 import { LoadingDots } from "./videos/loadingDots/LoadingDots";
 import { LogoGlint } from "./videos/logoGlint/LogoGlint";
 import { LogoNudge } from "./videos/logoNudge/LogoNudge";
+import { LogoSpiral } from "./videos/logoSpiral/LogoSpiral";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
 import { LogoUnfold } from "./videos/logoUnfold/LogoUnfold";
 import { NotificationPop } from "./videos/notificationPop/NotificationPop";
@@ -170,6 +178,26 @@ type TextGlowLoadingStateCompositionProps = z.infer<
   typeof textGlowLoadingStatePropsSchema
 >;
 type SwitchOnCompositionProps = z.infer<typeof switchOnPropsSchema>;
+type AppStackFlyInCompositionProps = z.infer<typeof appStackFlyInPropsSchema>;
+type CircleIntroCompositionProps = z.infer<typeof circleIntroPropsSchema>;
+type ImageRingCompositionProps = z.infer<typeof imageRingPropsSchema>;
+type LogoSpiralCompositionProps = z.infer<typeof logoSpiralPropsSchema>;
+
+const AppStackFlyInEntry: React.FC<AppStackFlyInCompositionProps> = (props) => {
+  return <AppStackFlyIn {...props} />;
+};
+
+const CircleIntroEntry: React.FC<CircleIntroCompositionProps> = (props) => {
+  return <CircleIntro {...props} />;
+};
+
+const ImageRingEntry: React.FC<ImageRingCompositionProps> = (props) => {
+  return <ImageRing {...props} />;
+};
+
+const LogoSpiralEntry: React.FC<LogoSpiralCompositionProps> = (props) => {
+  return <LogoSpiral {...props} />;
+};
 
 const TypedMotionTitleEntry: React.FC<TypedMotionTitleCompositionProps> = (
   props,
@@ -633,6 +661,23 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="CircleIntro"
+        component={CircleIntroEntry}
+        schema={circleIntroPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          introTitle: "Velo Motions",
+          introSubtitle: "Open-source motion engine",
+          firstLine: "Built for fast\nhackathon demos",
+          secondLine: "Modular 1080p\nscenes in code",
+        }}
+        durationInFrames={220}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="UiHover3D"
         component={UiHover3DEntry}
         schema={uiHover3DPropsSchema}
@@ -659,6 +704,20 @@ export const RemotionRoot: React.FC = () => {
           statusLabel: "Seen",
         }}
         durationInFrames={115}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="AppStackFlyIn"
+        component={AppStackFlyInEntry}
+        schema={appStackFlyInPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          text: "Too many tools to record one demo",
+        }}
+        durationInFrames={71}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -1147,6 +1206,20 @@ export const RemotionRoot: React.FC = () => {
       />
 
       <Composition
+        id="ImageRing"
+        component={ImageRingEntry}
+        schema={imageRingPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          text: "All tools in one place",
+        }}
+        durationInFrames={103}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
         id="TextGlowLoadingState"
         component={TextGlowLoadingStateEntry}
         schema={textGlowLoadingStatePropsSchema}
@@ -1169,6 +1242,21 @@ export const RemotionRoot: React.FC = () => {
           label: "Velo Motions",
         }}
         durationInFrames={56}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="LogoSpiral"
+        component={LogoSpiralEntry}
+        schema={logoSpiralPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          leadWord: "Connect",
+          restText: "your entire stack",
+        }}
+        durationInFrames={105}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
