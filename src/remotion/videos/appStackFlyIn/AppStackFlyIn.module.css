@@ -1,0 +1,72 @@
+.screen {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-color);
+  background-image: radial-gradient(
+      circle at 26% 78%,
+      rgba(255, 255, 255, 0.94) 0%,
+      rgba(255, 255, 255, 0.42) 46%,
+      rgba(0, 0, 0, 0.05) 100%
+    ),
+    linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.56) 0%,
+      rgba(255, 255, 255, 0) 48%,
+      rgba(0, 0, 0, 0.07) 100%
+    );
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+.camera {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate3d(var(--camera-x), 0px, 0px) scale(var(--camera-scale));
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.line {
+  display: inline-flex;
+  align-items: center;
+  white-space: pre;
+  font-size: var(--font-size);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-color);
+}
+
+.visibleText {
+  display: inline-block;
+  color: var(--text-color);
+}
+
+.caret {
+  display: inline-block;
+  width: 0.055em;
+  height: 1.1em;
+  margin-left: 0.03em;
+  background-color: var(--text-color);
+  opacity: var(--caret-opacity);
+  flex-shrink: 0;
+}
+
+.ghostText {
+  display: inline-block;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.tileLayer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
