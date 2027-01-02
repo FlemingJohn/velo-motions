@@ -21,10 +21,13 @@ import {
   dialInPropsSchema,
   dockLiftPropsSchema,
   drumRollPropsSchema,
+  dualColorTitlePropsSchema,
   echoWordPropsSchema,
   featureWallPropsSchema,
   fullStopPropsSchema,
+  glowSweepPropsSchema,
   heroShowcasePropsSchema,
+  hookTextPopPropsSchema,
   integrationOrbitPropsSchema,
   leadsFlyByPropsSchema,
   letterSnapPropsSchema,
@@ -35,6 +38,7 @@ import {
   promptInputPropsSchema,
   rollCallPropsSchema,
   singleCommandLinePropsSchema,
+  snapExpandPropsSchema,
   statRollPropsSchema,
   uiHover3DPropsSchema,
   verticalLabelPopInPropsSchema,
@@ -56,10 +60,13 @@ import { DecodeDrop } from "./videos/decodeDrop/DecodeDrop";
 import { DialIn } from "./videos/dialIn/DialIn";
 import { DockLift } from "./videos/dockLift/DockLift";
 import { DrumRoll } from "./videos/drumRoll/DrumRoll";
+import { DualColorTitle } from "./videos/dualColorTitle/DualColorTitle";
 import { EchoWord } from "./videos/echoWord/EchoWord";
 import { FeatureWall } from "./videos/featureWall/FeatureWall";
 import { FullStop } from "./videos/fullStop/FullStop";
+import { GlowSweep } from "./videos/glowSweep/GlowSweep";
 import { HeroShowcase } from "./videos/heroShowcase/HeroShowcase";
+import { HookTextPop } from "./videos/hookTextPop/HookTextPop";
 import { IntegrationOrbit } from "./videos/integrationOrbit/IntegrationOrbit";
 import { LeadsFlyBy } from "./videos/leadsFlyBy/LeadsFlyBy";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
@@ -70,6 +77,7 @@ import { PlatformRoll } from "./videos/platformRoll/PlatformRoll";
 import { PromptInput } from "./videos/promptInput/PromptInput";
 import { RollCall } from "./videos/rollCall/RollCall";
 import { SingleCommandLine } from "./videos/singleCommandLine/SingleCommandLine";
+import { SnapExpand } from "./videos/snapExpand/SnapExpand";
 import { StatRoll } from "./videos/statRoll/StatRoll";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
@@ -126,6 +134,30 @@ type DockLiftCompositionProps = z.infer<typeof dockLiftPropsSchema>;
 type LogoToggleCompositionProps = z.infer<typeof logoTogglePropsSchema>;
 type FullStopCompositionProps = z.infer<typeof fullStopPropsSchema>;
 type CallToActionCompositionProps = z.infer<typeof callToActionPropsSchema>;
+type DualColorTitleCompositionProps = z.infer<
+  typeof dualColorTitlePropsSchema
+>;
+type GlowSweepCompositionProps = z.infer<typeof glowSweepPropsSchema>;
+type HookTextPopCompositionProps = z.infer<typeof hookTextPopPropsSchema>;
+type SnapExpandCompositionProps = z.infer<typeof snapExpandPropsSchema>;
+
+const DualColorTitleEntry: React.FC<DualColorTitleCompositionProps> = (
+  props,
+) => {
+  return <DualColorTitle {...props} />;
+};
+
+const GlowSweepEntry: React.FC<GlowSweepCompositionProps> = (props) => {
+  return <GlowSweep {...props} />;
+};
+
+const HookTextPopEntry: React.FC<HookTextPopCompositionProps> = (props) => {
+  return <HookTextPop {...props} />;
+};
+
+const SnapExpandEntry: React.FC<SnapExpandCompositionProps> = (props) => {
+  return <SnapExpand {...props} />;
+};
 
 const LogoUnfoldEntry: React.FC<LogoUnfoldCompositionProps> = (props) => {
   return <LogoUnfold {...props} />;
@@ -411,6 +443,65 @@ export const RemotionRoot: React.FC = () => {
           afterWord: "faster",
         }}
         durationInFrames={91}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="DualColorTitle"
+        component={DualColorTitleEntry}
+        schema={dualColorTitlePropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          leadText: "Ship faster",
+          accentText: "with clean code",
+        }}
+        durationInFrames={55}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="GlowSweep"
+        component={GlowSweepEntry}
+        schema={glowSweepPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          text: "Velo Motions",
+        }}
+        durationInFrames={83}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="HookTextPop"
+        component={HookTextPopEntry}
+        schema={hookTextPopPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          leadText: "Demo videos",
+          tailText: "built in code",
+        }}
+        durationInFrames={58}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="SnapExpand"
+        component={SnapExpandEntry}
+        schema={snapExpandPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          leadWord: "Built",
+          restText: "for hackathon demo day...",
+        }}
+        durationInFrames={66}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
