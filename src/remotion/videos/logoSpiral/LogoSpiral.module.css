@@ -1,0 +1,60 @@
+.screen {
+  background-color: var(--bg-color);
+  background-image:
+    radial-gradient(
+      ellipse at 18% 12%,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(247, 248, 250, 0.62) 48%,
+      rgba(214, 218, 224, 0.34) 100%
+    ),
+    linear-gradient(
+      142deg,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(241, 243, 246, 0.72) 54%,
+      rgba(208, 212, 219, 0.68) 100%
+    );
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.headline {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--headline-scale));
+  z-index: 40;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.28em;
+  white-space: nowrap;
+  font-size: var(--headline-size);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  opacity: var(--headline-opacity);
+  pointer-events: none;
+}
+
+.leadWord {
+  display: inline-block;
+  color: var(--secondary-color);
+  transform: translateY(var(--lead-offset-y));
+}
+
+.restText {
+  display: inline-block;
+  color: var(--text-color);
+  transform: translateY(var(--rest-offset-y));
+}
