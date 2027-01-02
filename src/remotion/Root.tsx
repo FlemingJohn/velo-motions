@@ -31,6 +31,7 @@ import {
   integrationOrbitPropsSchema,
   leadsFlyByPropsSchema,
   letterSnapPropsSchema,
+  loadingDotsPropsSchema,
   logoGlintPropsSchema,
   logoNudgePropsSchema,
   logoTogglePropsSchema,
@@ -43,6 +44,9 @@ import {
   snapExpandPropsSchema,
   spotlightTextBlockPropsSchema,
   statRollPropsSchema,
+  switchOnPropsSchema,
+  textGlowLoadingStatePropsSchema,
+  typedMotionTitlePropsSchema,
   uiHover3DPropsSchema,
   verticalLabelPopInPropsSchema,
   wordPulsePropsSchema,
@@ -74,6 +78,7 @@ import { HookTextPop } from "./videos/hookTextPop/HookTextPop";
 import { IntegrationOrbit } from "./videos/integrationOrbit/IntegrationOrbit";
 import { LeadsFlyBy } from "./videos/leadsFlyBy/LeadsFlyBy";
 import { LetterSnap } from "./videos/letterSnap/LetterSnap";
+import { LoadingDots } from "./videos/loadingDots/LoadingDots";
 import { LogoGlint } from "./videos/logoGlint/LogoGlint";
 import { LogoNudge } from "./videos/logoNudge/LogoNudge";
 import { LogoToggle } from "./videos/logoToggle/LogoToggle";
@@ -86,6 +91,9 @@ import { SingleCommandLine } from "./videos/singleCommandLine/SingleCommandLine"
 import { SnapExpand } from "./videos/snapExpand/SnapExpand";
 import { SpotlightTextBlock } from "./videos/spotlightTextBlock/SpotlightTextBlock";
 import { StatRoll } from "./videos/statRoll/StatRoll";
+import { SwitchOn } from "./videos/switchOn/SwitchOn";
+import { TextGlowLoadingState } from "./videos/textGlowLoadingState/TextGlowLoadingState";
+import { TypedMotionTitle } from "./videos/typedMotionTitle/TypedMotionTitle";
 import { UiHover3D } from "./videos/uiHover3D/UiHover3D";
 import { VerticalLabelPopIn } from "./videos/verticalLabelPopIn/VerticalLabelPopIn";
 import { WordPulse } from "./videos/wordPulse/WordPulse";
@@ -154,6 +162,34 @@ type SpotlightTextBlockCompositionProps = z.infer<
 type WordZipperCompositionProps = z.infer<typeof wordZipperPropsSchema>;
 type LogoGlintCompositionProps = z.infer<typeof logoGlintPropsSchema>;
 type LogoNudgeCompositionProps = z.infer<typeof logoNudgePropsSchema>;
+type TypedMotionTitleCompositionProps = z.infer<
+  typeof typedMotionTitlePropsSchema
+>;
+type LoadingDotsCompositionProps = z.infer<typeof loadingDotsPropsSchema>;
+type TextGlowLoadingStateCompositionProps = z.infer<
+  typeof textGlowLoadingStatePropsSchema
+>;
+type SwitchOnCompositionProps = z.infer<typeof switchOnPropsSchema>;
+
+const TypedMotionTitleEntry: React.FC<TypedMotionTitleCompositionProps> = (
+  props,
+) => {
+  return <TypedMotionTitle {...props} />;
+};
+
+const LoadingDotsEntry: React.FC<LoadingDotsCompositionProps> = (props) => {
+  return <LoadingDots {...props} />;
+};
+
+const TextGlowLoadingStateEntry: React.FC<
+  TextGlowLoadingStateCompositionProps
+> = (props) => {
+  return <TextGlowLoadingState {...props} />;
+};
+
+const SwitchOnEntry: React.FC<SwitchOnCompositionProps> = (props) => {
+  return <SwitchOn {...props} />;
+};
 
 const SpotlightTextBlockEntry: React.FC<SpotlightTextBlockCompositionProps> = (
   props,
@@ -1078,6 +1114,61 @@ export const RemotionRoot: React.FC = () => {
           text: "Every frame ends with clarity.",
         }}
         durationInFrames={133}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="TypedMotionTitle"
+        component={TypedMotionTitleEntry}
+        schema={typedMotionTitlePropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          text: "Built for hackathon demo day",
+        }}
+        durationInFrames={59}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="LoadingDots"
+        component={LoadingDotsEntry}
+        schema={loadingDotsPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+        }}
+        durationInFrames={152}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="TextGlowLoadingState"
+        component={TextGlowLoadingStateEntry}
+        schema={textGlowLoadingStatePropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          statusText: "Rendering scene...",
+        }}
+        durationInFrames={96}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      <Composition
+        id="SwitchOn"
+        component={SwitchOnEntry}
+        schema={switchOnPropsSchema}
+        defaultProps={{
+          brand: defaultBrand,
+          label: "Velo Motions",
+        }}
+        durationInFrames={56}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
